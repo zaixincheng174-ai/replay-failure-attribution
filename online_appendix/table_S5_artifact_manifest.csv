@@ -1,0 +1,15 @@
+reported_quantity,archived_files,reproduction_script
+Development sizing & 30 direct sampling checks (Table S4),"results/{qwen,mistral}/m0_dev_sizing.json",scripts/build_tables.py; scripts/build_online_appendix.py
+Prespecified development-locked witness maps,"configs/locked_witnesses_{qwen,mistral}.json",src/llm_runner.py (m0)
+"Exact-kernel tier & per-pair audit outcomes (Table 2A, Fig 2a, Table S1)","results/{qwen,mistral}/m1_heldout_{inventory,sqlite}.jsonl",scripts/build_tables.py; scripts/make_paper_figures.py
+"Finite-sample robust-DP certifications (Table 2B, Fig 2b)","results/{qwen,mistral}/m1_heldout_{inventory,sqlite}.jsonl; results/logs/report_tables.json",scripts/build_tables.py; scripts/make_paper_figures.py
+"Per-repair lift, rescue, and harm intervals (Table 3)",results/logs/report_tables.json,scripts/build_tables.py
+"Pooled held-out reversal test & CIs (Table 4, Fig 3a, Table S2)","results/{qwen,mistral}/m2_reversal_pertrace_ablations.json",scripts/build_tables.py; scripts/make_paper_figures.py
+"Per-trace widths & externalization reductions (Table 5A, Fig 4a-b)","results/logs/report_tables.json; results/{qwen,mistral}/m2_reversal_pertrace_ablations.json",scripts/build_tables.py; scripts/make_paper_figures.py
+Sampled propensities sensitivity (Table 5B),results/logs/report_tables.json,scripts/build_tables.py
+"Augmented baselines, token-vs-action Gumbel & Mistral (L3) range (Table 2A, 5B, Fig 3b-c)",results/diagnostics/r1_diagnostics.json,scripts/recompute_r1_diagnostics.py
+"Inventory-wide exact (L3) survival across 1,440 pairs (Section 7.4, Table S3)",results/diagnostics/inventory_l3_exact.json,scripts/compute_inventory_l3_exact.py; scripts/build_l3_table.py
+"Same-trace pairwise orderings & prompt-only attainment (Section 7.5, Appendix E)",results/diagnostics/pertrace_pairwise_exact.json,scripts/compute_pertrace_pairwise_exact.py
+"M1-vs-M2 re-extraction kernel drift & decision stability (Table 5B, Appendix E)",results/logs/kernel_readback.json; results/diagnostics/deep_review_diagnostics.json,scripts/build_tables.py
+DP-vs-path-LP numerical cross-check & pinned HF model revisions,results/logs/verified_all.json; results/logs/model_revisions.json,src/llm_runner.py; tests/verify_m0_cpu.py
+Formal 76-check theorem/lemma verification suite (Appendix E),scripts/verify_all_theorems.py,python -W error scripts/verify_all_theorems.py

@@ -1,0 +1,12 @@
+# Core CPU dependencies (sufficient for theorem verification, unit tests,
+# exact/finite-sample auditing, diagnostics, and all paper tables & figures)
+numpy>=1.26,<3
+scipy>=1.12,<2
+matplotlib>=3.8,<4
+pytest>=8.0,<9
+
+# Optional GPU dependencies (only needed to re-extract action kernels from
+# open-weights 7B models via src/llm_runner.py on a CUDA GPU):
+# torch>=2.4
+# vllm>=0.6
+# transformers>=4.44

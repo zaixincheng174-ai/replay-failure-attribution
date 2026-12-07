@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="576" height="448" viewBox="0 0 576 448">
+  <defs>
+    <style>
+      .title { font-family: "Helvetica Neue", Arial, sans-serif; font-size: 13.5px; font-weight: 700; fill: #0F172A; }
+      .subh  { font-family: "Helvetica Neue", Arial, sans-serif; font-size: 12.2px; font-weight: 700; fill: #0F172A; }
+      .body  { font-family: "Helvetica Neue", Arial, sans-serif; font-size: 11.4px; font-weight: 400; fill: #1E293B; }
+      .bodyb { font-family: "Helvetica Neue", Arial, sans-serif; font-size: 11.4px; font-weight: 700; fill: #0F172A; }
+      .small { font-family: "Helvetica Neue", Arial, sans-serif; font-size: 10.8px; font-weight: 400; fill: #334155; }
+      .math  { font-family: "STIXGeneral", "Times New Roman", Georgia, serif; font-style: italic; }
+      .mcal  { font-family: "Apple Chancery", "STIXGeneral", Georgia, serif; font-style: italic; font-weight: 600; }
+      .mrm   { font-family: "STIXGeneral", "Times New Roman", Georgia, serif; font-style: normal; }
+    </style>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#475569"/>
+    </marker>
+    <marker id="arr-light" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#64748B"/>
+    </marker>
+  </defs>
+
+  <!-- White background -->
+  <rect x="0" y="0" width="576" height="448" fill="#FFFFFF"/>
+
+  <!-- ================= PANEL (a): Step-Indexed Three-World Replay Model ================= -->
+  <rect x="6" y="6" width="564" height="172" rx="9" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <path d="M 15 6 L 561 6 Q 570 6 570 15 L 570 30 L 6 30 L 6 15 Q 6 6 15 6 Z" fill="#E2E8F0"/>
+  <text x="288" y="22.5" text-anchor="middle" class="title">(a) Step-Indexed Three-World Replay Model (Definition 5)</text>
+
+  <!-- Top exogenous driver boxes -->
+  <rect x="16" y="38" width="206" height="23" rx="6" fill="#FEF3C7" stroke="#D97706" stroke-width="1.2"/>
+  <text x="119" y="53.5" text-anchor="middle" class="body">Fresh uniform <tspan class="math">U</tspan><tspan dy="2.5" font-size="8.5" class="math">t</tspan><tspan dy="-2.5"> ~ Unif[0, 1)</tspan></text>
+
+  <rect x="234" y="38" width="194" height="23" rx="6" fill="#F3E8FF" stroke="#7C3AED" stroke-width="1.2"/>
+  <text x="331" y="53.5" text-anchor="middle" class="body">Logged event <tspan class="math">E</tspan><tspan dy="2.5" font-size="8.5" class="math">t</tspan><tspan dy="-2.5"> ~ </tspan><tspan class="math">ν</tspan><tspan dy="2.5" font-size="8.5" class="math">t</tspan></text>
+
+  <!-- Downward arrows from drivers -->
+  <line x1="205" y1="61" x2="205" y2="70" stroke="#64748B" stroke-width="1.1" marker-end="url(#arr-light)"/>
+  <line x1="358" y1="61" x2="358" y2="70" stroke="#64748B" stroke-width="1.1" marker-end="url(#arr-light)"/>
+
+  <!-- World 0 row -->
+  <rect x="16" y="72" width="412" height="28" rx="6" fill="#FEF2F2" stroke="#F87171" stroke-width="1.1"/>
+  <text x="24" y="90" class="bodyb">World 0</text>
+  <text x="72" y="90" class="small">(original):</text>
+  <rect x="135" y="76" width="144" height="20" rx="5" fill="#D1FAE5" stroke="#059669" stroke-width="1.1"/>
+  <text x="207" y="89.5" text-anchor="middle" class="small"><tspan class="math">A</tspan><tspan dy="2.2" font-size="8" class="math">t</tspan><tspan dy="-5.2" font-size="8" class="mrm">0</tspan><tspan dy="3"> = </tspan><tspan class="math">g</tspan><tspan dy="2.2" font-size="8" class="math">t</tspan><tspan dy="-5.2" font-size="8" class="mrm">0</tspan><tspan dy="3">(</tspan><tspan class="math">H</tspan><tspan dy="2.2" font-size="8" class="math">t</tspan><tspan dy="-5.2" font-size="8" class="mrm">0</tspan><tspan dy="3">, </tspan><tspan class="math">U</tspan><tspan dy="2.2" font-size="8" class="math">t</tspan><tspan dy="-2.2">)</tspan></text>
+  <line x1="279" y1="86" x2="294" y2="86" stroke="#475569" stroke-width="1.2" marker-end="url(#arr)"/>
+  <rect x="296" y="76" width="124" height="20" rx="5" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.0"/>
+  <text x="358" y="89.5" text-anchor="middle" class="small">next <tspan class="math">H</tspan><tspan dy="2.2" font-size="7.5" class="math">t+1</tspan><tspan dy="-5.2" font-size="8" class="mrm">0</tspan><tspan dy="3"> via </tspan><tspan class="math">E</tspan><tspan dy="2.2" font-size="8" class="math">t</tspan></text>
+
+  <!-- World A row -->
+  <rect x="16" y="106" width="412" height="28" rx="6" fill="#EFF6FF" stroke="#60A5FA" stroke-width="1.1"/>
+  <text x="24" y="124" class="bodyb">World A</text>
+  <text x="72" y="124" class="small">(repair A):</text>
+  <rect x="135" y="110" width="144" height="20" rx="5" fill="#D1FAE5" stroke="#059669" stroke-width="1.1"/>
+  <text x="207" y="123.5" text-anchor="middle" class="small"><tspan class="math">A</tspan><tspan dy="2.2" font-size="8" class="math">t</tspan><tspan dy="-5.2" font-size="8" class="math">A</tspan><tspan dy="3"> = </tspan><tspan class="math">g</tspan><tspan dy="2.2" font-size="8" class="math">t</tspan><tspan dy="-5.2" font-size="8" class="math">A</tspan><tspan dy="3">(</tspan><tspan class="math">H</tspan><tspan dy="2.2" font-size="8" class="math">t</tspan><tspan dy="-5.2" font-size="8" class="math">A</tspan><tspan dy="3">, </tspan><tspan class="math">U</tspan><tspan dy="2.2" font-size="8" class="math">t</tspan><tspan dy="-2.2">)</tspan></text>
+  <line x1="279" y1="120" x2="294" y2="120" stroke="#475569" stroke-width="1.2" marker-end="url(#arr)"/>
+  <rect x="296" y="110" width="124" height="20" rx="5" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.0"/>
+  <text x="358" y="123.5" text-anchor="middle" class="small">Lock <tspan class="mcal">I</tspan><tspan dy="2.2" font-size="8" class="math">A</tspan><tspan dy="-2.2"> (shared </tspan><tspan class="math">E</tspan><tspan dy="2.2" font-size="8" class="math">t</tspan><tspan dy="-2.2">)</tspan></text>
+
+  <!-- World B row -->
+  <rect x="16" y="140" width="412" height="28" rx="6" fill="#EFF6FF" stroke="#60A5FA" stroke-width="1.1"/>
+  <text x="24" y="158" class="bodyb">World B</text>
+  <text x="72" y="158" class="small">(repair B):</text>
+  <rect x="135" y="144" width="144" height="20" rx="5" fill="#D1FAE5" stroke="#059669" stroke-width="1.1"/>
+  <text x="207" y="157.5" text-anchor="middle" class="small"><tspan class="math">A</tspan><tspan dy="2.2" font-size="8" class="math">t</tspan><tspan dy="-5.2" font-size="8" class="math">B</tspan><tspan dy="3"> = </tspan><tspan class="math">g</tspan><tspan dy="2.2" font-size="8" class="math">t</tspan><tspan dy="-5.2" font-size="8" class="math">B</tspan><tspan dy="3">(</tspan><tspan class="math">H</tspan><tspan dy="2.2" font-size="8" class="math">t</tspan><tspan dy="-5.2" font-size="8" class="math">B</tspan><tspan dy="3">, </tspan><tspan class="math">U</tspan><tspan dy="2.2" font-size="8" class="math">t</tspan><tspan dy="-2.2">)</tspan></text>
+  <line x1="279" y1="154" x2="294" y2="154" stroke="#475569" stroke-width="1.2" marker-end="url(#arr)"/>
+  <rect x="296" y="144" width="124" height="20" rx="5" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.0"/>
+  <text x="358" y="157.5" text-anchor="middle" class="small">Lock <tspan class="mcal">I</tspan><tspan dy="2.2" font-size="8" class="math">B</tspan><tspan dy="-2.2"> (shared </tspan><tspan class="math">E</tspan><tspan dy="2.2" font-size="8" class="math">t</tspan><tspan dy="-2.2">)</tspan></text>
+
+  <!-- Three aligned horizontal arrows from rows to evaluator card -->
+  <line x1="428" y1="86" x2="443" y2="86" stroke="#475569" stroke-width="1.2" marker-end="url(#arr)"/>
+  <line x1="428" y1="120" x2="443" y2="120" stroke="#475569" stroke-width="1.2" marker-end="url(#arr)"/>
+  <line x1="428" y1="154" x2="443" y2="154" stroke="#475569" stroke-width="1.2" marker-end="url(#arr)"/>
+
+  <!-- Right-hand Common Evaluator card (clean vertical layout, zero collisions, generous Rescue padding) -->
+  <rect x="445" y="38" width="117" height="130" rx="8" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+  <text x="503.5" y="55" text-anchor="middle" class="subh">Common</text>
+  <text x="503.5" y="70" text-anchor="middle" class="subh">evaluator <tspan class="math">y</tspan></text>
+  <line x1="457" y1="77" x2="550" y2="77" stroke="#CBD5E1" stroke-width="1.0"/>
+  <rect x="454" y="83" width="99" height="33" rx="5" fill="#F8FAFC" stroke="#94A3B8" stroke-width="0.9"/>
+  <text x="503.5" y="96.5" text-anchor="middle" class="small">Outcomes</text>
+  <text x="503.5" y="110.5" text-anchor="middle" class="small">(<tspan class="math">Y</tspan><tspan dy="-3" font-size="8" class="mrm">0</tspan><tspan dy="3">, </tspan><tspan class="math">Y</tspan><tspan dy="-3" font-size="8" class="math">A</tspan><tspan dy="3">, </tspan><tspan class="math">Y</tspan><tspan dy="-3" font-size="8" class="math">B</tspan><tspan dy="3">)</tspan></text>
+  <line x1="503.5" y1="116" x2="503.5" y2="123" stroke="#475569" stroke-width="1.1" marker-end="url(#arr-light)"/>
+  <rect x="452" y="125" width="103" height="36" rx="5" fill="#F3E8FF" stroke="#7C3AED" stroke-width="1.2"/>
+  <text x="503.5" y="140" text-anchor="middle" class="bodyb">Rescue <tspan class="math">R</tspan><tspan dy="2.5" font-size="8.5" class="math">w</tspan></text>
+  <text x="503.5" y="155" text-anchor="middle" class="small">Pr(<tspan class="math">Y</tspan><tspan dy="-3" font-size="7.5" class="mrm">0</tspan><tspan dy="3">=0, </tspan><tspan class="math">Y</tspan><tspan dy="-3" font-size="7.5" class="math">w</tspan><tspan dy="3">=1)</tspan></text>
+
+  <!-- ================= PANEL (b): Replay Classes & Bounds ================= -->
+  <rect x="6" y="186" width="276" height="256" rx="9" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <path d="M 15 186 L 273 186 Q 282 186 282 195 L 282 210 L 6 210 L 6 195 Q 6 186 15 186 Z" fill="#E2E8F0"/>
+  <text x="144" y="202.5" text-anchor="middle" class="title">(b) Replay Classes &amp; Bounds</text>
+
+  <!-- Outer: Bicausal -->
+  <rect x="16" y="218" width="256" height="216" rx="8" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.4"/>
+  <text x="144" y="236" text-anchor="middle" class="subh">Bicausal Couplings <tspan class="mcal">G</tspan><tspan dy="-4" font-size="8.5" class="mrm">fix</tspan></text>
+  <text x="144" y="253" text-anchor="middle" class="small">Backward DP gives [<tspan class="math">L</tspan>, <tspan class="math">U</tspan>] (Thm. 2(a))</text>
+  <text x="144" y="268" text-anchor="middle" class="small">Sound outer bound on all <tspan class="mcal">G</tspan><tspan dy="2.5" font-size="8" class="mrm">loc</tspan><tspan dy="-6" font-size="8" class="mrm">fix</tspan></text>
+
+  <!-- Centered subset separator 1 -->
+  <text x="144" y="286" text-anchor="middle" class="small" font-weight="700">⊇ (strict on some instances: Thms. 1, 2(c))</text>
+
+  <!-- Middle: Own-History -->
+  <rect x="26" y="294" width="236" height="130" rx="8" fill="#ECFDF5" stroke="#0D9488" stroke-width="1.4"/>
+  <text x="144" y="311" text-anchor="middle" class="subh">Own-History Replay <tspan class="mcal">G</tspan><tspan dy="2.5" font-size="8.5" class="mrm">loc</tspan><tspan dy="-6.5" font-size="8.5" class="mrm">fix</tspan></text>
+  <text x="144" y="328" text-anchor="middle" class="small">Shared-tape maps <tspan class="math">g</tspan><tspan dy="2" font-size="7.5" class="math">t</tspan><tspan dy="-5" font-size="7.5" class="mrm">0</tspan><tspan dy="3">, </tspan><tspan class="math">g</tspan><tspan dy="2" font-size="7.5" class="math">t</tspan><tspan dy="-5" font-size="7.5" class="math">A</tspan><tspan dy="3">, </tspan><tspan class="math">g</tspan><tspan dy="2" font-size="7.5" class="math">t</tspan><tspan dy="-5" font-size="7.5" class="math">B</tspan><tspan dy="3"> (Def. 5)</tspan></text>
+  <text x="144" y="343" text-anchor="middle" class="small">Forest attains endpoint (Thm. 2(b))</text>
+
+  <!-- Centered subset separator 2 -->
+  <text x="144" y="361" text-anchor="middle" class="small" font-weight="700">⊇ (strict on some instances: Rem. 1)</text>
+
+  <!-- Inner: Prompt-Invariant -->
+  <rect x="38" y="369" width="212" height="45" rx="7" fill="#FEF3C7" stroke="#D97706" stroke-width="1.4"/>
+  <text x="144" y="387" text-anchor="middle" class="subh">Prompt-Invariant <tspan class="mcal">G</tspan><tspan dy="2.5" font-size="8.5" class="mrm">loc</tspan><tspan dy="-6.5" font-size="8.5" class="mrm">fix,×</tspan></text>
+  <text x="144" y="404" text-anchor="middle" class="small">Same <tspan class="math">A</tspan>/<tspan class="math">B</tspan> map on <tspan class="mcal">J</tspan><tspan dy="2.5" font-size="8" class="math">AB</tspan><tspan dy="-2.5"> (Def. 7)</tspan></text>
+
+  <!-- ================= PANEL (c): Three-Way Certified Audit ================= -->
+  <rect x="292" y="186" width="278" height="256" rx="9" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <path d="M 301 186 L 561 186 Q 570 186 570 195 L 570 210 L 292 210 L 292 195 Q 292 186 301 186 Z" fill="#E2E8F0"/>
+  <text x="431" y="202.5" text-anchor="middle" class="title">(c) Three-Way Certified Audit (Thm. 3)</text>
+
+  <!-- Top two input boxes -->
+  <rect x="302" y="218" width="124" height="35" rx="6" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.3"/>
+  <text x="364" y="233" text-anchor="middle" class="bodyb">DP Outer Bounds</text>
+  <text x="364" y="247" text-anchor="middle" class="small">[<tspan class="math">L</tspan><tspan dy="2" font-size="8" class="math">w</tspan><tspan dy="-2">, </tspan><tspan class="math">U</tspan><tspan dy="2" font-size="8" class="math">w</tspan><tspan dy="-2">] (</tspan><tspan class="math">w</tspan> = <tspan class="math">A</tspan>, <tspan class="math">B</tspan>)</text>
+
+  <rect x="434" y="218" width="126" height="35" rx="6" fill="#ECFDF5" stroke="#0D9488" stroke-width="1.3"/>
+  <text x="497" y="233" text-anchor="middle" class="bodyb">Locked Witnesses</text>
+  <text x="497" y="247" text-anchor="middle" class="small"><tspan class="math">Γ</tspan><tspan dy="2.5" font-size="7.5" class="mcal">M</tspan><tspan dy="1.5" font-size="6.5">1</tspan><tspan dy="-4">, </tspan><tspan class="math">Γ</tspan><tspan dy="2.5" font-size="7.5" class="mcal">M</tspan><tspan dy="1.5" font-size="6.5">2</tspan><tspan dy="-4"> ∈ </tspan><tspan class="mcal">G</tspan><tspan dy="2" font-size="7.5" class="mrm">loc</tspan><tspan dy="-5.5" font-size="7.5" class="mrm">fix</tspan></text>
+
+  <!-- Arrows into Finite-Sample CIs -->
+  <line x1="364" y1="253" x2="364" y2="265" stroke="#475569" stroke-width="1.2" marker-end="url(#arr)"/>
+  <line x1="497" y1="253" x2="497" y2="265" stroke="#475569" stroke-width="1.2" marker-end="url(#arr)"/>
+
+  <!-- Simultaneous Finite-Sample CIs -->
+  <rect x="302" y="267" width="258" height="24" rx="6" fill="#F3E8FF" stroke="#7C3AED" stroke-width="1.3"/>
+  <text x="431" y="283" text-anchor="middle" class="bodyb">Simultaneous Finite-Sample CIs (Thm. 4)</text>
+
+  <!-- Single clean arrow into grouped three-way outcome block -->
+  <line x1="431" y1="291" x2="431" y2="300" stroke="#475569" stroke-width="1.2" marker-end="url(#arr)"/>
+  <rect x="298" y="301" width="266" height="104" rx="7" fill="none" stroke="#94A3B8" stroke-width="1.0" stroke-dasharray="3,2"/>
+
+  <!-- Outcome 1 -->
+  <rect x="302" y="305" width="258" height="32" rx="6" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.2"/>
+  <text x="311" y="319" class="bodyb">1. Certified Ordering</text>
+  <text x="311" y="332" class="small"><tspan class="math">L</tspan><tspan dy="2" font-size="8" class="math">A</tspan><tspan dy="-2"> &gt; </tspan><tspan class="math">U</tspan><tspan dy="2" font-size="8" class="math">B</tspan><tspan dy="-2"> or </tspan><tspan class="math">L</tspan><tspan dy="2" font-size="8" class="math">B</tspan><tspan dy="-2"> &gt; </tspan><tspan class="math">U</tspan><tspan dy="2" font-size="8" class="math">A</tspan><tspan dy="-2"> (holds on all </tspan><tspan class="mcal">G</tspan><tspan dy="-3.5" font-size="7.5" class="mrm">fix</tspan><tspan dy="3.5">)</tspan></text>
+
+  <!-- Outcome 2 -->
+  <rect x="302" y="342" width="258" height="32" rx="6" fill="#FEF3C7" stroke="#D97706" stroke-width="1.2"/>
+  <text x="311" y="356" class="bodyb">2. Certified Executable Reversal</text>
+  <text x="311" y="369" class="small"><tspan class="mcal">M</tspan><tspan dy="2" font-size="8">1</tspan><tspan dy="-2">: </tspan><tspan class="math">R</tspan><tspan dy="2" font-size="8" class="math">A</tspan><tspan dy="-2">&gt;</tspan><tspan class="math">R</tspan><tspan dy="2" font-size="8" class="math">B</tspan><tspan dy="-2"> and </tspan><tspan class="mcal">M</tspan><tspan dy="2" font-size="8">2</tspan><tspan dy="-2">: </tspan><tspan class="math">R</tspan><tspan dy="2" font-size="8" class="math">B</tspan><tspan dy="-2">&gt;</tspan><tspan class="math">R</tspan><tspan dy="2" font-size="8" class="math">A</tspan><tspan dy="-2"> (or vice versa)</tspan></text>
+
+  <!-- Outcome 3 -->
+  <rect x="302" y="379" width="258" height="22" rx="6" fill="#E2E8F0" stroke="#64748B" stroke-width="1.1"/>
+  <text x="311" y="394" class="bodyb">3. Unresolved (neither certificate holds)</text>
+
+  <!-- Per-trace & Externalization sub-box -->
+  <line x1="431" y1="401" x2="431" y2="410" stroke="#64748B" stroke-width="1.0" stroke-dasharray="2,2"/>
+  <rect x="302" y="411" width="258" height="23" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.0"/>
+  <text x="431" y="426" text-anchor="middle" class="small">Per-trace DP (Thm. 2(d)) &amp; Externalization (Prop. 3)</text>
+</svg>

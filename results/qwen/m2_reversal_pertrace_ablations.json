@@ -1,0 +1,1659 @@
+{
+  "schema_version": 2,
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "backend": "vllm",
+  "seed": 64131,
+  "menu_token_ids": {
+    "2": [
+      [
+        32,
+        362
+      ],
+      [
+        33,
+        425
+      ]
+    ],
+    "3": [
+      [
+        32,
+        362
+      ],
+      [
+        33,
+        425
+      ],
+      [
+        34,
+        356
+      ]
+    ]
+  },
+  "stage": "m2_all",
+  "split": "heldout",
+  "temperatures": [
+    0.7,
+    1.0,
+    1.3
+  ],
+  "tasks": {
+    "inventory": {
+      "instances": 120,
+      "seeds": [
+        5000,
+        5001,
+        5002,
+        5003,
+        5004,
+        5005,
+        5006,
+        5007,
+        5008,
+        5009,
+        5010,
+        5011,
+        5012,
+        5013,
+        5014,
+        5015,
+        5016,
+        5017,
+        5018,
+        5019,
+        5020,
+        5021,
+        5022,
+        5023,
+        5024,
+        5025,
+        5026,
+        5027,
+        5028,
+        5029,
+        5030,
+        5031,
+        5032,
+        5033,
+        5034,
+        5035,
+        5036,
+        5037,
+        5038,
+        5039,
+        5040,
+        5041,
+        5042,
+        5043,
+        5044,
+        5045,
+        5046,
+        5047,
+        5048,
+        5049,
+        5050,
+        5051,
+        5052,
+        5053,
+        5054,
+        5055,
+        5056,
+        5057,
+        5058,
+        5059,
+        5060,
+        5061,
+        5062,
+        5063,
+        5064,
+        5065,
+        5066,
+        5067,
+        5068,
+        5069,
+        5070,
+        5071,
+        5072,
+        5073,
+        5074,
+        5075,
+        5076,
+        5077,
+        5078,
+        5079,
+        5080,
+        5081,
+        5082,
+        5083,
+        5084,
+        5085,
+        5086,
+        5087,
+        5088,
+        5089,
+        5090,
+        5091,
+        5092,
+        5093,
+        5094,
+        5095,
+        5096,
+        5097,
+        5098,
+        5099,
+        5100,
+        5101,
+        5102,
+        5103,
+        5104,
+        5105,
+        5106,
+        5107,
+        5108,
+        5109,
+        5110,
+        5111,
+        5112,
+        5113,
+        5114,
+        5115,
+        5116,
+        5117,
+        5118,
+        5119
+      ],
+      "records": "m2_all_inventory.jsonl",
+      "max_spot_error": null,
+      "elapsed_seconds": 224.39755438501015,
+      "confirmatory_pooled_reversal": {
+        "estimand": "uniform held-out instance, A-B for two locked maps",
+        "temperature": 1.0,
+        "episodes_per_witness": 2000,
+        "pairs": {
+          "route_fix/verify_fix": {
+            "per_model_task": {
+              "ci_low_for_min_diff": -0.009438242130499194,
+              "ci_high_for_min_diff": 0.06125293127994651,
+              "ci_low_for_max_diff": 0.03636747876842097,
+              "ci_high_for_max_diff": 0.10212736842266308,
+              "fixed_witness_ci": [
+                [
+                  0.03636747876842097,
+                  0.10212736842266308
+                ],
+                [
+                  -0.009438242130499194,
+                  0.06125293127994651
+                ]
+              ],
+              "hoeffding_ci": [
+                [
+                  -0.009073444011968412,
+                  0.14807344401196842
+                ],
+                [
+                  -0.05257344401196842,
+                  0.10457344401196841
+                ]
+              ],
+              "trinomial_counts": [
+                [
+                  60,
+                  1741,
+                  199
+                ],
+                [
+                  113,
+                  1722,
+                  165
+                ]
+              ],
+              "alpha": 0.008333333333333333,
+              "estimand": "min/max over the two locked witness means A-B",
+              "hoeffding_reversal": false,
+              "decision": "Unresolved"
+            },
+            "global": {
+              "ci_low_for_min_diff": -0.013899051738806276,
+              "ci_high_for_min_diff": 0.06566832531367968,
+              "ci_low_for_max_diff": 0.03217748859761099,
+              "ci_high_for_max_diff": 0.10619549566772678,
+              "fixed_witness_ci": [
+                [
+                  0.03217748859761099,
+                  0.10619549566772678
+                ],
+                [
+                  -0.013899051738806276,
+                  0.06566832531367968
+                ]
+              ],
+              "hoeffding_ci": [
+                [
+                  -0.01744872319374119,
+                  0.1564487231937412
+                ],
+                [
+                  -0.0609487231937412,
+                  0.11294872319374119
+                ]
+              ],
+              "trinomial_counts": [
+                [
+                  60,
+                  1741,
+                  199
+                ],
+                [
+                  113,
+                  1722,
+                  165
+                ]
+              ],
+              "alpha": 0.0020833333333333333,
+              "estimand": "min/max over the two locked witness means A-B",
+              "hoeffding_reversal": false,
+              "decision": "Unresolved"
+            }
+          },
+          "route_fix/route_alt": {
+            "per_model_task": {
+              "ci_low_for_min_diff": -0.003918107465841238,
+              "ci_high_for_min_diff": 0.05672180438955547,
+              "ci_low_for_max_diff": 0.06281365965375037,
+              "ci_high_for_max_diff": 0.11041041470723617,
+              "fixed_witness_ci": [
+                [
+                  0.06281365965375037,
+                  0.11041041470723617
+                ],
+                [
+                  -0.003918107465841238,
+                  0.05672180438955547
+                ]
+              ],
+              "hoeffding_ci": [
+                [
+                  0.008426555988031575,
+                  0.1655734440119684
+                ],
+                [
+                  -0.05207344401196842,
+                  0.10507344401196841
+                ]
+              ],
+              "trinomial_counts": [
+                [
+                  5,
+                  1816,
+                  179
+                ],
+                [
+                  74,
+                  1799,
+                  127
+                ]
+              ],
+              "alpha": 0.008333333333333333,
+              "estimand": "min/max over the two locked witness means A-B",
+              "hoeffding_reversal": false,
+              "decision": "Unresolved"
+            },
+            "global": {
+              "ci_low_for_min_diff": -0.0077466062053582405,
+              "ci_high_for_min_diff": 0.06050359091110828,
+              "ci_low_for_max_diff": 0.0597252255024021,
+              "ci_high_for_max_diff": 0.11336199886856584,
+              "fixed_witness_ci": [
+                [
+                  0.0597252255024021,
+                  0.11336199886856584
+                ],
+                [
+                  -0.0077466062053582405,
+                  0.06050359091110828
+                ]
+              ],
+              "hoeffding_ci": [
+                [
+                  5.127680625879871e-05,
+                  0.1739487231937412
+                ],
+                [
+                  -0.0604487231937412,
+                  0.11344872319374119
+                ]
+              ],
+              "trinomial_counts": [
+                [
+                  5,
+                  1816,
+                  179
+                ],
+                [
+                  74,
+                  1799,
+                  127
+                ]
+              ],
+              "alpha": 0.0020833333333333333,
+              "estimand": "min/max over the two locked witness means A-B",
+              "hoeffding_reversal": false,
+              "decision": "Unresolved"
+            }
+          },
+          "route_fix/joint_fix": {
+            "per_model_task": {
+              "ci_low_for_min_diff": -0.07637841455800595,
+              "ci_high_for_min_diff": -0.026204426166148913,
+              "ci_low_for_max_diff": -0.02977168418311721,
+              "ci_high_for_max_diff": 0.013840669786717729,
+              "fixed_witness_ci": [
+                [
+                  -0.02977168418311721,
+                  0.013840669786717729
+                ],
+                [
+                  -0.07637841455800595,
+                  -0.026204426166148913
+                ]
+              ],
+              "hoeffding_ci": [
+                [
+                  -0.08657344401196843,
+                  0.07057344401196841
+                ],
+                [
+                  -0.1300734440119684,
+                  0.02707344401196842
+                ]
+              ],
+              "trinomial_counts": [
+                [
+                  57,
+                  1902,
+                  41
+                ],
+                [
+                  128,
+                  1847,
+                  25
+                ]
+              ],
+              "alpha": 0.008333333333333333,
+              "estimand": "min/max over the two locked witness means A-B",
+              "hoeffding_reversal": false,
+              "decision": "Unresolved"
+            },
+            "global": {
+              "ci_low_for_min_diff": -0.07948505175995249,
+              "ci_high_for_min_diff": -0.023006482356504345,
+              "ci_low_for_max_diff": -0.03250085406416584,
+              "ci_high_for_max_diff": 0.01658421002461301,
+              "fixed_witness_ci": [
+                [
+                  -0.03250085406416584,
+                  0.01658421002461301
+                ],
+                [
+                  -0.07948505175995249,
+                  -0.023006482356504345
+                ]
+              ],
+              "hoeffding_ci": [
+                [
+                  -0.0949487231937412,
+                  0.07894872319374119
+                ],
+                [
+                  -0.13844872319374119,
+                  0.0354487231937412
+                ]
+              ],
+              "trinomial_counts": [
+                [
+                  57,
+                  1902,
+                  41
+                ],
+                [
+                  128,
+                  1847,
+                  25
+                ]
+              ],
+              "alpha": 0.0020833333333333333,
+              "estimand": "min/max over the two locked witness means A-B",
+              "hoeffding_reversal": false,
+              "decision": "Unresolved"
+            }
+          },
+          "verify_fix/route_alt": {
+            "per_model_task": {
+              "ci_low_for_min_diff": -0.07207429390336753,
+              "ci_high_for_min_diff": -0.011613766971186254,
+              "ci_low_for_max_diff": 0.027525528950060607,
+              "ci_high_for_max_diff": 0.08704393262165416,
+              "fixed_witness_ci": [
+                [
+                  0.027525528950060607,
+                  0.08704393262165416
+                ],
+                [
+                  -0.07207429390336753,
+                  -0.011613766971186254
+                ]
+              ],
+              "hoeffding_ci": [
+                [
+                  -0.021073444011968416,
+                  0.13607344401196841
+                ],
+                [
+                  -0.12057344401196843,
+                  0.036573444011968416
+                ]
+              ],
+              "trinomial_counts": [
+                [
+                  47,
+                  1791,
+                  162
+                ],
+                [
+                  145,
+                  1794,
+                  61
+                ]
+              ],
+              "alpha": 0.008333333333333333,
+              "estimand": "min/max over the two locked witness means A-B",
+              "hoeffding_reversal": false,
+              "decision": "Certified Executable Reversal"
+            },
+            "global": {
+              "ci_low_for_min_diff": -0.07583181839652897,
+              "ci_high_for_min_diff": -0.007782209664014814,
+              "ci_low_for_max_diff": 0.023738321468542024,
+              "ci_high_for_max_diff": 0.09072973984408723,
+              "fixed_witness_ci": [
+                [
+                  0.023738321468542024,
+                  0.09072973984408723
+                ],
+                [
+                  -0.07583181839652897,
+                  -0.007782209664014814
+                ]
+              ],
+              "hoeffding_ci": [
+                [
+                  -0.029448723193741193,
+                  0.1444487231937412
+                ],
+                [
+                  -0.1289487231937412,
+                  0.04494872319374119
+                ]
+              ],
+              "trinomial_counts": [
+                [
+                  47,
+                  1791,
+                  162
+                ],
+                [
+                  145,
+                  1794,
+                  61
+                ]
+              ],
+              "alpha": 0.0020833333333333333,
+              "estimand": "min/max over the two locked witness means A-B",
+              "hoeffding_reversal": false,
+              "decision": "Certified Executable Reversal"
+            }
+          },
+          "verify_fix/joint_fix": {
+            "per_model_task": {
+              "ci_low_for_min_diff": -0.1453606793461304,
+              "ci_high_for_min_diff": -0.08377450151801721,
+              "ci_low_for_max_diff": -0.06674554679049341,
+              "ci_high_for_max_diff": 0.004965891984240356,
+              "fixed_witness_ci": [
+                [
+                  -0.06674554679049341,
+                  0.004965891984240356
+                ],
+                [
+                  -0.1453606793461304,
+                  -0.08377450151801721
+                ]
+              ],
+              "hoeffding_ci": [
+                [
+                  -0.10957344401196842,
+                  0.04757344401196842
+                ],
+                [
+                  -0.1935734440119684,
+                  -0.036426555988031586
+                ]
+              ],
+              "trinomial_counts": [
+                [
+                  175,
+                  1712,
+                  113
+                ],
+                [
+                  253,
+                  1724,
+                  23
+                ]
+              ],
+              "alpha": 0.008333333333333333,
+              "estimand": "min/max over the two locked witness means A-B",
+              "hoeffding_reversal": false,
+              "decision": "Unresolved"
+            },
+            "global": {
+              "ci_low_for_min_diff": -0.14913349773848633,
+              "ci_high_for_min_diff": -0.07980019729857202,
+              "ci_low_for_max_diff": -0.07122098269118336,
+              "ci_high_for_max_diff": 0.009495435880708725,
+              "fixed_witness_ci": [
+                [
+                  -0.07122098269118336,
+                  0.009495435880708725
+                ],
+                [
+                  -0.14913349773848633,
+                  -0.07980019729857202
+                ]
+              ],
+              "hoeffding_ci": [
+                [
+                  -0.1179487231937412,
+                  0.055948723193741196
+                ],
+                [
+                  -0.2019487231937412,
+                  -0.02805127680625881
+                ]
+              ],
+              "trinomial_counts": [
+                [
+                  175,
+                  1712,
+                  113
+                ],
+                [
+                  253,
+                  1724,
+                  23
+                ]
+              ],
+              "alpha": 0.0020833333333333333,
+              "estimand": "min/max over the two locked witness means A-B",
+              "hoeffding_reversal": false,
+              "decision": "Unresolved"
+            }
+          },
+          "route_alt/joint_fix": {
+            "per_model_task": {
+              "ci_low_for_min_diff": -0.1635715495036716,
+              "ci_high_for_min_diff": -0.10438164441171968,
+              "ci_low_for_max_diff": -0.0703491101175688,
+              "ci_high_for_max_diff": -0.0063698184964778234,
+              "fixed_witness_ci": [
+                [
+                  -0.0703491101175688,
+                  -0.0063698184964778234
+                ],
+                [
+                  -0.1635715495036716,
+                  -0.10438164441171968
+                ]
+              ],
+              "hoeffding_ci": [
+                [
+                  -0.11707344401196842,
+                  0.04007344401196842
+                ],
+                [
+                  -0.21307344401196843,
+                  -0.05592655598803159
+                ]
+              ],
+              "trinomial_counts": [
+                [
+                  153,
+                  1771,
+                  76
+                ],
+                [
+                  280,
+                  1709,
+                  11
+                ]
+              ],
+              "alpha": 0.008333333333333333,
+              "estimand": "min/max over the two locked witness means A-B",
+              "hoeffding_reversal": false,
+              "decision": "Unresolved"
+            },
+            "global": {
+              "ci_low_for_min_diff": -0.16718873972484818,
+              "ci_high_for_min_diff": -0.10053216673972526,
+              "ci_low_for_max_diff": -0.07433092294664184,
+              "ci_high_for_max_diff": -0.0023203721268316227,
+              "fixed_witness_ci": [
+                [
+                  -0.07433092294664184,
+                  -0.0023203721268316227
+                ],
+                [
+                  -0.16718873972484818,
+                  -0.10053216673972526
+                ]
+              ],
+              "hoeffding_ci": [
+                [
+                  -0.1254487231937412,
+                  0.048448723193741196
+                ],
+                [
+                  -0.2214487231937412,
+                  -0.04755127680625881
+                ]
+              ],
+              "trinomial_counts": [
+                [
+                  153,
+                  1771,
+                  76
+                ],
+                [
+                  280,
+                  1709,
+                  11
+                ]
+              ],
+              "alpha": 0.0020833333333333333,
+              "estimand": "min/max over the two locked witness means A-B",
+              "hoeffding_reversal": false,
+              "decision": "Unresolved"
+            }
+          }
+        }
+      },
+      "pointwise_instance_diagnostics": {
+        "primary_decisions": {
+          "Unresolved": 584,
+          "Certified Executable Reversal": 136
+        },
+        "alpha": 0.05,
+        "note": "Each interval covers two locked means for one instance, pair and temperature. No familywise guarantee across instances."
+      },
+      "width_summaries": {
+        "0.7": {
+          "route_fix": {
+            "failing_trace_width": {
+              "mean": 0.028230896520874165,
+              "median": 0.00018082853727594404,
+              "p90": 0.05876146625358507,
+              "frac_narrow_lt_0.1": 0.9453159534505879
+            },
+            "mean_width_reduction_by_depth": [
+              0.0,
+              0.0063144236546432975,
+              0.014235156262559312
+            ]
+          },
+          "verify_fix": {
+            "failing_trace_width": {
+              "mean": 0.046320059426812304,
+              "median": 0.0016699496594635968,
+              "p90": 0.1311714548483738,
+              "frac_narrow_lt_0.1": 0.8842467675205079
+            },
+            "mean_width_reduction_by_depth": [
+              0.0,
+              9.857204751514045e-19,
+              0.02335644153362825
+            ]
+          },
+          "route_alt": {
+            "failing_trace_width": {
+              "mean": 0.08423766063543286,
+              "median": 0.00019216813660190854,
+              "p90": 0.23304281904328245,
+              "frac_narrow_lt_0.1": 0.795723915604262
+            },
+            "mean_width_reduction_by_depth": [
+              0.0,
+              0.040199014344083725,
+              0.042476024856354634
+            ]
+          },
+          "joint_fix": {
+            "failing_trace_width": {
+              "mean": 0.05281068483140274,
+              "median": 0.0021628776082434076,
+              "p90": 0.12288566653830368,
+              "frac_narrow_lt_0.1": 0.8806618590338153
+            },
+            "mean_width_reduction_by_depth": [
+              0.0,
+              0.005018254764726658,
+              0.025741896493621554
+            ]
+          }
+        },
+        "1.0": {
+          "route_fix": {
+            "failing_trace_width": {
+              "mean": 0.06779346801898906,
+              "median": 0.003279645995112629,
+              "p90": 0.176009090637107,
+              "frac_narrow_lt_0.1": 0.7925658959075212
+            },
+            "mean_width_reduction_by_depth": [
+              0.0,
+              0.01755494789568892,
+              0.034332890062069056
+            ]
+          },
+          "verify_fix": {
+            "failing_trace_width": {
+              "mean": 0.0808318120377824,
+              "median": 0.011998175667400614,
+              "p90": 0.2777390177996528,
+              "frac_narrow_lt_0.1": 0.8275340064198671
+            },
+            "mean_width_reduction_by_depth": [
+              0.0,
+              -1.0408340855860842e-18,
+              0.04093594556091569
+            ]
+          },
+          "route_alt": {
+            "failing_trace_width": {
+              "mean": 0.128998841362996,
+              "median": 0.003808815356453409,
+              "p90": 0.4570368325133129,
+              "frac_narrow_lt_0.1": 0.7090589325054641
+            },
+            "mean_width_reduction_by_depth": [
+              0.0,
+              0.06155020309222036,
+              0.0653293476210641
+            ]
+          },
+          "joint_fix": {
+            "failing_trace_width": {
+              "mean": 0.09956614001770567,
+              "median": 0.016686444300598204,
+              "p90": 0.29093370677712954,
+              "frac_narrow_lt_0.1": 0.765572442478057
+            },
+            "mean_width_reduction_by_depth": [
+              0.0,
+              0.012052309721390275,
+              0.04704304486221522
+            ]
+          }
+        },
+        "1.3": {
+          "route_fix": {
+            "failing_trace_width": {
+              "mean": 0.11325813045960625,
+              "median": 0.014236789334322902,
+              "p90": 0.33882174495033346,
+              "frac_narrow_lt_0.1": 0.6817274057402049
+            },
+            "mean_width_reduction_by_depth": [
+              0.0,
+              0.03190549395006549,
+              0.05749736328172667
+            ]
+          },
+          "verify_fix": {
+            "failing_trace_width": {
+              "mean": 0.12599708162948592,
+              "median": 0.034582159459057356,
+              "p90": 0.41814399973869976,
+              "frac_narrow_lt_0.1": 0.7280819391516054
+            },
+            "mean_width_reduction_by_depth": [
+              0.0,
+              1.3010426069826053e-18,
+              0.06396450255261528
+            ]
+          },
+          "route_alt": {
+            "failing_trace_width": {
+              "mean": 0.16926517153508247,
+              "median": 0.015461171665189755,
+              "p90": 0.6150120538706917,
+              "frac_narrow_lt_0.1": 0.6485451035957557
+            },
+            "mean_width_reduction_by_depth": [
+              0.0,
+              0.08044768240624448,
+              0.08593026407201258
+            ]
+          },
+          "joint_fix": {
+            "failing_trace_width": {
+              "mean": 0.16029141375796443,
+              "median": 0.050324174010189064,
+              "p90": 0.4583529423198448,
+              "frac_narrow_lt_0.1": 0.5928095791092024
+            },
+            "mean_width_reduction_by_depth": [
+              0.0,
+              0.018749341005377018,
+              0.07439233774076465
+            ]
+          }
+        }
+      }
+    },
+    "sqlite": {
+      "instances": 80,
+      "seeds": [
+        6000,
+        6001,
+        6002,
+        6003,
+        6004,
+        6005,
+        6006,
+        6007,
+        6008,
+        6009,
+        6010,
+        6011,
+        6012,
+        6013,
+        6014,
+        6015,
+        6016,
+        6017,
+        6018,
+        6019,
+        6020,
+        6021,
+        6022,
+        6023,
+        6024,
+        6025,
+        6026,
+        6027,
+        6028,
+        6029,
+        6030,
+        6031,
+        6032,
+        6033,
+        6034,
+        6035,
+        6036,
+        6037,
+        6038,
+        6039,
+        6040,
+        6041,
+        6042,
+        6043,
+        6044,
+        6045,
+        6046,
+        6047,
+        6048,
+        6049,
+        6050,
+        6051,
+        6052,
+        6053,
+        6054,
+        6055,
+        6056,
+        6057,
+        6058,
+        6059,
+        6060,
+        6061,
+        6062,
+        6063,
+        6064,
+        6065,
+        6066,
+        6067,
+        6068,
+        6069,
+        6070,
+        6071,
+        6072,
+        6073,
+        6074,
+        6075,
+        6076,
+        6077,
+        6078,
+        6079
+      ],
+      "records": "m2_all_sqlite.jsonl",
+      "max_spot_error": null,
+      "elapsed_seconds": 712.329780227039,
+      "confirmatory_pooled_reversal": {
+        "estimand": "uniform held-out instance, A-B for two locked maps",
+        "temperature": 1.0,
+        "episodes_per_witness": 2000,
+        "pairs": {
+          "schema_first/query_refiner": {
+            "per_model_task": {
+              "ci_low_for_min_diff": 0.22793775091036847,
+              "ci_high_for_min_diff": 0.30616567084406127,
+              "ci_low_for_max_diff": 0.24559142438287276,
+              "ci_high_for_max_diff": 0.3183423032071776,
+              "fixed_witness_ci": [
+                [
+                  0.24559142438287276,
+                  0.3183423032071776
+                ],
+                [
+                  0.22793775091036847,
+                  0.30616567084406127
+                ]
+              ],
+              "hoeffding_ci": [
+                [
+                  0.20442655598803156,
+                  0.3615734440119684
+                ],
+                [
+                  0.1894265559880316,
+                  0.34657344401196843
+                ]
+              ],
+              "trinomial_counts": [
+                [
+                  9,
+                  1416,
+                  575
+                ],
+                [
+                  25,
+                  1414,
+                  561
+                ]
+              ],
+              "alpha": 0.008333333333333333,
+              "estimand": "min/max over the two locked witness means A-B",
+              "hoeffding_reversal": false,
+              "decision": "Unresolved"
+            },
+            "global": {
+              "ci_low_for_min_diff": 0.22278057493178058,
+              "ci_high_for_min_diff": 0.31085828591174275,
+              "ci_low_for_max_diff": 0.24075366696277048,
+              "ci_high_for_max_diff": 0.3226945821160465,
+              "fixed_witness_ci": [
+                [
+                  0.24075366696277048,
+                  0.3226945821160465
+                ],
+                [
+                  0.22278057493178058,
+                  0.31085828591174275
+                ]
+              ],
+              "hoeffding_ci": [
+                [
+                  0.19605127680625878,
+                  0.36994872319374117
+                ],
+                [
+                  0.18105127680625882,
+                  0.3549487231937412
+                ]
+              ],
+              "trinomial_counts": [
+                [
+                  9,
+                  1416,
+                  575
+                ],
+                [
+                  25,
+                  1414,
+                  561
+                ]
+              ],
+              "alpha": 0.0020833333333333333,
+              "estimand": "min/max over the two locked witness means A-B",
+              "hoeffding_reversal": false,
+              "decision": "Unresolved"
+            }
+          },
+          "schema_first/retry_guard": {
+            "per_model_task": {
+              "ci_low_for_min_diff": 0.2501649860719452,
+              "ci_high_for_min_diff": 0.32374280158616625,
+              "ci_low_for_max_diff": 0.2801980838313766,
+              "ci_high_for_max_diff": 0.3565109973550786,
+              "fixed_witness_ci": [
+                [
+                  0.2501649860719452,
+                  0.32374280158616625
+                ],
+                [
+                  0.2801980838313766,
+                  0.3565109973550786
+                ]
+              ],
+              "hoeffding_ci": [
+                [
+                  0.20942655598803156,
+                  0.3665734440119684
+                ],
+                [
+                  0.2409265559880316,
+                  0.3980734440119684
+                ]
+              ],
+              "trinomial_counts": [
+                [
+                  10,
+                  1404,
+                  586
+                ],
+                [
+                  12,
+                  1337,
+                  651
+                ]
+              ],
+              "alpha": 0.008333333333333333,
+              "estimand": "min/max over the two locked witness means A-B",
+              "hoeffding_reversal": false,
+              "decision": "Unresolved"
+            },
+            "global": {
+              "ci_low_for_min_diff": 0.24527226711779326,
+              "ci_high_for_min_diff": 0.3281403316121122,
+              "ci_low_for_max_diff": 0.27510807325336534,
+              "ci_high_for_max_diff": 0.36105030613488154,
+              "fixed_witness_ci": [
+                [
+                  0.24527226711779326,
+                  0.3281403316121122
+                ],
+                [
+                  0.27510807325336534,
+                  0.36105030613488154
+                ]
+              ],
+              "hoeffding_ci": [
+                [
+                  0.20105127680625878,
+                  0.3749487231937412
+                ],
+                [
+                  0.2325512768062588,
+                  0.4064487231937412
+                ]
+              ],
+              "trinomial_counts": [
+                [
+                  10,
+                  1404,
+                  586
+                ],
+                [
+                  12,
+                  1337,
+                  651
+                ]
+              ],
+              "alpha": 0.0020833333333333333,
+              "estimand": "min/max over the two locked witness means A-B",
+              "hoeffding_reversal": false,
+              "decision": "Unresolved"
+            }
+          },
+          "schema_first/full_repair": {
+            "per_model_task": {
+              "ci_low_for_min_diff": 0.13737518204038154,
+              "ci_high_for_min_diff": 0.21137736264764118,
+              "ci_low_for_max_diff": 0.17025380716035865,
+              "ci_high_for_max_diff": 0.23721702417238813,
+              "fixed_witness_ci": [
+                [
+                  0.17025380716035865,
+                  0.23721702417238813
+                ],
+                [
+                  0.13737518204038154,
+                  0.21137736264764118
+                ]
+              ],
+              "hoeffding_ci": [
+                [
+                  0.12592655598803157,
+                  0.28307344401196843
+                ],
+                [
+                  0.09642655598803157,
+                  0.2535734440119684
+                ]
+              ],
+              "trinomial_counts": [
+                [
+                  10,
+                  1571,
+                  419
+                ],
+                [
+                  37,
+                  1576,
+                  387
+                ]
+              ],
+              "alpha": 0.008333333333333333,
+              "estimand": "min/max over the two locked witness means A-B",
+              "hoeffding_reversal": false,
+              "decision": "Unresolved"
+            },
+            "global": {
+              "ci_low_for_min_diff": 0.13256937857800208,
+              "ci_high_for_min_diff": 0.2158785485957316,
+              "ci_low_for_max_diff": 0.1658511806340104,
+              "ci_high_for_max_diff": 0.24126776128026914,
+              "fixed_witness_ci": [
+                [
+                  0.1658511806340104,
+                  0.24126776128026914
+                ],
+                [
+                  0.13256937857800208,
+                  0.2158785485957316
+                ]
+              ],
+              "hoeffding_ci": [
+                [
+                  0.11755127680625879,
+                  0.29144872319374115
+                ],
+                [
+                  0.0880512768062588,
+                  0.2619487231937412
+                ]
+              ],
+              "trinomial_counts": [
+                [
+                  10,
+                  1571,
+                  419
+                ],
+                [
+                  37,
+                  1576,
+                  387
+                ]
+              ],
+              "alpha": 0.0020833333333333333,
+              "estimand": "min/max over the two locked witness means A-B",
+              "hoeffding_reversal": false,
+              "decision": "Unresolved"
+            }
+          },
+          "query_refiner/retry_guard": {
+            "per_model_task": {
+              "ci_low_for_min_diff": 0.0008265130760679272,
+              "ci_high_for_min_diff": 0.030970384779922915,
+              "ci_low_for_max_diff": 0.020142804320808016,
+              "ci_high_for_max_diff": 0.05745000271300015,
+              "fixed_witness_ci": [
+                [
+                  0.020142804320808016,
+                  0.05745000271300015
+                ],
+                [
+                  0.0008265130760679272,
+                  0.030970384779922915
+                ]
+              ],
+              "hoeffding_ci": [
+                [
+                  -0.03957344401196842,
+                  0.11757344401196843
+                ],
+                [
+                  -0.06257344401196842,
+                  0.09457344401196842
+                ]
+              ],
+              "trinomial_counts": [
+                [
+                  7,
+                  1908,
+                  85
+                ],
+                [
+                  9,
+                  1950,
+                  41
+                ]
+              ],
+              "alpha": 0.008333333333333333,
+              "estimand": "min/max over the two locked witness means A-B",
+              "hoeffding_reversal": false,
+              "decision": "Unresolved"
+            },
+            "global": {
+              "ci_low_for_min_diff": -0.0010935616120715894,
+              "ci_high_for_min_diff": 0.0328673738029586,
+              "ci_low_for_max_diff": 0.017750012997121953,
+              "ci_high_for_max_diff": 0.059782348774396046,
+              "fixed_witness_ci": [
+                [
+                  0.017750012997121953,
+                  0.059782348774396046
+                ],
+                [
+                  -0.0010935616120715894,
+                  0.0328673738029586
+                ]
+              ],
+              "hoeffding_ci": [
+                [
+                  -0.047948723193741195,
+                  0.1259487231937412
+                ],
+                [
+                  -0.0709487231937412,
+                  0.1029487231937412
+                ]
+              ],
+              "trinomial_counts": [
+                [
+                  7,
+                  1908,
+                  85
+                ],
+                [
+                  9,
+                  1950,
+                  41
+                ]
+              ],
+              "alpha": 0.0020833333333333333,
+              "estimand": "min/max over the two locked witness means A-B",
+              "hoeffding_reversal": false,
+              "decision": "Unresolved"
+            }
+          },
+          "query_refiner/full_repair": {
+            "per_model_task": {
+              "ci_low_for_min_diff": -0.1168442984602738,
+              "ci_high_for_min_diff": -0.062440831913920344,
+              "ci_low_for_max_diff": -0.10214486176450845,
+              "ci_high_for_max_diff": -0.04131846408339799,
+              "fixed_witness_ci": [
+                [
+                  -0.10214486176450845,
+                  -0.04131846408339799
+                ],
+                [
+                  -0.1168442984602738,
+                  -0.062440831913920344
+                ]
+              ],
+              "hoeffding_ci": [
+                [
+                  -0.15057344401196843,
+                  0.006573444011968424
+                ],
+                [
+                  -0.16857344401196842,
+                  -0.011426555988031578
+                ]
+              ],
+              "trinomial_counts": [
+                [
+                  186,
+                  1772,
+                  42
+                ],
+                [
+                  196,
+                  1788,
+                  16
+                ]
+              ],
+              "alpha": 0.008333333333333333,
+              "estimand": "min/max over the two locked witness means A-B",
+              "hoeffding_reversal": false,
+              "decision": "Unresolved"
+            },
+            "global": {
+              "ci_low_for_min_diff": -0.1201902185141354,
+              "ci_high_for_min_diff": -0.058937409687526685,
+              "ci_low_for_max_diff": -0.10590131204669079,
+              "ci_high_for_max_diff": -0.03743526599585755,
+              "fixed_witness_ci": [
+                [
+                  -0.10590131204669079,
+                  -0.03743526599585755
+                ],
+                [
+                  -0.1201902185141354,
+                  -0.058937409687526685
+                ]
+              ],
+              "hoeffding_ci": [
+                [
+                  -0.1589487231937412,
+                  0.0149487231937412
+                ],
+                [
+                  -0.1769487231937412,
+                  -0.0030512768062588014
+                ]
+              ],
+              "trinomial_counts": [
+                [
+                  186,
+                  1772,
+                  42
+                ],
+                [
+                  196,
+                  1788,
+                  16
+                ]
+              ],
+              "alpha": 0.0020833333333333333,
+              "estimand": "min/max over the two locked witness means A-B",
+              "hoeffding_reversal": false,
+              "decision": "Unresolved"
+            }
+          },
+          "retry_guard/full_repair": {
+            "per_model_task": {
+              "ci_low_for_min_diff": -0.12310874108451894,
+              "ci_high_for_min_diff": -0.07216639284580077,
+              "ci_low_for_max_diff": -0.11895404895665601,
+              "ci_high_for_max_diff": -0.07206264674651311,
+              "fixed_witness_ci": [
+                [
+                  -0.12310874108451894,
+                  -0.07206264674651311
+                ],
+                [
+                  -0.11895404895665601,
+                  -0.07216639284580077
+                ]
+              ],
+              "hoeffding_ci": [
+                [
+                  -0.17657344401196842,
+                  -0.019426555988031585
+                ],
+                [
+                  -0.17457344401196842,
+                  -0.017426555988031583
+                ]
+              ],
+              "trinomial_counts": [
+                [
+                  203,
+                  1790,
+                  7
+                ],
+                [
+                  194,
+                  1804,
+                  2
+                ]
+              ],
+              "alpha": 0.008333333333333333,
+              "estimand": "min/max over the two locked witness means A-B",
+              "hoeffding_reversal": false,
+              "decision": "Unresolved"
+            },
+            "global": {
+              "ci_low_for_min_diff": -0.1262556020999654,
+              "ci_high_for_min_diff": -0.06910782114981855,
+              "ci_low_for_max_diff": -0.12190215934888289,
+              "ci_high_for_max_diff": -0.06875226257085015,
+              "fixed_witness_ci": [
+                [
+                  -0.1262556020999654,
+                  -0.06875226257085015
+                ],
+                [
+                  -0.12190215934888289,
+                  -0.06910782114981855
+                ]
+              ],
+              "hoeffding_ci": [
+                [
+                  -0.1849487231937412,
+                  -0.011051276806258808
+                ],
+                [
+                  -0.1829487231937412,
+                  -0.009051276806258807
+                ]
+              ],
+              "trinomial_counts": [
+                [
+                  203,
+                  1790,
+                  7
+                ],
+                [
+                  194,
+                  1804,
+                  2
+                ]
+              ],
+              "alpha": 0.0020833333333333333,
+              "estimand": "min/max over the two locked witness means A-B",
+              "hoeffding_reversal": false,
+              "decision": "Unresolved"
+            }
+          }
+        }
+      },
+      "pointwise_instance_diagnostics": {
+        "primary_decisions": {
+          "Unresolved": 476,
+          "Certified Executable Reversal": 4
+        },
+        "alpha": 0.05,
+        "note": "Each interval covers two locked means for one instance, pair and temperature. No familywise guarantee across instances."
+      },
+      "width_summaries": {
+        "0.7": {
+          "schema_first": {
+            "failing_trace_width": {
+              "mean": 0.10737259612284408,
+              "median": 0.005061261741995504,
+              "p90": 0.2816664914646317,
+              "frac_narrow_lt_0.1": 0.787273854531514
+            },
+            "mean_width_reduction_by_depth": [
+              0.0,
+              7.249508162742603e-05,
+              0.0007436845510047477,
+              0.016867450813192138
+            ]
+          },
+          "query_refiner": {
+            "failing_trace_width": {
+              "mean": 0.021393373604610456,
+              "median": 2.5823490660104635e-05,
+              "p90": 0.03659576751127799,
+              "frac_narrow_lt_0.1": 0.9705100220999144
+            },
+            "mean_width_reduction_by_depth": [
+              0.0,
+              1.158741071843883e-19,
+              0.006538388074159654,
+              0.01074239428651495
+            ]
+          },
+          "retry_guard": {
+            "failing_trace_width": {
+              "mean": 0.0004684636842882,
+              "median": 0.0,
+              "p90": 9.179422012745379e-05,
+              "frac_narrow_lt_0.1": 0.9996977482851799
+            },
+            "mean_width_reduction_by_depth": [
+              0.0,
+              -1.0757318430129614e-20,
+              -4.2732812188979455e-20,
+              0.00025109455126730545
+            ]
+          },
+          "full_repair": {
+            "failing_trace_width": {
+              "mean": 0.010098322289852798,
+              "median": 0.0007961691102827387,
+              "p90": 0.02681241644139687,
+              "frac_narrow_lt_0.1": 0.9919342142432569
+            },
+            "mean_width_reduction_by_depth": [
+              0.0,
+              1.569640646975869e-05,
+              0.004170573066686936,
+              0.004612148920039087
+            ]
+          }
+        },
+        "1.0": {
+          "schema_first": {
+            "failing_trace_width": {
+              "mean": 0.1739491479325488,
+              "median": 0.023459571518253397,
+              "p90": 0.6013926629765194,
+              "frac_narrow_lt_0.1": 0.5343203594467801
+            },
+            "mean_width_reduction_by_depth": [
+              0.0,
+              0.001004225321612687,
+              0.0033999510211127314,
+              0.024654961329067315
+            ]
+          },
+          "query_refiner": {
+            "failing_trace_width": {
+              "mean": 0.05210390219968318,
+              "median": 0.0009668783010608933,
+              "p90": 0.10621054632351584,
+              "frac_narrow_lt_0.1": 0.872916811357384
+            },
+            "mean_width_reduction_by_depth": [
+              0.0,
+              -8.61940727125976e-19,
+              0.01802843966541762,
+              0.02483292164739683
+            ]
+          },
+          "retry_guard": {
+            "failing_trace_width": {
+              "mean": 0.0033107046032388727,
+              "median": 0.0,
+              "p90": 0.004440056021490978,
+              "frac_narrow_lt_0.1": 0.9976740617376783
+            },
+            "mean_width_reduction_by_depth": [
+              0.0,
+              -2.503829392083712e-19,
+              -1.7855454528120652e-19,
+              0.0017711983147334145
+            ]
+          },
+          "full_repair": {
+            "failing_trace_width": {
+              "mean": 0.033922579491097546,
+              "median": 0.008177693378428885,
+              "p90": 0.08352505746434974,
+              "frac_narrow_lt_0.1": 0.9255349152398716
+            },
+            "mean_width_reduction_by_depth": [
+              0.0,
+              0.0002167113734671352,
+              0.011326493139614296,
+              0.013848915208921692
+            ]
+          }
+        },
+        "1.3": {
+          "schema_first": {
+            "failing_trace_width": {
+              "mean": 0.23079055857120162,
+              "median": 0.062085225297052515,
+              "p90": 0.916656488848612,
+              "frac_narrow_lt_0.1": 0.529264180888274
+            },
+            "mean_width_reduction_by_depth": [
+              0.0,
+              0.004192250007105269,
+              0.009367980366497589,
+              0.03361978520845648
+            ]
+          },
+          "query_refiner": {
+            "failing_trace_width": {
+              "mean": 0.08950176559048625,
+              "median": 0.0055429696283039185,
+              "p90": 0.2053874347932258,
+              "frac_narrow_lt_0.1": 0.7845007955974286
+            },
+            "mean_width_reduction_by_depth": [
+              0.0,
+              3.7947076036992655e-19,
+              0.03253102228459885,
+              0.041350184576685246
+            ]
+          },
+          "retry_guard": {
+            "failing_trace_width": {
+              "mean": 0.009692460028464639,
+              "median": 0.0,
+              "p90": 0.02339413228649207,
+              "frac_narrow_lt_0.1": 0.9652235084407392
+            },
+            "mean_width_reduction_by_depth": [
+              0.0,
+              -1.7347234759768072e-19,
+              -2.1141942363467336e-19,
+              0.005224542131389611
+            ]
+          },
+          "full_repair": {
+            "failing_trace_width": {
+              "mean": 0.07163527120870077,
+              "median": 0.02885425472241876,
+              "p90": 0.16345573087323884,
+              "frac_narrow_lt_0.1": 0.8046778498576427
+            },
+            "mean_width_reduction_by_depth": [
+              0.0,
+              0.0008503519008597832,
+              0.020330710309470982,
+              0.026940765981502773
+            ]
+          }
+        }
+      }
+    }
+  }
+}

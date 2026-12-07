@@ -1,0 +1,407 @@
+{
+ "mismatches": [],
+ "exact_tiers": {
+  "Qwen/Inventory": {
+   "pairs": 720,
+   "unres": 48,
+   "rev": 272,
+   "masked": 400,
+   "order": 400,
+   "event": 105,
+   "sequential": 118,
+   "terminal": 63
+  },
+  "Qwen/SQLite": {
+   "pairs": 480,
+   "terminal": 91,
+   "event": 253,
+   "sequential": 271,
+   "masked": 418,
+   "order": 418,
+   "rev": 44,
+   "unres": 18
+  },
+  "Mistral/Inventory": {
+   "pairs": 720,
+   "masked": 312,
+   "order": 312,
+   "rev": 408,
+   "event": 44,
+   "sequential": 44,
+   "terminal": 32
+  },
+  "Mistral/SQLite": {
+   "pairs": 480,
+   "terminal": 58,
+   "event": 184,
+   "sequential": 189,
+   "masked": 363,
+   "order": 363,
+   "unres": 16,
+   "rev": 101
+  }
+ },
+ "both_abs_contrasts_ge_0.001": {
+  "qwen/inventory": 211,
+  "qwen/sqlite": 32,
+  "mistral/inventory": 138,
+  "mistral/sqlite": 56
+ },
+ "totals": {
+  "pairs": 2400,
+  "unres": 82,
+  "rev": 825,
+  "masked": 1493,
+  "order": 1493,
+  "event": 586,
+  "sequential": 622,
+  "terminal": 244,
+  "big": 437
+ },
+ "finite_tier_keys": [
+  "event_only",
+  "sequential_no_mask",
+  "sequential_with_mask",
+  "terminal_frechet"
+ ],
+ "finite": {
+  "Qwen/Inventory/64": {
+   "report": [
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   "raw": {}
+  },
+  "Qwen/Inventory/256": {
+   "report": [
+    "6",
+    "10",
+    "12",
+    "24"
+   ],
+   "raw": {
+    "sequential_with_mask": 24,
+    "terminal_frechet": 6,
+    "event_only": 10,
+    "sequential_no_mask": 12
+   }
+  },
+  "Qwen/Inventory/1024": {
+   "report": [
+    "23",
+    "36",
+    "41",
+    "91"
+   ],
+   "raw": {
+    "sequential_with_mask": 91,
+    "event_only": 36,
+    "sequential_no_mask": 41,
+    "terminal_frechet": 23
+   }
+  },
+  "Qwen/SQLite/64": {
+   "report": [
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   "raw": {}
+  },
+  "Qwen/SQLite/256": {
+   "report": [
+    "0",
+    "0",
+    "0",
+    "7"
+   ],
+   "raw": {
+    "sequential_with_mask": 7
+   }
+  },
+  "Qwen/SQLite/1024": {
+   "report": [
+    "11",
+    "66",
+    "107",
+    "217"
+   ],
+   "raw": {
+    "sequential_with_mask": 217,
+    "event_only": 66,
+    "sequential_no_mask": 107,
+    "terminal_frechet": 11
+   }
+  },
+  "Mistral/Inventory/64": {
+   "report": [
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   "raw": {}
+  },
+  "Mistral/Inventory/256": {
+   "report": [
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   "raw": {}
+  },
+  "Mistral/Inventory/1024": {
+   "report": [
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   "raw": {}
+  },
+  "Mistral/SQLite/64": {
+   "report": [
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   "raw": {}
+  },
+  "Mistral/SQLite/256": {
+   "report": [
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   "raw": {}
+  },
+  "Mistral/SQLite/1024": {
+   "report": [
+    "0",
+    "52",
+    "58",
+    "97"
+   ],
+   "raw": {
+    "sequential_no_mask": 58,
+    "sequential_with_mask": 97,
+    "event_only": 52
+   }
+  }
+ },
+ "pooled_cp_certified_24": 2,
+ "pooled_cp_certified_6": 2,
+ "pooled_hoeffding_certified_24": 0,
+ "pooled_sqlite_certified_24": 0,
+ "pooled_alpha": [
+  0.0020833333333333333
+ ],
+ "episodes": [
+  2000
+ ],
+ "pooled_hoeffding_halfwidths": [
+  0.0869
+ ],
+ "certified_pairs": [
+  {
+   "M": "Qwen",
+   "T": "Inventory",
+   "p": "verify_fix/route_alt",
+   "D": [
+    0.0575,
+    -0.042
+   ],
+   "cp": [
+    [
+     0.023738321468542024,
+     0.09072973984408723
+    ],
+    [
+     -0.07583181839652897,
+     -0.007782209664014814
+    ]
+   ]
+  },
+  {
+   "M": "Mistral",
+   "T": "Inventory",
+   "p": "verify_fix/joint_fix",
+   "D": [
+    0.0305,
+    -0.034
+   ],
+   "cp": [
+    [
+     0.008408597921773071,
+     0.05224333127636823
+    ],
+    [
+     -0.05727220826919398,
+     -0.010357621447720185
+    ]
+   ]
+  }
+ ],
+ "per_pair_outcomes": {
+  "Qwen/Inventory/route_fix/verify_fix": {
+   "unres": 7,
+   "B>A": 54,
+   "A>B": 29,
+   "rev": 30
+  },
+  "Qwen/Inventory/route_fix/route_alt": {
+   "rev": 45,
+   "A>B": 59,
+   "unres": 13,
+   "B>A": 3
+  },
+  "Qwen/Inventory/route_fix/joint_fix": {
+   "B>A": 52,
+   "rev": 52,
+   "unres": 16
+  },
+  "Qwen/Inventory/verify_fix/route_alt": {
+   "unres": 3,
+   "A>B": 58,
+   "rev": 40,
+   "B>A": 19
+  },
+  "Qwen/Inventory/verify_fix/joint_fix": {
+   "rev": 77,
+   "B>A": 30,
+   "unres": 5,
+   "A>B": 8
+  },
+  "Qwen/Inventory/route_alt/joint_fix": {
+   "unres": 4,
+   "B>A": 85,
+   "rev": 28,
+   "A>B": 3
+  },
+  "Qwen/SQLite/schema_first/query_refiner": {
+   "A>B": 76,
+   "unres": 4
+  },
+  "Qwen/SQLite/schema_first/retry_guard": {
+   "A>B": 77,
+   "rev": 2,
+   "unres": 1
+  },
+  "Qwen/SQLite/schema_first/full_repair": {
+   "A>B": 77,
+   "rev": 1,
+   "unres": 2
+  },
+  "Qwen/SQLite/query_refiner/retry_guard": {
+   "B>A": 6,
+   "A>B": 47,
+   "rev": 26,
+   "unres": 1
+  },
+  "Qwen/SQLite/query_refiner/full_repair": {
+   "B>A": 54,
+   "rev": 12,
+   "unres": 10,
+   "A>B": 4
+  },
+  "Qwen/SQLite/retry_guard/full_repair": {
+   "B>A": 77,
+   "rev": 3
+  },
+  "Mistral/Inventory/route_fix/verify_fix": {
+   "B>A": 78,
+   "rev": 42
+  },
+  "Mistral/Inventory/route_fix/route_alt": {
+   "rev": 120
+  },
+  "Mistral/Inventory/route_fix/joint_fix": {
+   "B>A": 78,
+   "rev": 42
+  },
+  "Mistral/Inventory/verify_fix/route_alt": {
+   "A>B": 78,
+   "rev": 42
+  },
+  "Mistral/Inventory/verify_fix/joint_fix": {
+   "rev": 120
+  },
+  "Mistral/Inventory/route_alt/joint_fix": {
+   "B>A": 78,
+   "rev": 42
+  },
+  "Mistral/SQLite/schema_first/query_refiner": {
+   "A>B": 41,
+   "B>A": 24,
+   "rev": 15
+  },
+  "Mistral/SQLite/schema_first/retry_guard": {
+   "A>B": 74,
+   "unres": 2,
+   "rev": 4
+  },
+  "Mistral/SQLite/schema_first/full_repair": {
+   "A>B": 19,
+   "rev": 31,
+   "B>A": 30
+  },
+  "Mistral/SQLite/query_refiner/retry_guard": {
+   "unres": 14,
+   "A>B": 49,
+   "rev": 8,
+   "B>A": 9
+  },
+  "Mistral/SQLite/query_refiner/full_repair": {
+   "rev": 43,
+   "B>A": 29,
+   "A>B": 8
+  },
+  "Mistral/SQLite/retry_guard/full_repair": {
+   "B>A": 80
+  }
+ },
+ "dev_check_limits": [
+  0.1483
+ ],
+ "dev_checks": {
+  "n": 30,
+  "passed": 30,
+  "max_dev": 0.0549826617966368
+ },
+ "widths_negative_reductions_rounded_to_zero": [
+  [
+   "qwen",
+   "inventory",
+   "verify_fix"
+  ],
+  [
+   "qwen",
+   "sqlite",
+   "query_refiner"
+  ],
+  [
+   "qwen",
+   "sqlite",
+   "retry_guard"
+  ],
+  [
+   "mistral",
+   "inventory",
+   "verify_fix"
+  ],
+  [
+   "mistral",
+   "sqlite",
+   "retry_guard"
+  ]
+ ],
+ "readback_total_changes": 14,
+ "readback_max_pooled_change": 0.0004128085771006873,
+ "gumbel_max_diff": 0.0001796520342835003
+}

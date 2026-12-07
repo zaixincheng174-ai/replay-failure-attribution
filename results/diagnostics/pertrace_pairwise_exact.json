@@ -1,0 +1,2403 @@
+{
+  "eps": 1e-12,
+  "by_temp": {
+    "0.7": {
+      "overall": {
+        "pop_counts": {
+          "A>B": 745,
+          "B>A": 817,
+          "Reversal": 778,
+          "locked_rev": 778,
+          "combined_rev": 788,
+          "baselines_only_rev": 474,
+          "Unresolved": 60
+        },
+        "raw_fail_mass_weighted": {
+          "all_pairs": {
+            "denom": 1348.6255046528302,
+            "ambiguous": 0.5277646204224525,
+            "A>B": 0.20112791046427167,
+            "strict_ordered": 0.441160359520465,
+            "exact_tie": 0.031075020057081,
+            "B>A": 0.24003244905619311
+          },
+          "by_pop_status": {
+            "A>B": {
+              "denom": 450.721869525664,
+              "ambiguous": 0.3660561707950548,
+              "A>B": 0.5479346855046024,
+              "strict_ordered": 0.5863336932349211,
+              "exact_tie": 0.04761013597002542,
+              "B>A": 0.03839900773031853
+            },
+            "POP_CERTIFIED": {
+              "denom": 929.5945529024079,
+              "ambiguous": 0.3739797521257092,
+              "agree_pop": 0.568780618485835,
+              "strict_ordered": 0.5963634564193807,
+              "exact_tie": 0.029656791454915097,
+              "oppose_pop": 0.027582837933545563
+            },
+            "B>A": {
+              "denom": 478.8726833767503,
+              "B>A": 0.5884011109704987,
+              "strict_ordered": 0.6058036140444062,
+              "exact_tie": 0.012758844912989004,
+              "ambiguous": 0.3814375410426047,
+              "A>B": 0.01740250307390761
+            },
+            "Reversal": {
+              "denom": 389.16041299774474,
+              "ambiguous": 0.8851498300169054,
+              "B>A": 0.05418647373414532,
+              "strict_ordered": 0.09213404216343951,
+              "A>B": 0.03794756842929422,
+              "exact_tie": 0.022716127819655058
+            },
+            "Unresolved": {
+              "denom": 29.87053875267432,
+              "B>A": 0.11885158179247204,
+              "strict_ordered": 0.1583155226386136,
+              "ambiguous": 0.6575714563323608,
+              "A>B": 0.03946394084614155,
+              "exact_tie": 0.18411302102902563
+            }
+          }
+        },
+        "equal_pair_cond_fail_weighted": {
+          "all_pairs": {
+            "denom": 2400.0000000000014,
+            "ambiguous": 0.5391312124311435,
+            "A>B": 0.1979447066355521,
+            "strict_ordered": 0.43571094638865865,
+            "exact_tie": 0.025157841180196636,
+            "B>A": 0.237766239753106
+          },
+          "by_pop_status": {
+            "A>B": {
+              "denom": 745.0,
+              "ambiguous": 0.340095322540957,
+              "A>B": 0.5821072925047965,
+              "strict_ordered": 0.6175388609864634,
+              "exact_tie": 0.04236581647257963,
+              "B>A": 0.03543156848166679
+            },
+            "POP_CERTIFIED": {
+              "denom": 1561.9999999999993,
+              "ambiguous": 0.34661505073531695,
+              "agree_pop": 0.6021168677058651,
+              "strict_ordered": 0.6277394618756876,
+              "exact_tie": 0.02564548738899418,
+              "oppose_pop": 0.025622594169821992
+            },
+            "B>A": {
+              "denom": 817.0,
+              "B>A": 0.6203630531707308,
+              "strict_ordered": 0.6370411114013553,
+              "exact_tie": 0.010398675678747967,
+              "ambiguous": 0.35256021291989625,
+              "A>B": 0.016678058230624383
+            },
+            "Reversal": {
+              "denom": 777.9999999999998,
+              "ambiguous": 0.9111270580705841,
+              "B>A": 0.03885337687437778,
+              "strict_ordered": 0.07175550216316745,
+              "A>B": 0.03290212528878967,
+              "exact_tie": 0.0171174397662479
+            },
+            "Unresolved": {
+              "denom": 60.00000000000001,
+              "B>A": 0.11963192066432875,
+              "strict_ordered": 0.15585752000021613,
+              "ambiguous": 0.7274224901210813,
+              "A>B": 0.036225599335887426,
+              "exact_tie": 0.11671998987870266
+            }
+          }
+        },
+        "pop_certified_pair_diagnostics": {
+          "total": 1562,
+          "with_any_agree": 1516,
+          "with_any_oppose": 652
+        }
+      },
+      "blocks": {
+        "qwen_sqlite": {
+          "pop_counts": {
+            "A>B": 296,
+            "B>A": 145,
+            "Reversal": 31,
+            "locked_rev": 31,
+            "combined_rev": 31,
+            "baselines_only_rev": 21,
+            "Unresolved": 8
+          },
+          "n_pairs_with_fail": 480,
+          "mean_width_crosscheck": {
+            "schema_first": 0.10737259612284415,
+            "query_refiner": 0.021393373604610518,
+            "retry_guard": 0.00046846368428820186,
+            "full_repair": 0.010098322289852829
+          },
+          "raw_fail_mass_weighted": {
+            "all_pairs": {
+              "denom": 257.27796764318373,
+              "ambiguous": 0.33871807157071143,
+              "A>B": 0.46359346847728095,
+              "strict_ordered": 0.5895286145837466,
+              "exact_tie": 0.07175331384553785,
+              "B>A": 0.1259351461064652
+            },
+            "by_pop_status": {
+              "A>B": {
+                "denom": 161.6552972514402,
+                "ambiguous": 0.18863679978718448,
+                "A>B": 0.7068359692817889,
+                "strict_ordered": 0.7345416684308175,
+                "exact_tie": 0.0768215317819982,
+                "B>A": 0.02770569914902831
+              },
+              "POP_CERTIFIED": {
+                "denom": 241.4978792396308,
+                "ambiguous": 0.3255996261767594,
+                "agree_pop": 0.5845884441055408,
+                "strict_ordered": 0.6150805870988659,
+                "exact_tie": 0.0593197867243696,
+                "oppose_pop": 0.030492142993325054
+              },
+              "B>A": {
+                "denom": 79.84258198818972,
+                "B>A": 0.33707690917619704,
+                "strict_ordered": 0.37321069597296136,
+                "exact_tie": 0.02388443719962214,
+                "ambiguous": 0.602904866827419,
+                "A>B": 0.03613378679676438
+              },
+              "Reversal": {
+                "denom": 14.387225750806664,
+                "ambiguous": 0.5101791283339574,
+                "B>A": 0.05508041036604085,
+                "strict_ordered": 0.20241702198854525,
+                "A>B": 0.14733661162250444,
+                "exact_tie": 0.2874038496774954
+              },
+              "Unresolved": {
+                "denom": 1.3928626527460983,
+                "B>A": 0.15509092557573018,
+                "strict_ordered": 0.1578383124684009,
+                "ambiguous": 0.8421616875315995,
+                "A>B": 0.002747386892670777
+              }
+            }
+          },
+          "equal_pair_cond_fail_weighted": {
+            "all_pairs": {
+              "denom": 480.0000000000021,
+              "ambiguous": 0.35655051393215476,
+              "A>B": 0.45026450082832875,
+              "strict_ordered": 0.5810137403823551,
+              "exact_tie": 0.0624357456854842,
+              "B>A": 0.1307492395540243
+            },
+            "by_pop_status": {
+              "A>B": {
+                "denom": 296.0000000000007,
+                "ambiguous": 0.20754976866818828,
+                "A>B": 0.6963220052710632,
+                "strict_ordered": 0.7274846962958652,
+                "exact_tie": 0.06496553503594481,
+                "B>A": 0.031162691024801868
+              },
+              "POP_CERTIFIED": {
+                "denom": 441.00000000000165,
+                "ambiguous": 0.3343644440678162,
+                "agree_pop": 0.580864754525888,
+                "strict_ordered": 0.6145007179622647,
+                "exact_tie": 0.05113483796991129,
+                "oppose_pop": 0.03363596343637576
+              },
+              "B>A": {
+                "denom": 144.99999999999972,
+                "B>A": 0.3451727116253962,
+                "strict_ordered": 0.3838575621916055,
+                "exact_tie": 0.022901139131664045,
+                "ambiguous": 0.5932412986767313,
+                "A>B": 0.038684850566209454
+              },
+              "Reversal": {
+                "denom": 30.999999999999968,
+                "ambiguous": 0.5704722865793812,
+                "B>A": 0.04906176574589254,
+                "strict_ordered": 0.19021499134637507,
+                "A>B": 0.1411532256004825,
+                "exact_tie": 0.23931272207424506
+              },
+              "Unresolved": {
+                "denom": 8.000000000000004,
+                "B>A": 0.24556506484819446,
+                "strict_ordered": 0.2493892538042112,
+                "ambiguous": 0.7506107461957886,
+                "A>B": 0.003824188956016805
+              }
+            }
+          },
+          "pop_certified_pair_diagnostics": {
+            "total": 441,
+            "with_any_agree": 441,
+            "with_any_oppose": 349,
+            "max_oppose_share_in_pair": 0.8538307831274553,
+            "max_oppose_example": {
+              "seed": 6078,
+              "pair": "query_refiner/retry_guard",
+              "pop_ordering": "B>A",
+              "oppose_fail_share": 0.8538307831274553,
+              "agree_fail_share": 0.012681933744698247
+            }
+          }
+        },
+        "qwen_inventory": {
+          "pop_counts": {
+            "B>A": 266,
+            "Unresolved": 39,
+            "Reversal": 239,
+            "locked_rev": 239,
+            "baselines_only_rev": 120,
+            "combined_rev": 242,
+            "A>B": 176
+          },
+          "n_pairs_with_fail": 720,
+          "mean_width_crosscheck": {
+            "route_fix": 0.028230896520874134,
+            "verify_fix": 0.04632005942681226,
+            "route_alt": 0.0842376606354327,
+            "joint_fix": 0.0528106848314027
+          },
+          "raw_fail_mass_weighted": {
+            "all_pairs": {
+              "denom": 363.0530295580325,
+              "B>A": 0.22703741228669114,
+              "strict_ordered": 0.3977236766880733,
+              "ambiguous": 0.6022763233119264,
+              "A>B": 0.17068626440138207
+            },
+            "by_pop_status": {
+              "B>A": {
+                "denom": 131.29578481846607,
+                "B>A": 0.569928818848231,
+                "strict_ordered": 0.5773663278035748,
+                "ambiguous": 0.4226336721964243,
+                "A>B": 0.007437508955343972
+              },
+              "POP_CERTIFIED": {
+                "denom": 223.62650521261637,
+                "agree_pop": 0.5866463077947944,
+                "strict_ordered": 0.5932061393253595,
+                "ambiguous": 0.4067938606746429,
+                "oppose_pop": 0.0065598315305651
+              },
+              "Unresolved": {
+                "denom": 18.319399559865,
+                "ambiguous": 0.7811867596900864,
+                "B>A": 0.15467465186106374,
+                "strict_ordered": 0.21881324030991398,
+                "A>B": 0.06413858844885023
+              },
+              "Reversal": {
+                "denom": 121.10712478555101,
+                "ambiguous": 0.9361751608253687,
+                "B>A": 0.03528597864182675,
+                "strict_ordered": 0.06382483917463129,
+                "A>B": 0.028538860532804588
+              },
+              "A>B": {
+                "denom": 92.33072039415086,
+                "ambiguous": 0.38426939128621757,
+                "A>B": 0.6104188487439253,
+                "strict_ordered": 0.6157306087137806,
+                "B>A": 0.0053117599698552205
+              }
+            }
+          },
+          "equal_pair_cond_fail_weighted": {
+            "all_pairs": {
+              "denom": 720.0000000000008,
+              "B>A": 0.24976322292383424,
+              "strict_ordered": 0.4207856224981618,
+              "ambiguous": 0.5792143775018371,
+              "A>B": 0.1710223995743278
+            },
+            "by_pop_status": {
+              "B>A": {
+                "denom": 265.99999999999955,
+                "B>A": 0.6259058973454957,
+                "strict_ordered": 0.6327327776455575,
+                "ambiguous": 0.3672672223544433,
+                "A>B": 0.006826880300062011
+              },
+              "POP_CERTIFIED": {
+                "denom": 442.0000000000001,
+                "agree_pop": 0.6257572332063916,
+                "strict_ordered": 0.6323416291117524,
+                "ambiguous": 0.36765837088824654,
+                "oppose_pop": 0.006584395905360665
+              },
+              "Unresolved": {
+                "denom": 39.00000000000001,
+                "ambiguous": 0.8284969538559054,
+                "B>A": 0.11655587271454404,
+                "strict_ordered": 0.1715030461440946,
+                "A>B": 0.0549471734295506
+              },
+              "Reversal": {
+                "denom": 239.00000000000003,
+                "ambiguous": 0.9297823040516205,
+                "B>A": 0.03221138052317664,
+                "strict_ordered": 0.07021769594837841,
+                "A>B": 0.03800631542520173
+              },
+              "A>B": {
+                "denom": 175.99999999999991,
+                "ambiguous": 0.3682495385586546,
+                "A>B": 0.6255325476325224,
+                "strict_ordered": 0.631750461441346,
+                "B>A": 0.006217913808823427
+              }
+            }
+          },
+          "pop_certified_pair_diagnostics": {
+            "total": 442,
+            "with_any_agree": 442,
+            "with_any_oppose": 54,
+            "max_oppose_share_in_pair": 0.9958573271121776,
+            "max_oppose_example": {
+              "seed": 5040,
+              "pair": "route_fix/verify_fix",
+              "pop_ordering": "B>A",
+              "oppose_fail_share": 0.9958573271121776,
+              "agree_fail_share": 0.004104962311396277
+            }
+          }
+        },
+        "mistral_sqlite": {
+          "pop_counts": {
+            "A>B": 195,
+            "Unresolved": 13,
+            "baselines_only_rev": 83,
+            "combined_rev": 108,
+            "Reversal": 101,
+            "locked_rev": 101,
+            "B>A": 171
+          },
+          "n_pairs_with_fail": 480,
+          "mean_width_crosscheck": {
+            "schema_first": 0.00030534792937692896,
+            "query_refiner": 0.0010217691933369405,
+            "retry_guard": 2.5684923716179114e-06,
+            "full_repair": 0.027395506437436226
+          },
+          "raw_fail_mass_weighted": {
+            "all_pairs": {
+              "denom": 367.97178380622944,
+              "ambiguous": 0.589822137257841,
+              "A>B": 0.12810652043233034,
+              "strict_ordered": 0.3464555370622025,
+              "exact_tie": 0.06372232567995403,
+              "B>A": 0.218349016629872
+            },
+            "by_pop_status": {
+              "A>B": {
+                "denom": 150.83140715878926,
+                "ambiguous": 0.6296785597155276,
+                "A>B": 0.228599937344375,
+                "strict_ordered": 0.3103848388329389,
+                "exact_tie": 0.059936601451538216,
+                "B>A": 0.08178490148856417
+              },
+              "POP_CERTIFIED": {
+                "denom": 280.3577322721712,
+                "ambiguous": 0.5756328182362452,
+                "agree_pop": 0.3171897543737945,
+                "strict_ordered": 0.37713042822450227,
+                "exact_tie": 0.04723675353927033,
+                "oppose_pop": 0.059940673850707615
+              },
+              "Unresolved": {
+                "denom": 10.158276540063222,
+                "B>A": 0.04927939011448292,
+                "strict_ordered": 0.04927958825658267,
+                "exact_tie": 0.5413866326467643,
+                "ambiguous": 0.4093337790966521,
+                "A>B": 1.9814209974735257e-07
+              },
+              "Reversal": {
+                "denom": 77.455774993992,
+                "ambiguous": 0.6648525137313805,
+                "A>B": 0.10574334820995077,
+                "strict_ordered": 0.2743996128219928,
+                "exact_tie": 0.06074787344662766,
+                "B>A": 0.16865626461204217
+              },
+              "B>A": {
+                "denom": 129.52632511338857,
+                "A>B": 0.03450340779663778,
+                "strict_ordered": 0.45485463726661673,
+                "ambiguous": 0.5126973861445379,
+                "exact_tie": 0.03244797658884413,
+                "B>A": 0.42035122946997894
+              }
+            }
+          },
+          "equal_pair_cond_fail_weighted": {
+            "all_pairs": {
+              "denom": 480.00000000000017,
+              "ambiguous": 0.5829182888946759,
+              "A>B": 0.12947386628053478,
+              "strict_ordered": 0.3537282508898252,
+              "exact_tie": 0.06335346021549874,
+              "B>A": 0.22425438460928968
+            },
+            "by_pop_status": {
+              "A>B": {
+                "denom": 194.99999999999943,
+                "ambiguous": 0.6222860141951464,
+                "A>B": 0.23206011150576578,
+                "strict_ordered": 0.3144691914385364,
+                "exact_tie": 0.06324479436631872,
+                "B>A": 0.08240907993277094
+              },
+              "POP_CERTIFIED": {
+                "denom": 365.9999999999969,
+                "ambiguous": 0.566424761614815,
+                "agree_pop": 0.3249171584291292,
+                "strict_ordered": 0.3857397527106599,
+                "exact_tie": 0.047835485674530255,
+                "oppose_pop": 0.06082259428152999
+              },
+              "Unresolved": {
+                "denom": 12.999999999999995,
+                "B>A": 0.05136274501591926,
+                "strict_ordered": 0.0513629515353529,
+                "exact_tie": 0.5387076455940126,
+                "ambiguous": 0.409929402870635,
+                "A>B": 2.0651943364424988e-07
+              },
+              "Reversal": {
+                "denom": 100.99999999999979,
+                "ambiguous": 0.664952808723807,
+                "A>B": 0.10598447986267749,
+                "strict_ordered": 0.27664448084214094,
+                "exact_tie": 0.05840271043405233,
+                "B>A": 0.17066000097946363
+              },
+              "B>A": {
+                "denom": 171.00000000000043,
+                "A>B": 0.036206426433622575,
+                "strict_ordered": 0.46701319977535155,
+                "ambiguous": 0.5027233332337335,
+                "exact_tie": 0.03026346699091109,
+                "B>A": 0.43080677334172857
+              }
+            }
+          },
+          "pop_certified_pair_diagnostics": {
+            "total": 366,
+            "with_any_agree": 320,
+            "with_any_oppose": 171,
+            "max_oppose_share_in_pair": 0.6665359978831655,
+            "max_oppose_example": {
+              "seed": 6026,
+              "pair": "query_refiner/full_repair",
+              "pop_ordering": "A>B",
+              "oppose_fail_share": 0.6665359978831655,
+              "agree_fail_share": 0.33272534704894263
+            }
+          }
+        },
+        "mistral_inventory": {
+          "pop_counts": {
+            "B>A": 235,
+            "Reversal": 407,
+            "locked_rev": 407,
+            "baselines_only_rev": 250,
+            "combined_rev": 407,
+            "A>B": 78
+          },
+          "n_pairs_with_fail": 720,
+          "mean_width_crosscheck": {
+            "route_fix": 4.405035181288506e-06,
+            "verify_fix": 0.019656675212191572,
+            "route_alt": 7.397133868438184e-06,
+            "joint_fix": 0.019658066033226014
+          },
+          "raw_fail_mass_weighted": {
+            "all_pairs": {
+              "denom": 360.3227236453845,
+              "B>A": 0.35673755321498896,
+              "strict_ordered": 0.47570338944625246,
+              "A>B": 0.11896583623126325,
+              "ambiguous": 0.5242966105537482
+            },
+            "by_pop_status": {
+              "B>A": {
+                "denom": 138.20799145670597,
+                "B>A": 0.908632889169329,
+                "strict_ordered": 0.9086542722920076,
+                "A>B": 2.138312267848768e-05,
+                "ambiguous": 0.09134572770799294
+              },
+              "POP_CERTIFIED": {
+                "denom": 184.11243617798954,
+                "agree_pop": 0.9094563892213061,
+                "strict_ordered": 0.909485091457559,
+                "oppose_pop": 2.8702236252870488e-05,
+                "ambiguous": 0.09051490854244253
+              },
+              "Reversal": {
+                "denom": 176.21028746739503,
+                "ambiguous": 0.9775312489769672,
+                "B>A": 0.01678671058159395,
+                "strict_ordered": 0.02246875102303293,
+                "A>B": 0.00568204044143898
+              },
+              "A>B": {
+                "denom": 45.90444472128367,
+                "A>B": 0.9119357632522762,
+                "strict_ordered": 0.9119865016985846,
+                "B>A": 5.0738446308363105e-05,
+                "ambiguous": 0.08801349830141493
+              }
+            }
+          },
+          "equal_pair_cond_fail_weighted": {
+            "all_pairs": {
+              "denom": 719.9999999999981,
+              "B>A": 0.30612182681097705,
+              "strict_ordered": 0.40842287128258004,
+              "A>B": 0.10230104447160271,
+              "ambiguous": 0.5915771287174213
+            },
+            "by_pop_status": {
+              "B>A": {
+                "denom": 235.0000000000004,
+                "B>A": 0.921819763061562,
+                "strict_ordered": 0.9218598531141313,
+                "A>B": 4.009005256932707e-05,
+                "ambiguous": 0.07814014688586796
+              },
+              "POP_CERTIFIED": {
+                "denom": 313.00000000000074,
+                "agree_pop": 0.9228141007934738,
+                "strict_ordered": 0.9228705216260966,
+                "oppose_pop": 5.642083262289774e-05,
+                "ambiguous": 0.07712947837390302
+              },
+              "Reversal": {
+                "denom": 407.00000000000006,
+                "ambiguous": 0.9872088598169817,
+                "B>A": 0.00926740153852145,
+                "strict_ordered": 0.012791140183017238,
+                "A>B": 0.003523738644495785
+              },
+              "A>B": {
+                "denom": 78.00000000000001,
+                "A>B": 0.9258098619088477,
+                "strict_ordered": 0.9259154844506062,
+                "B>A": 0.00010562254175865561,
+                "ambiguous": 0.07408451554939327
+              }
+            }
+          },
+          "pop_certified_pair_diagnostics": {
+            "total": 313,
+            "with_any_agree": 313,
+            "with_any_oppose": 78,
+            "max_oppose_share_in_pair": 0.0015877820204487927,
+            "max_oppose_example": {
+              "seed": 5068,
+              "pair": "route_fix/verify_fix",
+              "pop_ordering": "B>A",
+              "oppose_fail_share": 0.0015877820204487927,
+              "agree_fail_share": 0.8136355992778539
+            }
+          }
+        }
+      }
+    },
+    "1.0": {
+      "overall": {
+        "pop_counts": {
+          "A>B": 707,
+          "B>A": 786,
+          "Reversal": 825,
+          "locked_rev": 825,
+          "combined_rev": 832,
+          "baselines_only_rev": 492,
+          "Unresolved": 82
+        },
+        "raw_fail_mass_weighted": {
+          "all_pairs": {
+            "denom": 1348.614995679132,
+            "ambiguous": 0.5542718215017843,
+            "A>B": 0.185409111736971,
+            "strict_ordered": 0.41591989189970263,
+            "exact_tie": 0.029808286598508732,
+            "B>A": 0.23051078016273222
+          },
+          "by_pop_status": {
+            "A>B": {
+              "denom": 433.1679724125667,
+              "ambiguous": 0.3913554280433,
+              "A>B": 0.5211958044469053,
+              "strict_ordered": 0.5602916884036271,
+              "exact_tie": 0.048352883553075446,
+              "B>A": 0.03909588395672147
+            },
+            "POP_CERTIFIED": {
+              "denom": 892.3134107920713,
+              "ambiguous": 0.38986994718012363,
+              "agree_pop": 0.5542999514500296,
+              "strict_ordered": 0.5810819419787271,
+              "exact_tie": 0.029048110841147095,
+              "oppose_pop": 0.0267819905286981
+            },
+            "B>A": {
+              "denom": 459.1454383795016,
+              "B>A": 0.5855311366849363,
+              "strict_ordered": 0.6006959275142386,
+              "exact_tie": 0.010835560841685538,
+              "ambiguous": 0.38846851164407614,
+              "A>B": 0.015164790829302418
+            },
+            "Reversal": {
+              "denom": 414.26903476256575,
+              "ambiguous": 0.8950393053733413,
+              "B>A": 0.04910978432628605,
+              "strict_ordered": 0.08375308176003482,
+              "A>B": 0.034643297433748756,
+              "exact_tie": 0.021207612866623145
+            },
+            "Unresolved": {
+              "denom": 42.032550124492815,
+              "ambiguous": 0.6858027559385516,
+              "B>A": 0.11292668676030504,
+              "strict_ordered": 0.18348363966740114,
+              "A>B": 0.07055695290709603,
+              "exact_tie": 0.13071360439404747
+            }
+          }
+        },
+        "equal_pair_cond_fail_weighted": {
+          "all_pairs": {
+            "denom": 2399.999999999998,
+            "ambiguous": 0.5632929250229103,
+            "A>B": 0.18301760206502407,
+            "strict_ordered": 0.41242870147736843,
+            "exact_tie": 0.024278373499719706,
+            "B>A": 0.22941109941234453
+          },
+          "by_pop_status": {
+            "A>B": {
+              "denom": 706.9999999999995,
+              "ambiguous": 0.3610619615342504,
+              "A>B": 0.5578983917522857,
+              "strict_ordered": 0.5949862197461652,
+              "exact_tie": 0.04395181871958485,
+              "B>A": 0.03708782799387933
+            },
+            "POP_CERTIFIED": {
+              "denom": 1492.9999999999964,
+              "ambiguous": 0.36056248895326565,
+              "agree_pop": 0.5885403408211818,
+              "strict_ordered": 0.6140625602613095,
+              "exact_tie": 0.025374950785426155,
+              "oppose_pop": 0.02552221944012726
+            },
+            "B>A": {
+              "denom": 786.0000000000005,
+              "B>A": 0.6161025011159755,
+              "strict_ordered": 0.6312215586636059,
+              "exact_tie": 0.008665223521494493,
+              "ambiguous": 0.3601132178148986,
+              "A>B": 0.01511905754763003
+            },
+            "Reversal": {
+              "denom": 825.0000000000007,
+              "ambiguous": 0.9151439012291127,
+              "B>A": 0.0368674524906813,
+              "strict_ordered": 0.06850245452095965,
+              "A>B": 0.03163500203027834,
+              "exact_tie": 0.016353644249927156
+            },
+            "Unresolved": {
+              "denom": 82.0,
+              "ambiguous": 0.7145061650456644,
+              "B>A": 0.11821134165834735,
+              "strict_ordered": 0.2014506840946259,
+              "A>B": 0.08323934243627856,
+              "exact_tie": 0.08404315085970981
+            }
+          }
+        },
+        "pop_certified_pair_diagnostics": {
+          "total": 1493,
+          "with_any_agree": 1443,
+          "with_any_oppose": 601
+        }
+      },
+      "blocks": {
+        "qwen_sqlite": {
+          "pop_counts": {
+            "A>B": 281,
+            "B>A": 137,
+            "Reversal": 44,
+            "locked_rev": 44,
+            "combined_rev": 45,
+            "baselines_only_rev": 32,
+            "Unresolved": 18
+          },
+          "n_pairs_with_fail": 480,
+          "mean_width_crosscheck": {
+            "schema_first": 0.17394914793254881,
+            "query_refiner": 0.05210390219968335,
+            "retry_guard": 0.00331070460323888,
+            "full_repair": 0.033922579491097636
+          },
+          "raw_fail_mass_weighted": {
+            "all_pairs": {
+              "denom": 256.7958464915051,
+              "ambiguous": 0.39673529149583114,
+              "A>B": 0.41337764859930337,
+              "strict_ordered": 0.532391199096769,
+              "exact_tie": 0.07087350940738857,
+              "B>A": 0.11901355049746744
+            },
+            "by_pop_status": {
+              "A>B": {
+                "denom": 154.01624412147507,
+                "ambiguous": 0.24034116014847542,
+                "A>B": 0.6511700439012935,
+                "strict_ordered": 0.6831793119792325,
+                "exact_tie": 0.07647952787229803,
+                "B>A": 0.03200926807793845
+              },
+              "POP_CERTIFIED": {
+                "denom": 228.67713958091417,
+                "ambiguous": 0.3653461322373984,
+                "agree_pop": 0.54341346781244,
+                "strict_ordered": 0.5763159612208472,
+                "exact_tie": 0.058337906541752256,
+                "oppose_pop": 0.03290249340840744
+              },
+              "B>A": {
+                "denom": 74.66089545943775,
+                "B>A": 0.3211249052862784,
+                "strict_ordered": 0.35587001268567126,
+                "exact_tie": 0.020913973137114423,
+                "ambiguous": 0.6232160141772111,
+                "A>B": 0.03474510739939261
+              },
+              "Reversal": {
+                "denom": 20.69422623385071,
+                "ambiguous": 0.6468475975058677,
+                "B>A": 0.021153873196741498,
+                "strict_ordered": 0.11832954948798803,
+                "A>B": 0.0971756762912465,
+                "exact_tie": 0.2348228530061424
+              },
+              "Unresolved": {
+                "denom": 7.424480676738096,
+                "ambiguous": 0.6663975878635826,
+                "B>A": 0.1641868609986662,
+                "strict_ordered": 0.3336024121364164,
+                "A>B": 0.16941555113775
+              }
+            }
+          },
+          "equal_pair_cond_fail_weighted": {
+            "all_pairs": {
+              "denom": 479.99999999999613,
+              "ambiguous": 0.41015299685144896,
+              "A>B": 0.40386459123832097,
+              "strict_ordered": 0.5273685862793154,
+              "exact_tie": 0.06247841686924013,
+              "B>A": 0.12350399504099432
+            },
+            "by_pop_status": {
+              "A>B": {
+                "denom": 281.0000000000004,
+                "ambiguous": 0.25279321435531965,
+                "A>B": 0.6454062862098698,
+                "strict_ordered": 0.6811962101702818,
+                "exact_tie": 0.06601057547439712,
+                "B>A": 0.03578992396041097
+              },
+              "POP_CERTIFIED": {
+                "denom": 417.99999999999824,
+                "ambiguous": 0.3721919902075132,
+                "agree_pop": 0.5404325972142795,
+                "strict_ordered": 0.5769073923189189,
+                "exact_tie": 0.050900617473571705,
+                "oppose_pop": 0.03647479510463906
+              },
+              "B>A": {
+                "denom": 137.00000000000045,
+                "B>A": 0.3251216000773305,
+                "strict_ordered": 0.36300113088655345,
+                "exact_tie": 0.019908659822242634,
+                "ambiguous": 0.6170902092912023,
+                "A>B": 0.037879530809222975
+              },
+              "Reversal": {
+                "denom": 43.999999999999964,
+                "ambiguous": 0.6724905795779461,
+                "B>A": 0.019187213290296705,
+                "strict_ordered": 0.12948255693837002,
+                "A>B": 0.1102953436480733,
+                "exact_tie": 0.1980268634836856
+              },
+              "Unresolved": {
+                "denom": 18.000000000000007,
+                "ambiguous": 0.6504222822514589,
+                "B>A": 0.21328068841299416,
+                "strict_ordered": 0.3495777177485411,
+                "A>B": 0.13629702933554705
+              }
+            }
+          },
+          "pop_certified_pair_diagnostics": {
+            "total": 418,
+            "with_any_agree": 418,
+            "with_any_oppose": 332,
+            "max_oppose_share_in_pair": 0.74006222600039,
+            "max_oppose_example": {
+              "seed": 6078,
+              "pair": "query_refiner/retry_guard",
+              "pop_ordering": "B>A",
+              "oppose_fail_share": 0.74006222600039,
+              "agree_fail_share": 0.036577663307175025
+            }
+          }
+        },
+        "qwen_inventory": {
+          "pop_counts": {
+            "Unresolved": 48,
+            "Reversal": 272,
+            "locked_rev": 272,
+            "combined_rev": 272,
+            "B>A": 243,
+            "baselines_only_rev": 129,
+            "A>B": 157
+          },
+          "n_pairs_with_fail": 720,
+          "mean_width_crosscheck": {
+            "route_fix": 0.06779346801898908,
+            "verify_fix": 0.08083181203778252,
+            "route_alt": 0.12899884136299603,
+            "joint_fix": 0.09956614001770574
+          },
+          "raw_fail_mass_weighted": {
+            "all_pairs": {
+              "denom": 364.6321919652452,
+              "B>A": 0.208146056864291,
+              "strict_ordered": 0.36583993557297867,
+              "ambiguous": 0.6341600644270216,
+              "A>B": 0.1576938787086876
+            },
+            "by_pop_status": {
+              "Unresolved": {
+                "denom": 21.83745395212474,
+                "B>A": 0.11575715030682227,
+                "strict_ordered": 0.1633138451572465,
+                "ambiguous": 0.8366861548427539,
+                "A>B": 0.04755669485042427
+              },
+              "Reversal": {
+                "denom": 140.60130457090253,
+                "ambiguous": 0.9302622820670774,
+                "B>A": 0.0404449784536823,
+                "strict_ordered": 0.06973771793292344,
+                "A>B": 0.029292739479241187
+              },
+              "B>A": {
+                "denom": 117.46292723703648,
+                "B>A": 0.571207872637962,
+                "strict_ordered": 0.5784514513077628,
+                "ambiguous": 0.42154854869223757,
+                "A>B": 0.007243578669800923
+              },
+              "POP_CERTIFIED": {
+                "denom": 202.19343344221767,
+                "agree_pop": 0.5865079045431042,
+                "strict_ordered": 0.5936169285050857,
+                "ambiguous": 0.4063830714949131,
+                "oppose_pop": 0.007109023961981874
+              },
+              "A>B": {
+                "denom": 84.730506205181,
+                "ambiguous": 0.3853589867310319,
+                "A>B": 0.6077185241285249,
+                "strict_ordered": 0.6146410132689673,
+                "B>A": 0.0069224891404422225
+              }
+            }
+          },
+          "equal_pair_cond_fail_weighted": {
+            "all_pairs": {
+              "denom": 720.0000000000006,
+              "B>A": 0.2346873683298114,
+              "strict_ordered": 0.3936180413791354,
+              "ambiguous": 0.6063819586208642,
+              "A>B": 0.15893067304932296
+            },
+            "by_pop_status": {
+              "Unresolved": {
+                "denom": 48.0,
+                "B>A": 0.09548293657806173,
+                "strict_ordered": 0.16962055780318183,
+                "ambiguous": 0.8303794421968181,
+                "A>B": 0.07413762122512003
+              },
+              "Reversal": {
+                "denom": 272.00000000000057,
+                "ambiguous": 0.9265248844869336,
+                "B>A": 0.03681048447643282,
+                "strict_ordered": 0.07347511551306533,
+                "A>B": 0.036664631036632506
+              },
+              "B>A": {
+                "denom": 243.00000000000063,
+                "B>A": 0.6297938151994041,
+                "strict_ordered": 0.6368577725053358,
+                "ambiguous": 0.36314222749466074,
+                "A>B": 0.007063957305931464
+              },
+              "POP_CERTIFIED": {
+                "denom": 399.99999999999994,
+                "agree_pop": 0.6305551365071438,
+                "strict_ordered": 0.6381949289971773,
+                "ambiguous": 0.3618050710028234,
+                "oppose_pop": 0.007639792490033627
+              },
+              "A>B": {
+                "denom": 156.99999999999994,
+                "ambiguous": 0.35973545936258844,
+                "A>B": 0.6317334873210291,
+                "strict_ordered": 0.6402645406374117,
+                "B>A": 0.008531053316382799
+              }
+            }
+          },
+          "pop_certified_pair_diagnostics": {
+            "total": 400,
+            "with_any_agree": 400,
+            "with_any_oppose": 44,
+            "max_oppose_share_in_pair": 0.9783194286778097,
+            "max_oppose_example": {
+              "seed": 5040,
+              "pair": "route_fix/verify_fix",
+              "pop_ordering": "B>A",
+              "oppose_fail_share": 0.9783194286778097,
+              "agree_fail_share": 0.020968813467269393
+            }
+          }
+        },
+        "mistral_sqlite": {
+          "pop_counts": {
+            "A>B": 191,
+            "Unresolved": 16,
+            "Reversal": 101,
+            "locked_rev": 101,
+            "combined_rev": 107,
+            "B>A": 172,
+            "baselines_only_rev": 82
+          },
+          "n_pairs_with_fail": 480,
+          "mean_width_crosscheck": {
+            "schema_first": 0.00244015786908028,
+            "query_refiner": 0.004837068115723483,
+            "retry_guard": 6.236811573301373e-05,
+            "full_repair": 0.038505065578341935
+          },
+          "raw_fail_mass_weighted": {
+            "all_pairs": {
+              "denom": 370.00140350574117,
+              "ambiguous": 0.6113221280703135,
+              "A>B": 0.11911829415234126,
+              "strict_ordered": 0.3292189637966048,
+              "exact_tie": 0.05945890813307368,
+              "B>A": 0.2101006696442646
+            },
+            "by_pop_status": {
+              "A>B": {
+                "denom": 148.82809523491994,
+                "ambiguous": 0.6418485793563979,
+                "A>B": 0.2199970167005932,
+                "strict_ordered": 0.2965647230550625,
+                "exact_tie": 0.0615866975885412,
+                "B>A": 0.07656770635446891
+              },
+              "POP_CERTIFIED": {
+                "denom": 279.07033036497677,
+                "ambiguous": 0.5904470907710632,
+                "agree_pop": 0.3111202838931004,
+                "strict_ordered": 0.3644765542894024,
+                "exact_tie": 0.045076354939529675,
+                "oppose_pop": 0.05335627039630377
+              },
+              "Unresolved": {
+                "denom": 12.770615495629983,
+                "B>A": 0.07828542059497726,
+                "strict_ordered": 0.1306986375033943,
+                "exact_tie": 0.4302240663753451,
+                "ambiguous": 0.43907729612126084,
+                "A>B": 0.052413216908417
+              },
+              "Reversal": {
+                "denom": 78.16045764513444,
+                "ambiguous": 0.7139990611027628,
+                "A>B": 0.09171036262201716,
+                "strict_ordered": 0.23576863236811307,
+                "B>A": 0.14405826974609579,
+                "exact_tie": 0.05023230652912085
+              },
+              "B>A": {
+                "denom": 130.24223513005515,
+                "A>B": 0.026832510282148697,
+                "strict_ordered": 0.4420795566981879,
+                "ambiguous": 0.5317104940691182,
+                "B>A": 0.41524704641603916,
+                "exact_tie": 0.02620994923269814
+              }
+            }
+          },
+          "equal_pair_cond_fail_weighted": {
+            "all_pairs": {
+              "denom": 480.00000000000034,
+              "ambiguous": 0.6032836268343335,
+              "A>B": 0.12049388630578342,
+              "strict_ordered": 0.33780292253629834,
+              "exact_tie": 0.05891345062935877,
+              "B>A": 0.21730903623051623
+            },
+            "by_pop_status": {
+              "A>B": {
+                "denom": 190.99999999999915,
+                "ambiguous": 0.6328317792762207,
+                "A>B": 0.22433815882678487,
+                "strict_ordered": 0.30159249231309776,
+                "exact_tie": 0.06557572841068536,
+                "B>A": 0.07725433348631348
+              },
+              "POP_CERTIFIED": {
+                "denom": 362.9999999999989,
+                "ambiguous": 0.5792662900780703,
+                "agree_pop": 0.3208100451600347,
+                "strict_ordered": 0.37498069774923365,
+                "exact_tie": 0.0457530121726951,
+                "oppose_pop": 0.054170652589198134
+              },
+              "Unresolved": {
+                "denom": 16.000000000000007,
+                "B>A": 0.07944354180022638,
+                "strict_ordered": 0.13029815010830348,
+                "exact_tie": 0.43072114815601265,
+                "ambiguous": 0.43898070173568393,
+                "A>B": 0.05085460830807709
+              },
+              "Reversal": {
+                "denom": 100.99999999999949,
+                "ambiguous": 0.7156315480630925,
+                "A>B": 0.09174687291027885,
+                "strict_ordered": 0.23705583299722668,
+                "B>A": 0.14530896008694766,
+                "exact_tie": 0.04731261893968097
+              },
+              "B>A": {
+                "denom": 171.99999999999937,
+                "A>B": 0.028537030197634015,
+                "strict_ordered": 0.4564757398323847,
+                "ambiguous": 0.5197836828871087,
+                "B>A": 0.42793870963475,
+                "exact_tie": 0.023740577280508372
+              }
+            }
+          },
+          "pop_certified_pair_diagnostics": {
+            "total": 363,
+            "with_any_agree": 313,
+            "with_any_oppose": 159,
+            "max_oppose_share_in_pair": 0.6558035349282669,
+            "max_oppose_example": {
+              "seed": 6021,
+              "pair": "query_refiner/full_repair",
+              "pop_ordering": "A>B",
+              "oppose_fail_share": 0.6558035349282669,
+              "agree_fail_share": 0.3199185740826392
+            }
+          }
+        },
+        "mistral_inventory": {
+          "pop_counts": {
+            "B>A": 234,
+            "Reversal": 408,
+            "locked_rev": 408,
+            "baselines_only_rev": 249,
+            "combined_rev": 408,
+            "A>B": 78
+          },
+          "n_pairs_with_fail": 720,
+          "mean_width_crosscheck": {
+            "route_fix": 0.00016513117189518613,
+            "verify_fix": 0.07001388847473335,
+            "route_alt": 0.00023574126683966804,
+            "joint_fix": 0.07006871268495708
+          },
+          "raw_fail_mass_weighted": {
+            "all_pairs": {
+              "denom": 357.18555371664075,
+              "B>A": 0.3546442806039927,
+              "strict_ordered": 0.4731195216050487,
+              "A>B": 0.1184752410010557,
+              "ambiguous": 0.526880478394951
+            },
+            "by_pop_status": {
+              "B>A": {
+                "denom": 136.7793805529722,
+                "B>A": 0.9043031538651785,
+                "strict_ordered": 0.9044725188262059,
+                "A>B": 0.00016936496102741837,
+                "ambiguous": 0.09552748117379296
+              },
+              "POP_CERTIFIED": {
+                "denom": 182.37250740396271,
+                "agree_pop": 0.9043608481840406,
+                "strict_ordered": 0.904614895625582,
+                "oppose_pop": 0.00025404744154112785,
+                "ambiguous": 0.09538510437441838
+              },
+              "Reversal": {
+                "denom": 174.81304631267804,
+                "ambiguous": 0.9770350575479393,
+                "A>B": 0.006029004601938868,
+                "strict_ordered": 0.022964942452060187,
+                "B>A": 0.016935937850121326
+              },
+              "A>B": {
+                "denom": 45.59312685099069,
+                "A>B": 0.904533931140624,
+                "strict_ordered": 0.9050420260237062,
+                "B>A": 0.0005080948830822556,
+                "ambiguous": 0.09495797397629399
+              }
+            }
+          },
+          "equal_pair_cond_fail_weighted": {
+            "all_pairs": {
+              "denom": 720.0000000000009,
+              "B>A": 0.30280760886366265,
+              "strict_ordered": 0.40436329100168444,
+              "A>B": 0.10155568213802249,
+              "ambiguous": 0.5956367089983146
+            },
+            "by_pop_status": {
+              "B>A": {
+                "denom": 234.00000000000006,
+                "B>A": 0.910553638956967,
+                "strict_ordered": 0.9108492487528617,
+                "A>B": 0.0002956097958942877,
+                "ambiguous": 0.08915075124713791
+              },
+              "POP_CERTIFIED": {
+                "denom": 311.9999999999993,
+                "agree_pop": 0.9106211609439271,
+                "strict_ordered": 0.911064575637769,
+                "oppose_pop": 0.0004434146938414328,
+                "ambiguous": 0.08893542436223195
+              },
+              "Reversal": {
+                "denom": 408.0000000000006,
+                "ambiguous": 0.9831141619553185,
+                "A>B": 0.004918303305299624,
+                "strict_ordered": 0.016885838044681127,
+                "B>A": 0.0119675347393815
+              },
+              "A>B": {
+                "denom": 78.00000000000004,
+                "A>B": 0.9108237269048044,
+                "strict_ordered": 0.911710556292487,
+                "B>A": 0.0008868293876828628,
+                "ambiguous": 0.08828944370751245
+              }
+            }
+          },
+          "pop_certified_pair_diagnostics": {
+            "total": 312,
+            "with_any_agree": 312,
+            "with_any_oppose": 66,
+            "max_oppose_share_in_pair": 0.01064752281414291,
+            "max_oppose_example": {
+              "seed": 5103,
+              "pair": "route_fix/verify_fix",
+              "pop_ordering": "B>A",
+              "oppose_fail_share": 0.01064752281414291,
+              "agree_fail_share": 0.7413756168199405
+            }
+          }
+        }
+      }
+    },
+    "1.3": {
+      "overall": {
+        "pop_counts": {
+          "A>B": 654,
+          "B>A": 742,
+          "Reversal": 899,
+          "locked_rev": 899,
+          "combined_rev": 907,
+          "baselines_only_rev": 514,
+          "Unresolved": 105
+        },
+        "raw_fail_mass_weighted": {
+          "all_pairs": {
+            "denom": 1350.2484360533656,
+            "ambiguous": 0.5808599964028208,
+            "A>B": 0.17098562755620744,
+            "strict_ordered": 0.38946386599158794,
+            "exact_tie": 0.029676137605594333,
+            "B>A": 0.2184782384353799
+          },
+          "by_pop_status": {
+            "A>B": {
+              "denom": 404.4331170043346,
+              "ambiguous": 0.4186851010386094,
+              "A>B": 0.4972824504140819,
+              "strict_ordered": 0.532962317394971,
+              "exact_tie": 0.04835258156641745,
+              "B>A": 0.03567986698088907
+            },
+            "POP_CERTIFIED": {
+              "denom": 837.0735680036521,
+              "ambiguous": 0.4105442614963018,
+              "agree_pop": 0.5401146124366041,
+              "strict_ordered": 0.563788924768156,
+              "exact_tie": 0.025666813735538977,
+              "oppose_pop": 0.0236743123315515
+            },
+            "B>A": {
+              "denom": 432.6404509993145,
+              "B>A": 0.5801541990143093,
+              "strict_ordered": 0.5926056960104426,
+              "exact_tie": 0.004460114791215555,
+              "ambiguous": 0.4029341891983407,
+              "A>B": 0.012451496996133174
+            },
+            "Reversal": {
+              "denom": 459.39263916004165,
+              "ambiguous": 0.8833399517280336,
+              "B>A": 0.05330894569551071,
+              "strict_ordered": 0.09166266099636644,
+              "A>B": 0.038353715300855754,
+              "exact_tie": 0.02499738727560002
+            },
+            "Unresolved": {
+              "denom": 53.78222888967593,
+              "ambiguous": 0.6479776114593238,
+              "A>B": 0.12549031738754782,
+              "strict_ordered": 0.21998004907034088,
+              "B>A": 0.09448973168279312,
+              "exact_tie": 0.13204233947033572
+            }
+          }
+        },
+        "equal_pair_cond_fail_weighted": {
+          "all_pairs": {
+            "denom": 2399.9999999999973,
+            "ambiguous": 0.5868491346953897,
+            "A>B": 0.1694184975066086,
+            "strict_ordered": 0.3889989854376381,
+            "exact_tie": 0.024151879866974525,
+            "B>A": 0.2195804879310299
+          },
+          "by_pop_status": {
+            "A>B": {
+              "denom": 654.0000000000007,
+              "ambiguous": 0.3846624644470711,
+              "A>B": 0.535709767375433,
+              "strict_ordered": 0.5709566427064215,
+              "exact_tie": 0.04438089284650669,
+              "B>A": 0.03524687533098877
+            },
+            "POP_CERTIFIED": {
+              "denom": 1396.0,
+              "ambiguous": 0.3786939582467406,
+              "agree_pop": 0.5756286714972705,
+              "strict_ordered": 0.5985841390124328,
+              "exact_tie": 0.022721902740827842,
+              "oppose_pop": 0.0229554675151622
+            },
+            "B>A": {
+              "denom": 742.0000000000014,
+              "B>A": 0.6108132581491305,
+              "strict_ordered": 0.6229350589371356,
+              "exact_tie": 0.0036316338336661374,
+              "ambiguous": 0.37343330722919654,
+              "A>B": 0.012121800788005014
+            },
+            "Reversal": {
+              "denom": 899.0000000000003,
+              "ambiguous": 0.9001300486808755,
+              "B>A": 0.04426082077452981,
+              "strict_ordered": 0.0810613270689005,
+              "A>B": 0.03680050629437068,
+              "exact_tie": 0.018808624250223643
+            },
+            "Unresolved": {
+              "denom": 104.99999999999997,
+              "ambiguous": 0.6720404170702337,
+              "A>B": 0.13497309341892896,
+              "strict_ordered": 0.2390473709907949,
+              "B>A": 0.10407427757186584,
+              "exact_tie": 0.08891221193897164
+            }
+          }
+        },
+        "pop_certified_pair_diagnostics": {
+          "total": 1396,
+          "with_any_agree": 1344,
+          "with_any_oppose": 537
+        }
+      },
+      "blocks": {
+        "qwen_sqlite": {
+          "pop_counts": {
+            "A>B": 261,
+            "B>A": 131,
+            "Reversal": 65,
+            "locked_rev": 65,
+            "combined_rev": 68,
+            "baselines_only_rev": 41,
+            "Unresolved": 23
+          },
+          "n_pairs_with_fail": 480,
+          "mean_width_crosscheck": {
+            "schema_first": 0.2307905585712021,
+            "query_refiner": 0.08950176559048623,
+            "retry_guard": 0.00969246002846466,
+            "full_repair": 0.07163527120870099
+          },
+          "raw_fail_mass_weighted": {
+            "all_pairs": {
+              "denom": 258.73516276592306,
+              "ambiguous": 0.44609295617364314,
+              "A>B": 0.36979751046128534,
+              "strict_ordered": 0.48406118618715277,
+              "exact_tie": 0.06984585763920799,
+              "B>A": 0.11426367572586649
+            },
+            "by_pop_status": {
+              "A>B": {
+                "denom": 145.65804626717173,
+                "ambiguous": 0.28407906248491666,
+                "A>B": 0.61017120069435,
+                "strict_ordered": 0.6459166198086174,
+                "exact_tie": 0.07000431770645922,
+                "B>A": 0.035745419114267325
+              },
+              "POP_CERTIFIED": {
+                "denom": 217.30172047361205,
+                "ambiguous": 0.40623933769688864,
+                "agree_pop": 0.509568784898298,
+                "strict_ordered": 0.5424992378747037,
+                "exact_tie": 0.05126142442840095,
+                "oppose_pop": 0.0329304529764053
+              },
+              "B>A": {
+                "denom": 71.64367420643956,
+                "B>A": 0.30503500718630666,
+                "strict_ordered": 0.3322423803166432,
+                "exact_tie": 0.01315543326427586,
+                "ambiguous": 0.6546021864190786,
+                "A>B": 0.027207373130336353
+              },
+              "Reversal": {
+                "denom": 31.16554989066953,
+                "ambiguous": 0.6603014079883768,
+                "B>A": 0.05421526464598309,
+                "strict_ordered": 0.16944158481330965,
+                "A>B": 0.11522632016732672,
+                "exact_tie": 0.17025700719831321
+              },
+              "Unresolved": {
+                "denom": 10.267892401643959,
+                "ambiguous": 0.6393493317219334,
+                "A>B": 0.1229995623388437,
+                "strict_ordered": 0.20227051518541195,
+                "B>A": 0.07927095284656821,
+                "exact_tie": 0.1583801530926551
+              }
+            }
+          },
+          "equal_pair_cond_fail_weighted": {
+            "all_pairs": {
+              "denom": 479.9999999999991,
+              "ambiguous": 0.45553208988917687,
+              "A>B": 0.3631686531451565,
+              "strict_ordered": 0.48233316258232367,
+              "exact_tie": 0.06213474752850498,
+              "B>A": 0.11916450943716761
+            },
+            "by_pop_status": {
+              "A>B": {
+                "denom": 260.99999999999955,
+                "ambiguous": 0.2864927572519843,
+                "A>B": 0.6112394522176277,
+                "strict_ordered": 0.6511804357279257,
+                "exact_tie": 0.06232680702009159,
+                "B>A": 0.03994098351029831
+              },
+              "POP_CERTIFIED": {
+                "denom": 392.0000000000012,
+                "ambiguous": 0.40794960625871646,
+                "agree_pop": 0.5102414588164303,
+                "strict_ordered": 0.5466995439108503,
+                "exact_tie": 0.045350849830429855,
+                "oppose_pop": 0.03645808509441991
+              },
+              "B>A": {
+                "denom": 131.00000000000014,
+                "B>A": 0.3090164490629073,
+                "strict_ordered": 0.3385353243363788,
+                "exact_tie": 0.01152852291057016,
+                "ambiguous": 0.6499361527530492,
+                "A>B": 0.029518875273471638
+              },
+              "Reversal": {
+                "denom": 64.99999999999996,
+                "ambiguous": 0.6687912159877222,
+                "B>A": 0.05264822101107968,
+                "strict_ordered": 0.18519586595887164,
+                "A>B": 0.13254764494779198,
+                "exact_tie": 0.14601291805340785
+              },
+              "Unresolved": {
+                "denom": 23.00000000000001,
+                "ambiguous": 0.6638142806166748,
+                "A>B": 0.10021247384533993,
+                "strict_ordered": 0.2250419799623582,
+                "B>A": 0.12482950611701801,
+                "exact_tie": 0.11114373942096661
+              }
+            }
+          },
+          "pop_certified_pair_diagnostics": {
+            "total": 392,
+            "with_any_agree": 392,
+            "with_any_oppose": 305,
+            "max_oppose_share_in_pair": 0.657544539034909,
+            "max_oppose_example": {
+              "seed": 6078,
+              "pair": "query_refiner/retry_guard",
+              "pop_ordering": "B>A",
+              "oppose_fail_share": 0.657544539034909,
+              "agree_fail_share": 0.06044623963425107
+            }
+          }
+        },
+        "qwen_inventory": {
+          "pop_counts": {
+            "Unresolved": 67,
+            "Reversal": 308,
+            "locked_rev": 308,
+            "combined_rev": 308,
+            "baselines_only_rev": 138,
+            "B>A": 212,
+            "A>B": 133
+          },
+          "n_pairs_with_fail": 720,
+          "mean_width_crosscheck": {
+            "route_fix": 0.11325813045960618,
+            "verify_fix": 0.12599708162948575,
+            "route_alt": 0.16926517153508244,
+            "joint_fix": 0.16029141375796452
+          },
+          "raw_fail_mass_weighted": {
+            "all_pairs": {
+              "denom": 365.51990920959275,
+              "B>A": 0.19016883455361056,
+              "strict_ordered": 0.3369852487398399,
+              "ambiguous": 0.6630147512601544,
+              "A>B": 0.14681641418622926
+            },
+            "by_pop_status": {
+              "Unresolved": {
+                "denom": 31.45168586485023,
+                "B>A": 0.11382880365375626,
+                "strict_ordered": 0.27396797775805065,
+                "ambiguous": 0.7260320222419495,
+                "A>B": 0.1601391741042945
+              },
+              "Reversal": {
+                "denom": 161.3738082619249,
+                "ambiguous": 0.9203507972189395,
+                "B>A": 0.043459939331670264,
+                "strict_ordered": 0.07964920278106168,
+                "A>B": 0.03618926344939143
+              },
+              "B>A": {
+                "denom": 101.24816095920305,
+                "ambiguous": 0.42140897141288136,
+                "B>A": 0.5760440299154983,
+                "strict_ordered": 0.5785910285871168,
+                "A>B": 0.002546998671618501
+              },
+              "POP_CERTIFIED": {
+                "denom": 172.69441508281503,
+                "ambiguous": 0.4110708934952783,
+                "agree_pop": 0.5839980164087129,
+                "strict_ordered": 0.5889291065047214,
+                "oppose_pop": 0.004931090096008511
+              },
+              "A>B": {
+                "denom": 71.44625412361188,
+                "ambiguous": 0.39642056102019263,
+                "A>B": 0.5952697970585271,
+                "strict_ordered": 0.6035794389798066,
+                "B>A": 0.008309641921279386
+              }
+            }
+          },
+          "equal_pair_cond_fail_weighted": {
+            "all_pairs": {
+              "denom": 719.9999999999985,
+              "B>A": 0.21929950067931778,
+              "strict_ordered": 0.36835751859864896,
+              "ambiguous": 0.631642481401353,
+              "A>B": 0.14905801791933204
+            },
+            "by_pop_status": {
+              "Unresolved": {
+                "denom": 66.99999999999996,
+                "B>A": 0.1067828016810411,
+                "strict_ordered": 0.2758474290337257,
+                "ambiguous": 0.7241525709662748,
+                "A>B": 0.1690646273526845
+              },
+              "Reversal": {
+                "denom": 308.00000000000017,
+                "ambiguous": 0.9139606965550194,
+                "B>A": 0.044678224312376946,
+                "strict_ordered": 0.08603930344498062,
+                "A>B": 0.04136107913260367
+              },
+              "B>A": {
+                "denom": 212.00000000000065,
+                "ambiguous": 0.35782217921901954,
+                "B>A": 0.6399003136733816,
+                "strict_ordered": 0.6421778207809785,
+                "A>B": 0.0022775071075969186
+              },
+              "POP_CERTIFIED": {
+                "denom": 344.9999999999993,
+                "ambiguous": 0.36163614439213665,
+                "agree_pop": 0.6331341028649112,
+                "strict_ordered": 0.6383638556078667,
+                "oppose_pop": 0.005229752742955443
+              },
+              "A>B": {
+                "denom": 133.00000000000006,
+                "ambiguous": 0.367715547525221,
+                "A>B": 0.6223488645837327,
+                "strict_ordered": 0.6322844524747784,
+                "B>A": 0.00993558789104568
+              }
+            }
+          },
+          "pop_certified_pair_diagnostics": {
+            "total": 345,
+            "with_any_agree": 345,
+            "with_any_oppose": 30,
+            "max_oppose_share_in_pair": 0.4126936863527679,
+            "max_oppose_example": {
+              "seed": 5099,
+              "pair": "verify_fix/route_alt",
+              "pop_ordering": "A>B",
+              "oppose_fail_share": 0.4126936863527679,
+              "agree_fail_share": 0.5737269105867293
+            }
+          }
+        },
+        "mistral_sqlite": {
+          "pop_counts": {
+            "A>B": 182,
+            "Unresolved": 15,
+            "Reversal": 118,
+            "locked_rev": 118,
+            "combined_rev": 123,
+            "B>A": 165,
+            "baselines_only_rev": 88
+          },
+          "n_pairs_with_fail": 480,
+          "mean_width_crosscheck": {
+            "schema_first": 0.00835008390743445,
+            "query_refiner": 0.012255302162621523,
+            "retry_guard": 0.00037719755529930856,
+            "full_repair": 0.052359790710039954
+          },
+          "raw_fail_mass_weighted": {
+            "all_pairs": {
+              "denom": 371.201101524453,
+              "ambiguous": 0.6373385031804443,
+              "A>B": 0.10823351951291912,
+              "strict_ordered": 0.3033982593051641,
+              "exact_tie": 0.059263237514404536,
+              "B>A": 0.1951647397922443
+            },
+            "by_pop_status": {
+              "A>B": {
+                "denom": 142.232752282756,
+                "ambiguous": 0.6660823048470965,
+                "A>B": 0.2079694517680206,
+                "strict_ordered": 0.2681192557602786,
+                "exact_tie": 0.06579843939262606,
+                "B>A": 0.0601498039922581
+              },
+              "POP_CERTIFIED": {
+                "denom": 266.6931751240446,
+                "ambiguous": 0.6171158426322654,
+                "agree_pop": 0.30037358638549005,
+                "strict_ordered": 0.34409120503266954,
+                "exact_tie": 0.038792952335061186,
+                "oppose_pop": 0.04371761864717856
+              },
+              "Unresolved": {
+                "denom": 12.062650623181739,
+                "B>A": 0.057020219625046754,
+                "strict_ordered": 0.0942886208321458,
+                "exact_tie": 0.45390529204984953,
+                "ambiguous": 0.4518060871180056,
+                "A>B": 0.03726840120709903
+              },
+              "Reversal": {
+                "denom": 92.44527577723038,
+                "ambiguous": 0.7198874295709092,
+                "A>B": 0.07618409953686832,
+                "strict_ordered": 0.21328965915934994,
+                "B>A": 0.1371055596224817,
+                "exact_tie": 0.06682291126973908
+              },
+              "B>A": {
+                "denom": 124.46042284128666,
+                "ambiguous": 0.5611572131228221,
+                "A>B": 0.024938998951893065,
+                "strict_ordered": 0.43091157085352094,
+                "B>A": 0.40597257190162794,
+                "exact_tie": 0.007931216023656483
+              }
+            }
+          },
+          "equal_pair_cond_fail_weighted": {
+            "all_pairs": {
+              "denom": 479.99999999999625,
+              "ambiguous": 0.6286629747265663,
+              "A>B": 0.10972777771546163,
+              "strict_ordered": 0.31271237346707653,
+              "exact_tie": 0.05862465180636808,
+              "B>A": 0.20298459575161537
+            },
+            "by_pop_status": {
+              "A>B": {
+                "denom": 182.0000000000011,
+                "ambiguous": 0.6564637718545632,
+                "A>B": 0.21248930831684784,
+                "strict_ordered": 0.2734383858961387,
+                "exact_tie": 0.07009784224929369,
+                "B>A": 0.06094907757929115
+              },
+              "POP_CERTIFIED": {
+                "denom": 346.999999999999,
+                "ambiguous": 0.6043539378506244,
+                "agree_pop": 0.3107359069330904,
+                "strict_ordered": 0.35546668724256064,
+                "exact_tie": 0.04017937490682176,
+                "oppose_pop": 0.0447307803094701
+              },
+              "Unresolved": {
+                "denom": 15.000000000000005,
+                "B>A": 0.06015151944831622,
+                "strict_ordered": 0.09614871130930715,
+                "exact_tie": 0.451965083127319,
+                "ambiguous": 0.4518862055633735,
+                "A>B": 0.035997191860990915
+              },
+              "Reversal": {
+                "denom": 118.00000000000038,
+                "ambiguous": 0.7226196470434879,
+                "A>B": 0.07650400562614199,
+                "strict_ordered": 0.214514984079561,
+                "B>A": 0.13801097845341886,
+                "exact_tie": 0.0628653688769452
+              },
+              "B>A": {
+                "denom": 165.00000000000048,
+                "ambiguous": 0.5468752118583871,
+                "A>B": 0.02684150695730307,
+                "strict_ordered": 0.4459463893337577,
+                "B>A": 0.419104882376454,
+                "exact_tie": 0.007178398807852016
+              }
+            }
+          },
+          "pop_certified_pair_diagnostics": {
+            "total": 347,
+            "with_any_agree": 295,
+            "with_any_oppose": 144,
+            "max_oppose_share_in_pair": 0.5558418867693573,
+            "max_oppose_example": {
+              "seed": 6051,
+              "pair": "schema_first/query_refiner",
+              "pop_ordering": "A>B",
+              "oppose_fail_share": 0.5558418867693573,
+              "agree_fail_share": 0.040972429052000964
+            }
+          }
+        },
+        "mistral_inventory": {
+          "pop_counts": {
+            "B>A": 234,
+            "Reversal": 408,
+            "locked_rev": 408,
+            "baselines_only_rev": 247,
+            "combined_rev": 408,
+            "A>B": 78
+          },
+          "n_pairs_with_fail": 720,
+          "mean_width_crosscheck": {
+            "route_fix": 0.0013067254914061214,
+            "verify_fix": 0.14050375411526084,
+            "route_alt": 0.00171436221486893,
+            "joint_fix": 0.1409403407555541
+          },
+          "raw_fail_mass_weighted": {
+            "all_pairs": {
+              "denom": 354.7922625533968,
+              "B>A": 0.34803466852147935,
+              "strict_ordered": 0.4645894456443956,
+              "ambiguous": 0.5354105543556057,
+              "A>B": 0.11655477712291556
+            },
+            "by_pop_status": {
+              "B>A": {
+                "denom": 135.2881929923853,
+                "B>A": 0.8891642822056118,
+                "strict_ordered": 0.8897259558559295,
+                "ambiguous": 0.11027404414406942,
+                "A>B": 0.0005616736503174812
+              },
+              "POP_CERTIFIED": {
+                "denom": 180.38425732318046,
+                "agree_pop": 0.8893498421427074,
+                "strict_ordered": 0.8901843648563923,
+                "ambiguous": 0.10981563514360625,
+                "oppose_pop": 0.0008345227136849243
+              },
+              "Reversal": {
+                "denom": 174.4080052302169,
+                "ambiguous": 0.9755888782876904,
+                "A>B": 0.006567723251577657,
+                "strict_ordered": 0.024411121712309136,
+                "B>A": 0.017843398460731484
+              },
+              "A>B": {
+                "denom": 45.09606433079498,
+                "A>B": 0.8899065219539959,
+                "strict_ordered": 0.8915595918577836,
+                "ambiguous": 0.10844040814221703,
+                "B>A": 0.0016530699037872576
+              }
+            }
+          },
+          "equal_pair_cond_fail_weighted": {
+            "all_pairs": {
+              "denom": 720.0000000000031,
+              "B>A": 0.29786938896492604,
+              "strict_ordered": 0.3982754088272111,
+              "ambiguous": 0.6017245911727842,
+              "A>B": 0.10040601986228477
+            },
+            "by_pop_status": {
+              "B>A": {
+                "denom": 234.00000000000006,
+                "B>A": 0.8885944898655651,
+                "strict_ordered": 0.8895163846053489,
+                "ambiguous": 0.11048361539465083,
+                "A>B": 0.0009218947397836732
+              },
+              "POP_CERTIFIED": {
+                "denom": 312.00000000000057,
+                "agree_pop": 0.8888023985896532,
+                "strict_ordered": 0.8901755326616021,
+                "ambiguous": 0.10982446733839601,
+                "oppose_pop": 0.0013731340719489859
+              },
+              "Reversal": {
+                "denom": 407.99999999999983,
+                "ambiguous": 0.9778835093990873,
+                "A>B": 0.006621012745848189,
+                "strict_ordered": 0.022116490600913266,
+                "B>A": 0.015495477855065075
+              },
+              "A>B": {
+                "denom": 77.99999999999996,
+                "A>B": 0.8894261247619225,
+                "strict_ordered": 0.8921529768303672,
+                "ambiguous": 0.10784702316963267,
+                "B>A": 0.002726852068444934
+              }
+            }
+          },
+          "pop_certified_pair_diagnostics": {
+            "total": 312,
+            "with_any_agree": 312,
+            "with_any_oppose": 58,
+            "max_oppose_share_in_pair": 0.02906763080269859,
+            "max_oppose_example": {
+              "seed": 5103,
+              "pair": "route_fix/verify_fix",
+              "pop_ordering": "B>A",
+              "oppose_fail_share": 0.02906763080269859,
+              "agree_fail_share": 0.6706964591243997
+            }
+          }
+        }
+      }
+    }
+  },
+  "eps_sensitivity_T1": {
+    "0.0": {
+      "all_strict": 0.4292285784790156,
+      "all_exact_tie": 0.029808286598508732,
+      "pop_cert_agree": 0.5696366373740263,
+      "pop_cert_oppose": 0.028820191968925286
+    },
+    "1e-09": {
+      "all_strict": 0.41591989189970263,
+      "all_exact_tie": 0.029808286598508732,
+      "pop_cert_agree": 0.5542999514500296,
+      "pop_cert_oppose": 0.0267819905286981
+    },
+    "1e-12": {
+      "all_strict": 0.41591989189970263,
+      "all_exact_tie": 0.029808286598508732,
+      "pop_cert_agree": 0.5542999514500296,
+      "pop_cert_oppose": 0.0267819905286981
+    }
+  },
+  "pure_M2_T1": {
+    "eps": 1e-12,
+    "temperature": "1.0",
+    "extraction": "pure_M2",
+    "blocks": {
+      "qwen_sqlite": {
+        "pop_counts": {
+          "A>B": 281,
+          "B>A": 137,
+          "Reversal": 45,
+          "Unresolved": 17
+        },
+        "raw_fail_mass_weighted": {
+          "all_pairs": {
+            "unresolved_sep": 0.396735291495831,
+            "A>B": 0.4133776485993032,
+            "strict_ordered": 0.5323911990967689,
+            "exact_tie": 0.07087350940738854,
+            "B>A": 0.11901355049746738
+          },
+          "by_pop_status": {
+            "A>B": {
+              "unresolved_sep": 0.24034116014847537,
+              "A>B": 0.6511700439012934,
+              "strict_ordered": 0.6831793119792323,
+              "exact_tie": 0.07647952787229804,
+              "B>A": 0.03200926807793844
+            },
+            "POP_CERTIFIED": {
+              "unresolved_sep": 0.3657226426104066,
+              "agree_pop": 0.5431177879148064,
+              "strict_ordered": 0.5759616900371486,
+              "exact_tie": 0.05831566735244246,
+              "oppose_pop": 0.03284390212234275
+            },
+            "B>A": {
+              "B>A": 0.3204793280738485,
+              "strict_ordered": 0.3550429688215498,
+              "exact_tie": 0.02088957296888399,
+              "unresolved_sep": 0.6240674582095624,
+              "A>B": 0.03456364074770116
+            },
+            "Reversal": {
+              "unresolved_sep": 0.6563658538623849,
+              "B>A": 0.02074468673950043,
+              "strict_ordered": 0.11525414631671621,
+              "A>B": 0.09450945957721574,
+              "exact_tie": 0.2283799998208977
+            },
+            "Unresolved": {
+              "B>A": 0.18295941094778506,
+              "strict_ordered": 0.3707676863713666,
+              "unresolved_sep": 0.6292323136286331,
+              "A>B": 0.187808275423581
+            }
+          }
+        },
+        "equal_pair_cond_fail_weighted": {
+          "all_pairs": {
+            "unresolved_sep": 0.410152996851449,
+            "A>B": 0.40386459123832097,
+            "strict_ordered": 0.5273685862793154,
+            "exact_tie": 0.06247841686924014,
+            "B>A": 0.12350399504099432
+          },
+          "by_pop_status": {
+            "A>B": {
+              "unresolved_sep": 0.25279321435531965,
+              "A>B": 0.64540628620987,
+              "strict_ordered": 0.6811962101702818,
+              "exact_tie": 0.06601057547439712,
+              "B>A": 0.03578992396041096
+            },
+            "POP_CERTIFIED": {
+              "unresolved_sep": 0.3723684943651579,
+              "agree_pop": 0.5402931304149932,
+              "strict_ordered": 0.5767308881612747,
+              "exact_tie": 0.05090061747357172,
+              "oppose_pop": 0.03643775774628149
+            },
+            "B>A": {
+              "B>A": 0.32469607363863107,
+              "strict_ordered": 0.36246259995301117,
+              "exact_tie": 0.019908659822242627,
+              "unresolved_sep": 0.6176287402247445,
+              "A>B": 0.03776652631438017
+            },
+            "Reversal": {
+              "unresolved_sep": 0.6796298946368885,
+              "B>A": 0.018899502834282066,
+              "strict_ordered": 0.12674383884573145,
+              "A>B": 0.10784433601144938,
+              "exact_tie": 0.1936262665173814
+            },
+            "Unresolved": {
+              "B>A": 0.22888878063329832,
+              "strict_ordered": 0.37411396556466936,
+              "unresolved_sep": 0.6258860344353305,
+              "A>B": 0.14522518493137115
+            }
+          }
+        },
+        "pop_certified_pair_diagnostics": {
+          "total": 418,
+          "agree_pairs": 418,
+          "oppose_pairs": 331
+        }
+      },
+      "qwen_inventory": {
+        "pop_counts": {
+          "Unresolved": 48,
+          "Reversal": 273,
+          "B>A": 243,
+          "A>B": 156
+        },
+        "raw_fail_mass_weighted": {
+          "all_pairs": {
+            "B>A": 0.20814605686429102,
+            "strict_ordered": 0.36583993557297856,
+            "unresolved_sep": 0.6341600644270216,
+            "A>B": 0.1576938787086876
+          },
+          "by_pop_status": {
+            "Unresolved": {
+              "B>A": 0.11575715030682228,
+              "strict_ordered": 0.16331384515724653,
+              "unresolved_sep": 0.836686154842754,
+              "A>B": 0.047556694850424276
+            },
+            "Reversal": {
+              "unresolved_sep": 0.9286700815225566,
+              "B>A": 0.04029581348123882,
+              "strict_ordered": 0.07132991847744406,
+              "A>B": 0.03103410499620527
+            },
+            "B>A": {
+              "B>A": 0.571207872637962,
+              "strict_ordered": 0.578451451307763,
+              "unresolved_sep": 0.4215485486922376,
+              "A>B": 0.007243578669800925
+            },
+            "POP_CERTIFIED": {
+              "agree_pop": 0.5867274162018868,
+              "strict_ordered": 0.5938547868898457,
+              "unresolved_sep": 0.40614521311015345,
+              "oppose_pop": 0.0071273706879591255
+            },
+            "A>B": {
+              "unresolved_sep": 0.3846594023567155,
+              "A>B": 0.6083753231904282,
+              "strict_ordered": 0.6153405976432839,
+              "B>A": 0.006965274452855633
+            }
+          }
+        },
+        "equal_pair_cond_fail_weighted": {
+          "all_pairs": {
+            "B>A": 0.2346873683298114,
+            "strict_ordered": 0.3936180413791354,
+            "unresolved_sep": 0.6063819586208641,
+            "A>B": 0.15893067304932296
+          },
+          "by_pop_status": {
+            "Unresolved": {
+              "B>A": 0.09548293657806173,
+              "strict_ordered": 0.16962055780318183,
+              "unresolved_sep": 0.8303794421968181,
+              "A>B": 0.07413762122512003
+            },
+            "Reversal": {
+              "unresolved_sep": 0.924957206839518,
+              "B>A": 0.03667564753695871,
+              "strict_ordered": 0.07504279316048118,
+              "A>B": 0.03836714562352247
+            },
+            "B>A": {
+              "B>A": 0.6297938151994041,
+              "strict_ordered": 0.6368577725053358,
+              "unresolved_sep": 0.36314222749466074,
+              "A>B": 0.007063957305931464
+            },
+            "POP_CERTIFIED": {
+              "agree_pop": 0.6308787054877191,
+              "strict_ordered": 0.6385376453273517,
+              "unresolved_sep": 0.3614623546726489,
+              "oppose_pop": 0.007658939839632707
+            },
+            "A>B": {
+              "unresolved_sep": 0.3588456296998973,
+              "A>B": 0.6325686307445126,
+              "strict_ordered": 0.6411543703001028,
+              "B>A": 0.008585739555590381
+            }
+          }
+        },
+        "pop_certified_pair_diagnostics": {
+          "total": 399,
+          "agree_pairs": 399,
+          "oppose_pairs": 44
+        }
+      },
+      "mistral_sqlite": {
+        "pop_counts": {
+          "A>B": 191,
+          "Unresolved": 16,
+          "Reversal": 101,
+          "B>A": 172
+        },
+        "raw_fail_mass_weighted": {
+          "all_pairs": {
+            "unresolved_sep": 0.611322128070313,
+            "A>B": 0.11911829415234121,
+            "strict_ordered": 0.32921896379660465,
+            "exact_tie": 0.05945890813307366,
+            "B>A": 0.21010066964426447
+          },
+          "by_pop_status": {
+            "A>B": {
+              "unresolved_sep": 0.641848579356398,
+              "A>B": 0.21999701670059327,
+              "strict_ordered": 0.29656472305506243,
+              "exact_tie": 0.061586697588541184,
+              "B>A": 0.07656770635446891
+            },
+            "POP_CERTIFIED": {
+              "unresolved_sep": 0.590447090771063,
+              "agree_pop": 0.31112028389310037,
+              "strict_ordered": 0.36447655428940234,
+              "exact_tie": 0.04507635493952969,
+              "oppose_pop": 0.05335627039630377
+            },
+            "Unresolved": {
+              "B>A": 0.07828542059497728,
+              "strict_ordered": 0.13069863750339433,
+              "exact_tie": 0.4302240663753451,
+              "unresolved_sep": 0.4390772961212608,
+              "A>B": 0.052413216908417
+            },
+            "Reversal": {
+              "unresolved_sep": 0.7139990611027628,
+              "A>B": 0.09171036262201715,
+              "strict_ordered": 0.23576863236811305,
+              "B>A": 0.14405826974609576,
+              "exact_tie": 0.05023230652912084
+            },
+            "B>A": {
+              "unresolved_sep": 0.5317104940691182,
+              "A>B": 0.026832510282148697,
+              "strict_ordered": 0.4420795566981878,
+              "B>A": 0.41524704641603916,
+              "exact_tie": 0.02620994923269814
+            }
+          }
+        },
+        "equal_pair_cond_fail_weighted": {
+          "all_pairs": {
+            "unresolved_sep": 0.6032836268343333,
+            "A>B": 0.12049388630578342,
+            "strict_ordered": 0.33780292253629834,
+            "exact_tie": 0.058913450629358786,
+            "B>A": 0.21730903623051628
+          },
+          "by_pop_status": {
+            "A>B": {
+              "unresolved_sep": 0.6328317792762207,
+              "A>B": 0.22433815882678482,
+              "strict_ordered": 0.30159249231309776,
+              "exact_tie": 0.06557572841068535,
+              "B>A": 0.07725433348631347
+            },
+            "POP_CERTIFIED": {
+              "unresolved_sep": 0.5792662900780703,
+              "agree_pop": 0.32081004516003464,
+              "strict_ordered": 0.37498069774923365,
+              "exact_tie": 0.04575301217269509,
+              "oppose_pop": 0.05417065258919813
+            },
+            "Unresolved": {
+              "B>A": 0.07944354180022638,
+              "strict_ordered": 0.13029815010830353,
+              "exact_tie": 0.4307211481560126,
+              "unresolved_sep": 0.43898070173568393,
+              "A>B": 0.05085460830807709
+            },
+            "Reversal": {
+              "unresolved_sep": 0.7156315480630921,
+              "A>B": 0.09174687291027886,
+              "strict_ordered": 0.2370558329972267,
+              "B>A": 0.14530896008694769,
+              "exact_tie": 0.04731261893968097
+            },
+            "B>A": {
+              "unresolved_sep": 0.5197836828871087,
+              "A>B": 0.028537030197634015,
+              "strict_ordered": 0.4564757398323847,
+              "B>A": 0.42793870963475,
+              "exact_tie": 0.023740577280508372
+            }
+          }
+        },
+        "pop_certified_pair_diagnostics": {
+          "total": 363,
+          "agree_pairs": 313,
+          "oppose_pairs": 159
+        }
+      },
+      "mistral_inventory": {
+        "pop_counts": {
+          "B>A": 242,
+          "Reversal": 398,
+          "A>B": 80
+        },
+        "raw_fail_mass_weighted": {
+          "all_pairs": {
+            "B>A": 0.3546442806039927,
+            "strict_ordered": 0.4731195216050487,
+            "unresolved_sep": 0.5268804783949511,
+            "A>B": 0.1184752410010557
+          },
+          "by_pop_status": {
+            "B>A": {
+              "B>A": 0.8833225385607767,
+              "strict_ordered": 0.8834842838924807,
+              "unresolved_sep": 0.11651571610751903,
+              "A>B": 0.00016174533170393334
+            },
+            "POP_CERTIFIED": {
+              "agree_pop": 0.884857015721219,
+              "strict_ordered": 0.8851000503637564,
+              "unresolved_sep": 0.11489994963624435,
+              "oppose_pop": 0.00024303464253718905
+            },
+            "Reversal": {
+              "unresolved_sep": 0.9984443039687183,
+              "A>B": 0.0007232805859299023,
+              "strict_ordered": 0.0015556960312814927,
+              "B>A": 0.0008324154453515895
+            },
+            "A>B": {
+              "A>B": 0.8894922326277181,
+              "strict_ordered": 0.8899808190435924,
+              "unresolved_sep": 0.11001918095640795,
+              "B>A": 0.0004885864158744515
+            }
+          }
+        },
+        "equal_pair_cond_fail_weighted": {
+          "all_pairs": {
+            "B>A": 0.30280760886366265,
+            "strict_ordered": 0.40436329100168444,
+            "unresolved_sep": 0.5956367089983146,
+            "A>B": 0.10155568213802249
+          },
+          "by_pop_status": {
+            "B>A": {
+              "B>A": 0.8933619669168285,
+              "strict_ordered": 0.8936478044880655,
+              "unresolved_sep": 0.10635219551193398,
+              "A>B": 0.0002858375712366252
+            },
+            "POP_CERTIFIED": {
+              "agree_pop": 0.89523162877591,
+              "strict_ordered": 0.895661272827086,
+              "unresolved_sep": 0.10433872717291465,
+              "oppose_pop": 0.00042964405117554977
+            },
+            "Reversal": {
+              "unresolved_sep": 0.9931189958017784,
+              "A>B": 0.00246213561599686,
+              "strict_ordered": 0.0068810041982214866,
+              "B>A": 0.004418868582224623
+            },
+            "A>B": {
+              "A>B": 0.900887355899628,
+              "strict_ordered": 0.9017520145526187,
+              "unresolved_sep": 0.0982479854473809,
+              "B>A": 0.0008646586529907912
+            }
+          }
+        },
+        "pop_certified_pair_diagnostics": {
+          "total": 322,
+          "agree_pairs": 322,
+          "oppose_pairs": 66
+        }
+      }
+    },
+    "overall": {
+      "pop_counts": {
+        "A>B": 708,
+        "B>A": 794,
+        "Reversal": 817,
+        "Unresolved": 81
+      },
+      "raw_fail_mass_weighted": {
+        "all_pairs": {
+          "unresolved_sep": 0.5542718215017811,
+          "A>B": 0.18540911173697033,
+          "strict_ordered": 0.4159198918997009,
+          "exact_tie": 0.029808286598508614,
+          "B>A": 0.23051078016273194
+        },
+        "by_pop_status": {
+          "A>B": {
+            "unresolved_sep": 0.391628716518326,
+            "A>B": 0.5211841749940636,
+            "strict_ordered": 0.5601630785626253,
+            "exact_tie": 0.04820820491905472,
+            "B>A": 0.038978903568561665
+          },
+          "POP_CERTIFIED": {
+            "unresolved_sep": 0.3913297754673569,
+            "agree_pop": 0.5533375141775587,
+            "strict_ordered": 0.5798748147220737,
+            "exact_tie": 0.028795409810570403,
+            "oppose_pop": 0.02653730054451436
+          },
+          "B>A": {
+            "B>A": 0.5833360344997718,
+            "strict_ordered": 0.598265530360993,
+            "exact_tie": 0.010683601103884005,
+            "unresolved_sep": 0.3910508685351191,
+            "A>B": 0.014929495861221147
+          },
+          "Reversal": {
+            "unresolved_sep": 0.9017680910940489,
+            "B>A": 0.04305064877469668,
+            "strict_ordered": 0.0766513248646442,
+            "A>B": 0.0336006760899476,
+            "exact_tie": 0.021580584041307246
+          },
+          "Unresolved": {
+            "B>A": 0.11516024550842899,
+            "strict_ordered": 0.1871165424485255,
+            "unresolved_sep": 0.6800492644673981,
+            "A>B": 0.07195629694009635,
+            "exact_tie": 0.13283419308407643
+          }
+        }
+      },
+      "equal_pair_cond_fail_weighted": {
+        "all_pairs": {
+          "unresolved_sep": 0.5632929250229278,
+          "A>B": 0.18301760206502685,
+          "strict_ordered": 0.4124287014773736,
+          "exact_tie": 0.024278373499719993,
+          "B>A": 0.22941109941234714
+        },
+        "by_pop_status": {
+          "A>B": {
+            "unresolved_sep": 0.3612224860799032,
+            "A>B": 0.5578523299844645,
+            "strict_ordered": 0.5948877740404988,
+            "exact_tie": 0.043889739879585034,
+            "B>A": 0.03703544405603447
+          },
+          "POP_CERTIFIED": {
+            "unresolved_sep": 0.3620134777676698,
+            "agree_pop": 0.5874046357270344,
+            "strict_ordered": 0.6127636184223181,
+            "exact_tie": 0.02522290381001424,
+            "oppose_pop": 0.025358982695283964
+          },
+          "B>A": {
+            "B>A": 0.6137560620062957,
+            "strict_ordered": 0.6287032882237303,
+            "exact_tie": 0.008577916483494565,
+            "unresolved_sep": 0.3627187952927721,
+            "A>B": 0.014947226217435456
+          },
+          "Reversal": {
+            "unresolved_sep": 0.9187721045401862,
+            "B>A": 0.0334122938428881,
+            "strict_ordered": 0.06471411760646445,
+            "A>B": 0.031301823763576306,
+            "exact_tie": 0.016513777853353697
+          },
+          "Unresolved": {
+            "B>A": 0.12031341846069941,
+            "strict_ordered": 0.20477153815907354,
+            "unresolved_sep": 0.7101477412175167,
+            "A>B": 0.08445811969837419,
+            "exact_tie": 0.08508072062340995
+          }
+        }
+      },
+      "pop_certified_pair_diagnostics": {
+        "total": 1502,
+        "agree_pairs": 1452,
+        "oppose_pairs": 600
+      }
+    }
+  },
+  "prompt_only_pertrace_equivalence_200_seeds": {
+    "sqlite": {
+      "heldout_seeds": 80,
+      "unmasked_same_h_same_prompt": 0,
+      "distinct_h_same_ev_same_prompt": 0,
+      "within_w_same_ev_same_prompt": 0
+    },
+    "inventory": {
+      "heldout_seeds": 120,
+      "unmasked_same_h_same_prompt": 0,
+      "distinct_h_same_ev_same_prompt": 0,
+      "within_w_same_ev_same_prompt": 0
+    }
+  }
+}

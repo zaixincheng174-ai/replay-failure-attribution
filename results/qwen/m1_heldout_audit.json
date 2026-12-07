@@ -1,0 +1,525 @@
+{
+  "schema_version": 2,
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "backend": "vllm",
+  "seed": 64131,
+  "menu_token_ids": {
+    "2": [
+      [
+        32,
+        362
+      ],
+      [
+        33,
+        425
+      ]
+    ],
+    "3": [
+      [
+        32,
+        362
+      ],
+      [
+        33,
+        425
+      ],
+      [
+        34,
+        356
+      ]
+    ]
+  },
+  "stage": "m1_heldout",
+  "split": "heldout",
+  "temperatures": [
+    0.7,
+    1.0,
+    1.3
+  ],
+  "tasks": {
+    "inventory": {
+      "instances": 120,
+      "seeds": [
+        5000,
+        5001,
+        5002,
+        5003,
+        5004,
+        5005,
+        5006,
+        5007,
+        5008,
+        5009,
+        5010,
+        5011,
+        5012,
+        5013,
+        5014,
+        5015,
+        5016,
+        5017,
+        5018,
+        5019,
+        5020,
+        5021,
+        5022,
+        5023,
+        5024,
+        5025,
+        5026,
+        5027,
+        5028,
+        5029,
+        5030,
+        5031,
+        5032,
+        5033,
+        5034,
+        5035,
+        5036,
+        5037,
+        5038,
+        5039,
+        5040,
+        5041,
+        5042,
+        5043,
+        5044,
+        5045,
+        5046,
+        5047,
+        5048,
+        5049,
+        5050,
+        5051,
+        5052,
+        5053,
+        5054,
+        5055,
+        5056,
+        5057,
+        5058,
+        5059,
+        5060,
+        5061,
+        5062,
+        5063,
+        5064,
+        5065,
+        5066,
+        5067,
+        5068,
+        5069,
+        5070,
+        5071,
+        5072,
+        5073,
+        5074,
+        5075,
+        5076,
+        5077,
+        5078,
+        5079,
+        5080,
+        5081,
+        5082,
+        5083,
+        5084,
+        5085,
+        5086,
+        5087,
+        5088,
+        5089,
+        5090,
+        5091,
+        5092,
+        5093,
+        5094,
+        5095,
+        5096,
+        5097,
+        5098,
+        5099,
+        5100,
+        5101,
+        5102,
+        5103,
+        5104,
+        5105,
+        5106,
+        5107,
+        5108,
+        5109,
+        5110,
+        5111,
+        5112,
+        5113,
+        5114,
+        5115,
+        5116,
+        5117,
+        5118,
+        5119
+      ],
+      "records": "m1_heldout_inventory.jsonl",
+      "max_spot_error": 2.7755575615628914e-16,
+      "elapsed_seconds": 231.43608606606722,
+      "primary_decisions": {
+        "Unresolved": 48,
+        "Certified Executable Reversal": 272,
+        "Certified Ordering (B>A)": 243,
+        "Certified Ordering (A>B)": 157
+      },
+      "heldout_sampling_check": [
+        {
+          "seed": 5000,
+          "step": 1,
+          "n": 200,
+          "temperature": 1.0,
+          "expected": [
+            0.4881922655408921,
+            0.5118077344591079
+          ],
+          "counts": [
+            99,
+            101
+          ],
+          "max_deviation": 0.0068077344591078726,
+          "simultaneous_limit": 0.1482803504178362,
+          "passed": true,
+          "chi_square": 0.03709688734949426,
+          "p_value": 0.8472679194791071
+        },
+        {
+          "seed": 5000,
+          "step": 2,
+          "n": 200,
+          "temperature": 1.0,
+          "expected": [
+            0.8056319992586309,
+            0.194368000741369
+          ],
+          "counts": [
+            154,
+            46
+          ],
+          "max_deviation": 0.035631999258631,
+          "simultaneous_limit": 0.1482803504178362,
+          "passed": true,
+          "chi_square": 1.621619288934389,
+          "p_value": 0.20286614860880783
+        }
+      ],
+      "primary_tier_counts": {
+        "terminal": {
+          "Unresolved": 657,
+          "Certified Ordering (A>B)": 30,
+          "Certified Ordering (B>A)": 33
+        },
+        "event": {
+          "Unresolved": 615,
+          "Certified Ordering (A>B)": 51,
+          "Certified Ordering (B>A)": 54
+        },
+        "sequential": {
+          "Unresolved": 602,
+          "Certified Ordering (A>B)": 53,
+          "Certified Ordering (B>A)": 65
+        },
+        "masked": {
+          "Unresolved": 320,
+          "Certified Ordering (B>A)": 243,
+          "Certified Ordering (A>B)": 157
+        }
+      },
+      "primary_finite_sample_counts": {
+        "64": {
+          "terminal_frechet": {
+            "Unresolved": 720
+          },
+          "event_only": {
+            "Unresolved": 720
+          },
+          "sequential_no_mask": {
+            "Unresolved": 720
+          },
+          "sequential_with_mask": {
+            "Unresolved": 720
+          }
+        },
+        "256": {
+          "terminal_frechet": {
+            "Unresolved": 714,
+            "Certified Ordering (A>B)": 3,
+            "Certified Ordering (B>A)": 3
+          },
+          "event_only": {
+            "Unresolved": 710,
+            "Certified Ordering (A>B)": 4,
+            "Certified Ordering (B>A)": 6
+          },
+          "sequential_no_mask": {
+            "Unresolved": 708,
+            "Certified Ordering (A>B)": 5,
+            "Certified Ordering (B>A)": 7
+          },
+          "sequential_with_mask": {
+            "Unresolved": 696,
+            "Certified Ordering (A>B)": 10,
+            "Certified Ordering (B>A)": 14
+          }
+        },
+        "1024": {
+          "terminal_frechet": {
+            "Unresolved": 697,
+            "Certified Ordering (A>B)": 11,
+            "Certified Ordering (B>A)": 12
+          },
+          "event_only": {
+            "Unresolved": 684,
+            "Certified Ordering (A>B)": 17,
+            "Certified Ordering (B>A)": 19
+          },
+          "sequential_no_mask": {
+            "Unresolved": 679,
+            "Certified Ordering (A>B)": 20,
+            "Certified Ordering (B>A)": 21
+          },
+          "sequential_with_mask": {
+            "Unresolved": 629,
+            "Certified Ordering (A>B)": 38,
+            "Certified Ordering (B>A)": 53
+          }
+        }
+      }
+    },
+    "sqlite": {
+      "instances": 80,
+      "seeds": [
+        6000,
+        6001,
+        6002,
+        6003,
+        6004,
+        6005,
+        6006,
+        6007,
+        6008,
+        6009,
+        6010,
+        6011,
+        6012,
+        6013,
+        6014,
+        6015,
+        6016,
+        6017,
+        6018,
+        6019,
+        6020,
+        6021,
+        6022,
+        6023,
+        6024,
+        6025,
+        6026,
+        6027,
+        6028,
+        6029,
+        6030,
+        6031,
+        6032,
+        6033,
+        6034,
+        6035,
+        6036,
+        6037,
+        6038,
+        6039,
+        6040,
+        6041,
+        6042,
+        6043,
+        6044,
+        6045,
+        6046,
+        6047,
+        6048,
+        6049,
+        6050,
+        6051,
+        6052,
+        6053,
+        6054,
+        6055,
+        6056,
+        6057,
+        6058,
+        6059,
+        6060,
+        6061,
+        6062,
+        6063,
+        6064,
+        6065,
+        6066,
+        6067,
+        6068,
+        6069,
+        6070,
+        6071,
+        6072,
+        6073,
+        6074,
+        6075,
+        6076,
+        6077,
+        6078,
+        6079
+      ],
+      "records": "m1_heldout_sqlite.jsonl",
+      "max_spot_error": 4.440892098500626e-16,
+      "elapsed_seconds": 817.7538000750355,
+      "primary_decisions": {
+        "Certified Ordering (A>B)": 281,
+        "Certified Ordering (B>A)": 137,
+        "Certified Executable Reversal": 44,
+        "Unresolved": 18
+      },
+      "heldout_sampling_check": [
+        {
+          "seed": 6000,
+          "step": 1,
+          "n": 200,
+          "temperature": 1.0,
+          "expected": [
+            0.49999999999906114,
+            0.5000000000009388
+          ],
+          "counts": [
+            94,
+            106
+          ],
+          "max_deviation": 0.029999999999061222,
+          "simultaneous_limit": 0.1482803504178362,
+          "passed": true,
+          "chi_square": 0.7199999999549374,
+          "p_value": 0.3961439091668554
+        },
+        {
+          "seed": 6000,
+          "step": 2,
+          "n": 200,
+          "temperature": 1.0,
+          "expected": [
+            0.1678574039545213,
+            0.0016541114212730173,
+            0.8304884846242057
+          ],
+          "counts": [
+            39,
+            0,
+            161
+          ],
+          "max_deviation": 0.027142596045478695,
+          "simultaneous_limit": 0.1482803504178362,
+          "passed": true,
+          "chi_square": 1.3650687675023807,
+          "p_value": 0.5053346561444837
+        },
+        {
+          "seed": 6000,
+          "step": 3,
+          "n": 200,
+          "temperature": 1.0,
+          "expected": [
+            0.9995557816849111,
+            0.0004442183150889173
+          ],
+          "counts": [
+            200,
+            0
+          ],
+          "max_deviation": 0.0004442183150889173,
+          "simultaneous_limit": 0.1482803504178362,
+          "passed": true,
+          "chi_square": 0.08888314653937897,
+          "p_value": 0.7656018338988083
+        }
+      ],
+      "primary_tier_counts": {
+        "terminal": {
+          "Certified Ordering (A>B)": 91,
+          "Unresolved": 389
+        },
+        "event": {
+          "Certified Ordering (A>B)": 218,
+          "Unresolved": 227,
+          "Certified Ordering (B>A)": 35
+        },
+        "sequential": {
+          "Certified Ordering (A>B)": 225,
+          "Unresolved": 209,
+          "Certified Ordering (B>A)": 46
+        },
+        "masked": {
+          "Certified Ordering (A>B)": 281,
+          "Certified Ordering (B>A)": 137,
+          "Unresolved": 62
+        }
+      },
+      "primary_finite_sample_counts": {
+        "64": {
+          "terminal_frechet": {
+            "Unresolved": 480
+          },
+          "event_only": {
+            "Unresolved": 480
+          },
+          "sequential_no_mask": {
+            "Unresolved": 480
+          },
+          "sequential_with_mask": {
+            "Unresolved": 480
+          }
+        },
+        "256": {
+          "terminal_frechet": {
+            "Unresolved": 480
+          },
+          "event_only": {
+            "Unresolved": 480
+          },
+          "sequential_no_mask": {
+            "Unresolved": 480
+          },
+          "sequential_with_mask": {
+            "Unresolved": 473,
+            "Certified Ordering (A>B)": 7
+          }
+        },
+        "1024": {
+          "terminal_frechet": {
+            "Unresolved": 469,
+            "Certified Ordering (A>B)": 11
+          },
+          "event_only": {
+            "Unresolved": 414,
+            "Certified Ordering (A>B)": 61,
+            "Certified Ordering (B>A)": 5
+          },
+          "sequential_no_mask": {
+            "Unresolved": 373,
+            "Certified Ordering (A>B)": 100,
+            "Certified Ordering (B>A)": 7
+          },
+          "sequential_with_mask": {
+            "Certified Ordering (A>B)": 173,
+            "Unresolved": 263,
+            "Certified Ordering (B>A)": 44
+          }
+        }
+      }
+    }
+  }
+}

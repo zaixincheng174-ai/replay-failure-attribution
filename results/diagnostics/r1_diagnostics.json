@@ -1,0 +1,199 @@
+{
+  "mistral_cross_repair_prompt_invariance": {
+    "pair": "verify_fix/joint_fix",
+    "n_instances": 120,
+    "step2_prompts_byte_identical_all_120": true,
+    "pooled_upper_bound_abs_RA_minus_RB": 0.0025969852848679123,
+    "max_instance_bound": 0.039371101719298814,
+    "min_instance_bound": 4.0051998403697356e-05,
+    "sharp_pooled_L3_range_A_minus_B": [
+      -0.0005941469998600159,
+      -0.0004274519111512533
+    ]
+  },
+  "qwen_verify_fix_vs_route_alt_prompt_overlap": {
+    "pair": "verify_fix/route_alt",
+    "verify_fix_edited_steps": [
+      2
+    ],
+    "route_alt_edited_steps": [
+      1
+    ],
+    "disjoint_edited_steps_verified_all_120": true,
+    "identical_edited_prompt_conflict": false
+  },
+  "augmented_exact_decisions": {
+    "by_model_task": {
+      "qwen/inventory": {
+        "ordered": 400,
+        "prespec_reversal": 272,
+        "prespec_unresolved": 48,
+        "augmented_reversal": 272,
+        "augmented_unresolved": 48
+      },
+      "qwen/sqlite": {
+        "ordered": 418,
+        "prespec_reversal": 44,
+        "prespec_unresolved": 18,
+        "augmented_reversal": 45,
+        "augmented_unresolved": 17
+      },
+      "mistral/inventory": {
+        "ordered": 312,
+        "prespec_reversal": 408,
+        "prespec_unresolved": 0,
+        "augmented_reversal": 408,
+        "augmented_unresolved": 0
+      },
+      "mistral/sqlite": {
+        "ordered": 363,
+        "prespec_reversal": 101,
+        "prespec_unresolved": 16,
+        "augmented_reversal": 107,
+        "augmented_unresolved": 10
+      }
+    },
+    "totals": {
+      "ordered": 1493,
+      "prespec_reversal": 825,
+      "prespec_unresolved": 82,
+      "augmented_reversal": 832,
+      "augmented_unresolved": 75,
+      "newly_resolved_by_named_baselines": 7
+    },
+    "newly_reversed_examples": [
+      {
+        "model": "qwen",
+        "task": "sqlite",
+        "seed": 6023,
+        "pair": "query_refiner/full_repair",
+        "max_pos": [
+          "locked_1",
+          0.0445113934619422
+        ],
+        "min_neg": [
+          "gumbel_max",
+          -0.00042795689955786587
+        ]
+      },
+      {
+        "model": "mistral",
+        "task": "sqlite",
+        "seed": 6013,
+        "pair": "query_refiner/retry_guard",
+        "max_pos": [
+          "locked_1",
+          0.006587492467818649
+        ],
+        "min_neg": [
+          "gumbel_max",
+          -1.1578803722756015e-07
+        ]
+      },
+      {
+        "model": "mistral",
+        "task": "sqlite",
+        "seed": 6028,
+        "pair": "query_refiner/retry_guard",
+        "max_pos": [
+          "locked_1",
+          0.013858636049615661
+        ],
+        "min_neg": [
+          "gumbel_max",
+          -1.1294334408947229e-07
+        ]
+      },
+      {
+        "model": "mistral",
+        "task": "sqlite",
+        "seed": 6038,
+        "pair": "query_refiner/retry_guard",
+        "max_pos": [
+          "locked_1",
+          0.0072144490467665745
+        ],
+        "min_neg": [
+          "gumbel_max",
+          -3.3136160319311744e-07
+        ]
+      },
+      {
+        "model": "mistral",
+        "task": "sqlite",
+        "seed": 6056,
+        "pair": "query_refiner/retry_guard",
+        "max_pos": [
+          "locked_1",
+          0.0074382283679023786
+        ],
+        "min_neg": [
+          "gumbel_max",
+          -1.1773217882798827e-07
+        ]
+      },
+      {
+        "model": "mistral",
+        "task": "sqlite",
+        "seed": 6059,
+        "pair": "query_refiner/retry_guard",
+        "max_pos": [
+          "locked_1",
+          0.00034504425249150776
+        ],
+        "min_neg": [
+          "gumbel_max",
+          -4.8551506592039295e-08
+        ]
+      },
+      {
+        "model": "mistral",
+        "task": "sqlite",
+        "seed": 6063,
+        "pair": "query_refiner/retry_guard",
+        "max_pos": [
+          "locked_1",
+          0.00026672288380932835
+        ],
+        "min_neg": [
+          "gumbel_max",
+          -6.961684533312332e-09
+        ]
+      }
+    ]
+  },
+  "action_vs_token_gumbel_sensitivity": {
+    "qwen/inventory": {
+      "total_pairs": 720,
+      "strict_sign_reversals": 0,
+      "tie_to_signed_changes": 1,
+      "signed_to_tie_changes": 0,
+      "total_three_label_changes": 1,
+      "max_abs_contrast_diff": 2.4741673543271503e-07
+    },
+    "qwen/sqlite": {
+      "total_pairs": 480,
+      "strict_sign_reversals": 0,
+      "tie_to_signed_changes": 0,
+      "signed_to_tie_changes": 0,
+      "total_three_label_changes": 0,
+      "max_abs_contrast_diff": 1.0867678285064741e-11
+    },
+    "mistral/inventory": {
+      "total_pairs": 720,
+      "strict_sign_reversals": 27,
+      "tie_to_signed_changes": 17,
+      "signed_to_tie_changes": 0,
+      "total_three_label_changes": 44,
+      "max_abs_contrast_diff": 0.0001796520342835003
+    },
+    "mistral/sqlite": {
+      "total_pairs": 480,
+      "strict_sign_reversals": 0,
+      "tie_to_signed_changes": 0,
+      "signed_to_tie_changes": 0,
+      "total_three_label_changes": 0,
+      "max_abs_contrast_diff": 2.1886996000505528e-06
+    }
+  }
+}

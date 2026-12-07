@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "replay-failure-attribution"
+version = "1.0.0"
+description = "Partial identification, paired dynamic programming, and certified auditing for replay-based failure attribution of stochastic agents."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+    {name = "Zaixin Cheng", email = "zche585@uwo.ca"},
+]
+dependencies = [
+    "numpy>=1.26,<3",
+    "scipy>=1.12,<2",
+    "matplotlib>=3.8,<4",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0,<9"]
+gpu = ["torch>=2.4", "vllm>=0.6", "transformers>=4.44"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+py-modules = ["solver", "llm_runner"]
+packages = ["tasks"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,244 @@
+{
+  "schema_version": 2,
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "backend": "vllm",
+  "seed": 64131,
+  "menu_token_ids": {
+    "2": [
+      [
+        32,
+        362
+      ],
+      [
+        33,
+        425
+      ]
+    ],
+    "3": [
+      [
+        32,
+        362
+      ],
+      [
+        33,
+        425
+      ],
+      [
+        34,
+        356
+      ]
+    ]
+  },
+  "split": "dev",
+  "selection_temperature": 1.0,
+  "tasks": {
+    "inventory": {
+      "route_fix/verify_fix": {
+        "rules": [
+          [
+            "reverse",
+            "common_icdf"
+          ],
+          [
+            "common_icdf",
+            "reverse"
+          ]
+        ],
+        "development_contrasts": [
+          0.09004420254872479,
+          0.05961646061031085
+        ],
+        "family": "perm_icdf"
+      },
+      "route_fix/route_alt": {
+        "rules": [
+          [
+            "reverse",
+            "common_icdf"
+          ],
+          [
+            "common_icdf",
+            "reverse"
+          ]
+        ],
+        "development_contrasts": [
+          0.10953918571167436,
+          0.047494382286102615
+        ],
+        "family": "perm_icdf"
+      },
+      "route_fix/joint_fix": {
+        "rules": [
+          [
+            "reverse",
+            "common_icdf"
+          ],
+          [
+            "common_icdf",
+            "reverse"
+          ]
+        ],
+        "development_contrasts": [
+          -0.005204084052160693,
+          -0.04228401162069382
+        ],
+        "family": "perm_icdf"
+      },
+      "verify_fix/route_alt": {
+        "rules": [
+          [
+            "reverse",
+            "common_icdf"
+          ],
+          [
+            "common_icdf",
+            "reverse"
+          ]
+        ],
+        "development_contrasts": [
+          0.03250461760586531,
+          -0.025131712767123997
+        ],
+        "family": "perm_icdf"
+      },
+      "verify_fix/joint_fix": {
+        "rules": [
+          [
+            "reverse",
+            "common_icdf"
+          ],
+          [
+            "common_icdf",
+            "reverse"
+          ]
+        ],
+        "development_contrasts": [
+          -0.08223865215796973,
+          -0.11491010667392042
+        ],
+        "family": "perm_icdf"
+      },
+      "route_alt/joint_fix": {
+        "rules": [
+          [
+            "reverse",
+            "common_icdf"
+          ],
+          [
+            "common_icdf",
+            "reverse"
+          ]
+        ],
+        "development_contrasts": [
+          -0.07011657383376146,
+          -0.13440508983687
+        ],
+        "family": "perm_icdf"
+      }
+    },
+    "sqlite": {
+      "schema_first/query_refiner": {
+        "rules": [
+          [
+            "reverse",
+            "common_icdf"
+          ],
+          [
+            "common_icdf",
+            "reverse"
+          ]
+        ],
+        "development_contrasts": [
+          0.2421128466086273,
+          0.2317174748678469
+        ],
+        "family": "perm_icdf"
+      },
+      "schema_first/retry_guard": {
+        "rules": [
+          [
+            "reverse",
+            "common_icdf"
+          ],
+          [
+            "common_icdf",
+            "reverse"
+          ]
+        ],
+        "development_contrasts": [
+          0.25700633204842915,
+          0.25472696418132756
+        ],
+        "family": "perm_icdf"
+      },
+      "schema_first/full_repair": {
+        "rules": [
+          [
+            "reverse",
+            "common_icdf"
+          ],
+          [
+            "common_icdf",
+            "reverse"
+          ]
+        ],
+        "development_contrasts": [
+          0.1539651735160646,
+          0.14591915777647085
+        ],
+        "family": "perm_icdf"
+      },
+      "query_refiner/retry_guard": {
+        "rules": [
+          [
+            "reverse",
+            "common_icdf"
+          ],
+          [
+            "common_icdf",
+            "reverse"
+          ]
+        ],
+        "development_contrasts": [
+          0.02455009794287462,
+          0.013352876810407819
+        ],
+        "family": "perm_icdf"
+      },
+      "query_refiner/full_repair": {
+        "rules": [
+          [
+            "reverse",
+            "common_icdf"
+          ],
+          [
+            "common_icdf",
+            "reverse"
+          ]
+        ],
+        "development_contrasts": [
+          -0.07849106058948989,
+          -0.0954549295944489
+        ],
+        "family": "perm_icdf"
+      },
+      "retry_guard/full_repair": {
+        "rules": [
+          [
+            "reverse",
+            "common_icdf"
+          ],
+          [
+            "common_icdf",
+            "reverse"
+          ]
+        ],
+        "development_contrasts": [
+          -0.10150054990297057,
+          -0.11034841503425066
+        ],
+        "family": "perm_icdf"
+      }
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "qwen": {
+    "peak_mib": 41951,
+    "tasks": {
+      "inventory": {
+        "dev_checks": 6,
+        "max_deviation": 0.022901411925697737,
+        "heldout": 120,
+        "lp_spots": 10,
+        "max_lp_error": 2.7755575615628914e-16,
+        "max_m1_m2_probability_delta": 0.03343255144116403
+      },
+      "sqlite": {
+        "dev_checks": 9,
+        "max_deviation": 0.03282349911338117,
+        "heldout": 80,
+        "lp_spots": 5,
+        "max_lp_error": 4.440892098500626e-16,
+        "max_m1_m2_probability_delta": 0.02668324915494802
+      },
+      "projected_m1_m2_seconds": 3426.2892168778926
+    }
+  },
+  "mistral": {
+    "peak_mib": 41629,
+    "tasks": {
+      "inventory": {
+        "dev_checks": 6,
+        "max_deviation": 0.01603414423143068,
+        "heldout": 120,
+        "lp_spots": 10,
+        "max_lp_error": 2.740863092043355e-16,
+        "max_m1_m2_probability_delta": 0.007235554116710841
+      },
+      "sqlite": {
+        "dev_checks": 9,
+        "max_deviation": 0.0549826617966368,
+        "heldout": 80,
+        "lp_spots": 5,
+        "max_lp_error": 3.0791341698588326e-16,
+        "max_m1_m2_probability_delta": 0.009818453553773865
+      },
+      "projected_m1_m2_seconds": 3726.844419736415
+    }
+  }
+}

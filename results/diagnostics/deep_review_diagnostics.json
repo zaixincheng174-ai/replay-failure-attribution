@@ -1,0 +1,121 @@
+{
+  "m1_vs_m2_kernel_tv_T1": {
+    "overall_max": 0.023413186479725234,
+    "max_location": {
+      "model": "qwen",
+      "domain": "inventory",
+      "seed": 5074,
+      "world": "orig",
+      "step": 1,
+      "row": 3,
+      "tv": 0.023413186479725234
+    },
+    "by_block": {
+      "qwen_sqlite": {
+        "max": 0.019446674177076018,
+        "median": 0.0,
+        "p95": 0.004145449896407069,
+        "mean": 0.0005349094919430209,
+        "n_rows": 11600
+      },
+      "qwen_inventory": {
+        "max": 0.023413186479725234,
+        "median": 0.0,
+        "p95": 0.0038918507172686495,
+        "mean": 0.0006138541746173244,
+        "n_rows": 3000
+      },
+      "mistral_sqlite": {
+        "max": 0.008358174032667282,
+        "median": 0.0,
+        "p95": 0.00036044849721618015,
+        "mean": 7.220743340739023e-05,
+        "n_rows": 11600
+      },
+      "mistral_inventory": {
+        "max": 0.007235554116710827,
+        "median": 0.0,
+        "p95": 0.0010545535855316993,
+        "mean": 0.000168358673643961,
+        "n_rows": 3000
+      }
+    }
+  },
+  "certified_orderings_margin_001": {
+    "total": {
+      "qwen_sqlite": 418,
+      "ALL": 1493,
+      "qwen_inventory": 400,
+      "mistral_sqlite": 363,
+      "mistral_inventory": 312
+    },
+    "gap_ge_001": {
+      "qwen_sqlite": 410,
+      "ALL": 1348,
+      "qwen_inventory": 360,
+      "mistral_sqlite": 266,
+      "mistral_inventory": 312
+    }
+  },
+  "l3_inventory_threshold_sensitivity": {
+    "at_1e_12": {
+      "surviving_locked": 583,
+      "all_l3_reversals": 616
+    },
+    "at_1e_8": {
+      "all_l3": 616,
+      "surv_locked": 583,
+      "elim_1e8": 97
+    },
+    "min_clearance_surviving_locked": 2.8016101943424714e-08,
+    "min_clearance_all_l3": 2.8016101943424714e-08,
+    "smallest_3_all_l3": [
+      [
+        2.8016101943424714e-08,
+        "qwen",
+        5016,
+        "route_fix/route_alt",
+        -2.8016101943424714e-08,
+        9.641834659618808e-05,
+        true
+      ],
+      [
+        3.9524028515716565e-08,
+        "qwen",
+        5052,
+        "route_fix/joint_fix",
+        -0.011759322191450719,
+        3.9524028515716565e-08,
+        true
+      ],
+      [
+        4.880350937981432e-08,
+        "qwen",
+        5069,
+        "route_fix/joint_fix",
+        -0.00840053746220434,
+        4.880350937981432e-08,
+        true
+      ]
+    ]
+  },
+  "table4_pointwise_protocol": {
+    "episodes_per_witness": 2000,
+    "alpha_pointwise": 0.05,
+    "interval_method": "projected Clopper-Pearson (Theorem 4(d), alpha/8 per tail)",
+    "m1_pointwise_counts": {
+      "qwen_inv": 137,
+      "qwen_sql": 1,
+      "mistral_inv": 108,
+      "mistral_sql": 6,
+      "total": 252
+    },
+    "m2_pointwise_counts": {
+      "qwen_inv": 136,
+      "qwen_sql": 4,
+      "mistral_inv": 101,
+      "mistral_sql": 11,
+      "total": 252
+    }
+  }
+}

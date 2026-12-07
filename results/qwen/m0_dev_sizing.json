@@ -1,0 +1,412 @@
+{
+  "schema_version": 2,
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "backend": "vllm",
+  "seed": 64131,
+  "menu_token_ids": {
+    "2": [
+      [
+        32,
+        362
+      ],
+      [
+        33,
+        425
+      ]
+    ],
+    "3": [
+      [
+        32,
+        362
+      ],
+      [
+        33,
+        425
+      ],
+      [
+        34,
+        356
+      ]
+    ]
+  },
+  "stage": "dev_sizing",
+  "tasks": {
+    "inventory": {
+      "split": "dev",
+      "seeds": [
+        1000,
+        1001,
+        1002,
+        1003,
+        1004,
+        1005,
+        1006,
+        1007,
+        1008,
+        1009,
+        1010,
+        1011,
+        1012,
+        1013,
+        1014,
+        1015,
+        1016,
+        1017,
+        1018,
+        1019,
+        1020,
+        1021,
+        1022,
+        1023,
+        1024,
+        1025,
+        1026,
+        1027,
+        1028,
+        1029
+      ],
+      "timing_seconds": 81.59423562604934,
+      "sampling_check": [
+        {
+          "seed": 1000,
+          "step": 1,
+          "n": 200,
+          "temperature": 0.7,
+          "expected": [
+            0.12790141192569773,
+            0.8720985880743023
+          ],
+          "counts": [
+            21,
+            179
+          ],
+          "max_deviation": 0.022901411925697737,
+          "simultaneous_limit": 0.1482803504178362,
+          "passed": true,
+          "chi_square": 0.94040210030775,
+          "p_value": 0.33217445320160177
+        },
+        {
+          "seed": 1000,
+          "step": 2,
+          "n": 200,
+          "temperature": 0.7,
+          "expected": [
+            0.9953606824977931,
+            0.00463931750220694
+          ],
+          "counts": [
+            198,
+            2
+          ],
+          "max_deviation": 0.00536068249779309,
+          "simultaneous_limit": 0.1482803504178362,
+          "passed": true,
+          "chi_square": 1.2446166016814464,
+          "p_value": 0.26458317357120065
+        },
+        {
+          "seed": 1000,
+          "step": 1,
+          "n": 200,
+          "temperature": 1.0,
+          "expected": [
+            0.2068940634769359,
+            0.7931059365230642
+          ],
+          "counts": [
+            42,
+            158
+          ],
+          "max_deviation": 0.0031059365230641234,
+          "simultaneous_limit": 0.1482803504178362,
+          "passed": true,
+          "chi_square": 0.011758066632019028,
+          "p_value": 0.913650940907597
+        },
+        {
+          "seed": 1000,
+          "step": 2,
+          "n": 200,
+          "temperature": 1.0,
+          "expected": [
+            0.9772010026716678,
+            0.02279899732833225
+          ],
+          "counts": [
+            195,
+            5
+          ],
+          "max_deviation": 0.0022010026716677844,
+          "simultaneous_limit": 0.1482803504178362,
+          "passed": true,
+          "chi_square": 0.043488205121164,
+          "p_value": 0.8348087135014624
+        },
+        {
+          "seed": 1000,
+          "step": 1,
+          "n": 200,
+          "temperature": 1.3,
+          "expected": [
+            0.2623763544386956,
+            0.7376236455613044
+          ],
+          "counts": [
+            50,
+            150
+          ],
+          "max_deviation": 0.012376354438695614,
+          "simultaneous_limit": 0.1482803504178362,
+          "passed": true,
+          "chi_square": 0.1582909001083332,
+          "p_value": 0.6907349424966369
+        },
+        {
+          "seed": 1000,
+          "step": 2,
+          "n": 200,
+          "temperature": 1.3,
+          "expected": [
+            0.9473864389008132,
+            0.052613561099186655
+          ],
+          "counts": [
+            190,
+            10
+          ],
+          "max_deviation": 0.0026135610991867564,
+          "simultaneous_limit": 0.1482803504178362,
+          "passed": true,
+          "chi_square": 0.027407564761227486,
+          "p_value": 0.8685092865158905
+        }
+      ],
+      "timers": {
+        "logit_extraction_seconds": 56.590192816453055,
+        "masked_dp_seconds": 0.0019104520324617624,
+        "robust_finite_sample_seconds": 0.05202872701920569,
+        "full_path_lp_seconds": 0.029356865910813212
+      },
+      "representative_seed": 1000
+    },
+    "sqlite": {
+      "split": "dev",
+      "seeds": [
+        3000,
+        3001,
+        3002,
+        3003,
+        3004,
+        3005,
+        3006,
+        3007,
+        3008,
+        3009,
+        3010,
+        3011,
+        3012,
+        3013,
+        3014,
+        3015,
+        3016,
+        3017,
+        3018,
+        3019
+      ],
+      "timing_seconds": 199.41100437310524,
+      "sampling_check": [
+        {
+          "seed": 3000,
+          "step": 1,
+          "n": 200,
+          "temperature": 0.7,
+          "expected": [
+            0.41165137518528216,
+            0.5883486248147178
+          ],
+          "counts": [
+            84,
+            116
+          ],
+          "max_deviation": 0.008348624814717875,
+          "simultaneous_limit": 0.1482803504178362,
+          "passed": true,
+          "chi_square": 0.05755665830502242,
+          "p_value": 0.8104002703739785
+        },
+        {
+          "seed": 3000,
+          "step": 2,
+          "n": 200,
+          "temperature": 0.7,
+          "expected": [
+            0.04032311589209436,
+            2.787956892425503e-05,
+            0.9596490045389812
+          ],
+          "counts": [
+            7,
+            0,
+            193
+          ],
+          "max_deviation": 0.005350995461018804,
+          "simultaneous_limit": 0.1482803504178362,
+          "passed": true,
+          "chi_square": 0.15208586159597268,
+          "p_value": 0.9267764184541216
+        },
+        {
+          "seed": 3000,
+          "step": 3,
+          "n": 200,
+          "temperature": 0.7,
+          "expected": [
+            0.999975700381491,
+            2.429961850896496e-05
+          ],
+          "counts": [
+            200,
+            0
+          ],
+          "max_deviation": 2.4299618509027177e-05,
+          "simultaneous_limit": 0.1482803504178362,
+          "passed": true,
+          "chi_square": 0.004860041798954645,
+          "p_value": 0.9444212984886339
+        },
+        {
+          "seed": 3000,
+          "step": 1,
+          "n": 200,
+          "temperature": 1.0,
+          "expected": [
+            0.4378234991133812,
+            0.5621765008866189
+          ],
+          "counts": [
+            81,
+            119
+          ],
+          "max_deviation": 0.03282349911338117,
+          "simultaneous_limit": 0.1482803504178362,
+          "passed": true,
+          "chi_square": 0.875443239768766,
+          "p_value": 0.34945278421480985
+        },
+        {
+          "seed": 3000,
+          "step": 2,
+          "n": 200,
+          "temperature": 1.0,
+          "expected": [
+            0.09802035316879558,
+            0.000601351837324001,
+            0.9013782949938804
+          ],
+          "counts": [
+            18,
+            0,
+            182
+          ],
+          "max_deviation": 0.008621705006119584,
+          "simultaneous_limit": 0.1482803504178362,
+          "passed": true,
+          "chi_square": 0.2680141552696631,
+          "p_value": 0.8745838745961347
+        },
+        {
+          "seed": 3000,
+          "step": 3,
+          "n": 200,
+          "temperature": 1.0,
+          "expected": [
+            0.9994116017223301,
+            0.000588398277670246
+          ],
+          "counts": [
+            199,
+            1
+          ],
+          "max_deviation": 0.004411601722330127,
+          "simultaneous_limit": 0.1482803504178362,
+          "passed": true,
+          "chi_square": 6.619219933162216,
+          "p_value": 0.010088401072355261
+        },
+        {
+          "seed": 3000,
+          "step": 1,
+          "n": 200,
+          "temperature": 1.3,
+          "expected": [
+            0.4520706967514356,
+            0.5479293032485645
+          ],
+          "counts": [
+            89,
+            111
+          ],
+          "max_deviation": 0.007070696751435568,
+          "simultaneous_limit": 0.1482803504178362,
+          "passed": true,
+          "chi_square": 0.04036672674345759,
+          "p_value": 0.8407652535577571
+        },
+        {
+          "seed": 3000,
+          "step": 2,
+          "n": 200,
+          "temperature": 1.3,
+          "expected": [
+            0.15312081963138635,
+            0.0030433469223072923,
+            0.8438358334463063
+          ],
+          "counts": [
+            34,
+            0,
+            166
+          ],
+          "max_deviation": 0.01687918036861366,
+          "simultaneous_limit": 0.1482803504178362,
+          "passed": true,
+          "chi_square": 1.026174072139052,
+          "p_value": 0.5986446856577312
+        },
+        {
+          "seed": 3000,
+          "step": 3,
+          "n": 200,
+          "temperature": 1.3,
+          "expected": [
+            0.996734812736889,
+            0.003265187263110974
+          ],
+          "counts": [
+            200,
+            0
+          ],
+          "max_deviation": 0.00326518726311098,
+          "simultaneous_limit": 0.1482803504178362,
+          "passed": true,
+          "chi_square": 0.6551767273273508,
+          "p_value": 0.4182679220821226
+        }
+      ],
+      "timers": {
+        "logit_extraction_seconds": 159.60163606982678,
+        "masked_dp_seconds": 0.04328520409762859,
+        "robust_finite_sample_seconds": 0.5780473737977445,
+        "full_path_lp_seconds": 0.04651321703568101
+      },
+      "representative_seed": 3000
+    }
+  },
+  "device_memory": {
+    "source": "nvidia-smi device-wide sampled peak (250 ms)",
+    "peak_mib_by_device": {
+      "0": 41951
+    }
+  }
+}

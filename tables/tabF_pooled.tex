@@ -1,0 +1,31 @@
+\multicolumn{6}{@{}l}{\emph{Qwen Inventory}}\\
+\texttt{route\_fix}/\texttt{verify\_fix} & +0.0695 & [+0.0322, +0.1062] & +0.0260 & [$-$0.0139, +0.0657] & no \\
+\texttt{route\_fix}/\texttt{route\_alt} & +0.0870 & [+0.0597, +0.1134] & +0.0265 & [$-$0.0077, +0.0605] & no \\
+\texttt{route\_fix}/\texttt{joint\_fix} & $-$0.0080 & [$-$0.0325, +0.0166] & $-$0.0515 & [$-$0.0795, $-$0.0230] & no \\
+\texttt{verify\_fix}/\texttt{route\_alt} & +0.0575 & [+0.0237, +0.0907] & $-$0.0420 & [$-$0.0758, $-$0.0078] & yes \\
+\texttt{verify\_fix}/\texttt{joint\_fix} & $-$0.0310 & [$-$0.0712, +0.0095] & $-$0.1150 & [$-$0.1491, $-$0.0798] & no \\
+\texttt{route\_alt}/\texttt{joint\_fix} & $-$0.0385 & [$-$0.0743, $-$0.0023] & $-$0.1345 & [$-$0.1672, $-$0.1005] & no \\
+\midrule
+\multicolumn{6}{@{}l}{\emph{Qwen SQLite}}\\
+\texttt{schema\_first}/\texttt{query\_refiner} & +0.2830 & [+0.2408, +0.3227] & +0.2680 & [+0.2228, +0.3109] & no \\
+\texttt{schema\_first}/\texttt{retry\_guard} & +0.2880 & [+0.2453, +0.3281] & +0.3195 & [+0.2751, +0.3611] & no \\
+\texttt{schema\_first}/\texttt{full\_repair} & +0.2045 & [+0.1659, +0.2413] & +0.1750 & [+0.1326, +0.2159] & no \\
+\texttt{query\_refiner}/\texttt{retry\_guard} & +0.0390 & [+0.0178, +0.0598] & +0.0160 & [$-$0.0011, +0.0329] & no \\
+\texttt{query\_refiner}/\texttt{full\_repair} & $-$0.0720 & [$-$0.1059, $-$0.0374] & $-$0.0900 & [$-$0.1202, $-$0.0589] & no \\
+\texttt{retry\_guard}/\texttt{full\_repair} & $-$0.0980 & [$-$0.1263, $-$0.0688] & $-$0.0960 & [$-$0.1219, $-$0.0691] & no \\
+\midrule
+\multicolumn{6}{@{}l}{\emph{Mistral Inventory}}\\
+\texttt{route\_fix}/\texttt{verify\_fix} & $-$0.0060 & [$-$0.0160, +0.0041] & $-$0.0395 & [$-$0.0580, $-$0.0205] & no \\
+\texttt{route\_fix}/\texttt{route\_alt} & 0.0000 & [$-$0.0041, +0.0041] & 0.0000 & [$-$0.0041, +0.0041] & no \\
+\texttt{route\_fix}/\texttt{joint\_fix} & $-$0.0115 & [$-$0.0223, $-$0.0009] & $-$0.0330 & [$-$0.0492, $-$0.0167] & no \\
+\texttt{verify\_fix}/\texttt{route\_alt} & +0.0500 & [+0.0298, +0.0697] & +0.0095 & [$-$0.0013, +0.0202] & no \\
+\texttt{verify\_fix}/\texttt{joint\_fix} & +0.0305 & [+0.0084, +0.0522] & $-$0.0340 & [$-$0.0573, $-$0.0104] & yes \\
+\texttt{route\_alt}/\texttt{joint\_fix} & $-$0.0150 & [$-$0.0269, $-$0.0032] & $-$0.0455 & [$-$0.0639, $-$0.0269] & no \\
+\midrule
+\multicolumn{6}{@{}l}{\emph{Mistral SQLite}}\\
+\texttt{schema\_first}/\texttt{query\_refiner} & $-$0.0175 & [$-$0.0483, +0.0135] & $-$0.0420 & [$-$0.0748, $-$0.0088] & no \\
+\texttt{schema\_first}/\texttt{retry\_guard} & +0.0255 & [+0.0094, +0.0413] & +0.0280 & [+0.0128, +0.0431] & no \\
+\texttt{schema\_first}/\texttt{full\_repair} & $-$0.0100 & [$-$0.0403, +0.0204] & $-$0.0380 & [$-$0.0643, $-$0.0113] & no \\
+\texttt{query\_refiner}/\texttt{retry\_guard} & +0.0570 & [+0.0365, +0.0771] & +0.0605 & [+0.0395, +0.0811] & no \\
+\texttt{query\_refiner}/\texttt{full\_repair} & +0.0215 & [+0.0023, +0.0404] & $-$0.0205 & [$-$0.0451, +0.0043] & no \\
+\texttt{retry\_guard}/\texttt{full\_repair} & $-$0.0385 & [$-$0.0557, $-$0.0211] & $-$0.0745 & [$-$0.0969, $-$0.0516] & no \\

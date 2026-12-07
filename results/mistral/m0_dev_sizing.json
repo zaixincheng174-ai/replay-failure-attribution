@@ -1,0 +1,417 @@
+{
+  "schema_version": 2,
+  "model": "mistralai/Mistral-7B-Instruct-v0.3",
+  "backend": "vllm",
+  "seed": 64131,
+  "menu_token_ids": {
+    "2": [
+      [
+        836,
+        1098,
+        29509
+      ],
+      [
+        837,
+        1133,
+        29528
+      ]
+    ],
+    "3": [
+      [
+        836,
+        1098,
+        29509
+      ],
+      [
+        837,
+        1133,
+        29528
+      ],
+      [
+        838,
+        1102,
+        29511
+      ]
+    ]
+  },
+  "stage": "dev_sizing",
+  "tasks": {
+    "inventory": {
+      "split": "dev",
+      "seeds": [
+        1000,
+        1001,
+        1002,
+        1003,
+        1004,
+        1005,
+        1006,
+        1007,
+        1008,
+        1009,
+        1010,
+        1011,
+        1012,
+        1013,
+        1014,
+        1015,
+        1016,
+        1017,
+        1018,
+        1019,
+        1020,
+        1021,
+        1022,
+        1023,
+        1024,
+        1025,
+        1026,
+        1027,
+        1028,
+        1029
+      ],
+      "timing_seconds": 79.14771354896948,
+      "sampling_check": [
+        {
+          "seed": 1000,
+          "step": 1,
+          "n": 200,
+          "temperature": 0.7,
+          "expected": [
+            0.9999952360128795,
+            4.763987120270129e-06
+          ],
+          "counts": [
+            200,
+            0
+          ],
+          "max_deviation": 4.763987120459667e-06,
+          "simultaneous_limit": 0.1482803504178362,
+          "passed": true,
+          "chi_square": 0.0009528019631903071,
+          "p_value": 0.9753752164700918
+        },
+        {
+          "seed": 1000,
+          "step": 2,
+          "n": 200,
+          "temperature": 0.7,
+          "expected": [
+            0.9960488408136504,
+            0.003951159186349585
+          ],
+          "counts": [
+            199,
+            1
+          ],
+          "max_deviation": 0.0010488408136504201,
+          "simultaneous_limit": 0.1482803504178362,
+          "passed": true,
+          "chi_square": 0.05590414267446008,
+          "p_value": 0.8130908189154188
+        },
+        {
+          "seed": 1000,
+          "step": 1,
+          "n": 200,
+          "temperature": 1.0,
+          "expected": [
+            0.9998117009501537,
+            0.00018829904984634323
+          ],
+          "counts": [
+            200,
+            0
+          ],
+          "max_deviation": 0.00018829904984634323,
+          "simultaneous_limit": 0.1482803504178362,
+          "passed": true,
+          "chi_square": 0.03766690261124099,
+          "p_value": 0.8461135316122244
+        },
+        {
+          "seed": 1000,
+          "step": 2,
+          "n": 200,
+          "temperature": 1.0,
+          "expected": [
+            0.9795206998750853,
+            0.020479300124914654
+          ],
+          "counts": [
+            197,
+            3
+          ],
+          "max_deviation": 0.00547930012491471,
+          "simultaneous_limit": 0.1482803504178362,
+          "passed": true,
+          "chi_square": 0.299330826839065,
+          "p_value": 0.5843022366240347
+        },
+        {
+          "seed": 1000,
+          "step": 1,
+          "n": 200,
+          "temperature": 1.3,
+          "expected": [
+            0.9986342126384659,
+            0.0013657873615344112
+          ],
+          "counts": [
+            199,
+            1
+          ],
+          "max_deviation": 0.0036342126384658613,
+          "simultaneous_limit": 0.1482803504178362,
+          "passed": true,
+          "chi_square": 1.9366945665674344,
+          "p_value": 0.16402788278978647
+        },
+        {
+          "seed": 1000,
+          "step": 2,
+          "n": 200,
+          "temperature": 1.3,
+          "expected": [
+            0.9510341442314307,
+            0.04896585576856936
+          ],
+          "counts": [
+            187,
+            13
+          ],
+          "max_deviation": 0.01603414423143068,
+          "simultaneous_limit": 0.1482803504178362,
+          "passed": true,
+          "chi_square": 1.1041602516874862,
+          "p_value": 0.2933549124246623
+        }
+      ],
+      "timers": {
+        "logit_extraction_seconds": 62.03989660739899,
+        "masked_dp_seconds": 0.0018465521279722452,
+        "robust_finite_sample_seconds": 0.039423156064003706,
+        "full_path_lp_seconds": 0.03006337210536003
+      },
+      "representative_seed": 1000
+    },
+    "sqlite": {
+      "split": "dev",
+      "seeds": [
+        3000,
+        3001,
+        3002,
+        3003,
+        3004,
+        3005,
+        3006,
+        3007,
+        3008,
+        3009,
+        3010,
+        3011,
+        3012,
+        3013,
+        3014,
+        3015,
+        3016,
+        3017,
+        3018,
+        3019
+      ],
+      "timing_seconds": 226.85664160409942,
+      "sampling_check": [
+        {
+          "seed": 3000,
+          "step": 1,
+          "n": 200,
+          "temperature": 0.7,
+          "expected": [
+            0.9998168294857327,
+            0.00018317051426700577
+          ],
+          "counts": [
+            200,
+            0
+          ],
+          "max_deviation": 0.00018317051426730568,
+          "simultaneous_limit": 0.1482803504178362,
+          "passed": true,
+          "chi_square": 0.03664081437021253,
+          "p_value": 0.8481981932306261
+        },
+        {
+          "seed": 3000,
+          "step": 2,
+          "n": 200,
+          "temperature": 0.7,
+          "expected": [
+            0.6134946046819582,
+            7.185556536046562e-06,
+            0.38649820976150573
+          ],
+          "counts": [
+            126,
+            0,
+            74
+          ],
+          "max_deviation": 0.01650539531804185,
+          "simultaneous_limit": 0.1482803504178362,
+          "passed": true,
+          "chi_square": 0.23109877350245323,
+          "p_value": 0.890876573650897
+        },
+        {
+          "seed": 3000,
+          "step": 3,
+          "n": 200,
+          "temperature": 0.7,
+          "expected": [
+            0.9999999986443924,
+            1.3556076524092383e-09
+          ],
+          "counts": [
+            200,
+            0
+          ],
+          "max_deviation": 1.3556076524092383e-09,
+          "simultaneous_limit": 0.1482803504178362,
+          "passed": true,
+          "chi_square": 2.711215308493821e-07,
+          "p_value": 0.9995845468598571
+        },
+        {
+          "seed": 3000,
+          "step": 1,
+          "n": 200,
+          "temperature": 1.0,
+          "expected": [
+            0.9975843971640624,
+            0.0024156028359373313
+          ],
+          "counts": [
+            200,
+            0
+          ],
+          "max_deviation": 0.002415602835937558,
+          "simultaneous_limit": 0.1482803504178362,
+          "passed": true,
+          "chi_square": 0.48429042050064514,
+          "p_value": 0.4864853327810006
+        },
+        {
+          "seed": 3000,
+          "step": 2,
+          "n": 200,
+          "temperature": 1.0,
+          "expected": [
+            0.5800173382033632,
+            0.00020505776075067496,
+            0.41977760403588593
+          ],
+          "counts": [
+            127,
+            0,
+            73
+          ],
+          "max_deviation": 0.0549826617966368,
+          "simultaneous_limit": 0.1482803504178362,
+          "passed": true,
+          "chi_square": 2.513033714587422,
+          "p_value": 0.2846437566382988
+        },
+        {
+          "seed": 3000,
+          "step": 3,
+          "n": 200,
+          "temperature": 1.0,
+          "expected": [
+            0.9999993791887911,
+            6.208112086970539e-07
+          ],
+          "counts": [
+            200,
+            0
+          ],
+          "max_deviation": 6.208112088845752e-07,
+          "simultaneous_limit": 0.1482803504178362,
+          "passed": true,
+          "chi_square": 0.00012416231882077003,
+          "p_value": 0.9911095041869105
+        },
+        {
+          "seed": 3000,
+          "step": 1,
+          "n": 200,
+          "temperature": 1.3,
+          "expected": [
+            0.9903687342818,
+            0.009631265718200182
+          ],
+          "counts": [
+            198,
+            2
+          ],
+          "max_deviation": 0.00036873428179995393,
+          "simultaneous_limit": 0.1482803504178362,
+          "passed": true,
+          "chi_square": 0.002850865593151612,
+          "p_value": 0.957418385934324
+        },
+        {
+          "seed": 3000,
+          "step": 2,
+          "n": 200,
+          "temperature": 1.3,
+          "expected": [
+            0.5610352325803911,
+            0.00124572545797506,
+            0.4377190419616339
+          ],
+          "counts": [
+            119,
+            1,
+            80
+          ],
+          "max_deviation": 0.03771904196163389,
+          "simultaneous_limit": 0.1482803504178362,
+          "passed": true,
+          "chi_square": 3.3241758871522276,
+          "p_value": 0.18974239480738378
+        },
+        {
+          "seed": 3000,
+          "step": 3,
+          "n": 200,
+          "temperature": 1.3,
+          "expected": [
+            0.9999831318954214,
+            1.6868104578531136e-05
+          ],
+          "counts": [
+            200,
+            0
+          ],
+          "max_deviation": 1.686810457857124e-05,
+          "simultaneous_limit": 0.1482803504178362,
+          "passed": true,
+          "chi_square": 0.0033736778232565643,
+          "p_value": 0.9536822211694381
+        }
+      ],
+      "timers": {
+        "logit_extraction_seconds": 200.18632616614923,
+        "masked_dp_seconds": 0.05373668600805104,
+        "robust_finite_sample_seconds": 0.5259958321694285,
+        "full_path_lp_seconds": 0.03921511000953615
+      },
+      "representative_seed": 3000
+    }
+  },
+  "device_memory": {
+    "source": "nvidia-smi device-wide sampled peak (250 ms)",
+    "peak_mib_by_device": {
+      "0": 41629
+    }
+  }
+}

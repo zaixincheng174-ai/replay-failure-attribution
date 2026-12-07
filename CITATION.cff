@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software or benchmark data, please cite the accompanying manuscript."
+type: software
+title: "Certifying Replay-Based Failure Attribution: Partial Identification and Own-History Replay for Stochastic Agents"
+authors:
+  - family-names: "Cheng"
+    given-names: "Zaixin"
+    email: "zche585@uwo.ca"
+    affiliation: "Department of Computer Science, Western University"
+repository-code: "https://github.com/zaixincheng174-ai/replay-failure-attribution"
+license: MIT
+date-released: "2026-12-06"
+keywords:
+  - counterfactual replay
+  - partial identification
+  - failure attribution
+  - structural causal models
+  - causal optimal transport
+preferred-citation:
+  type: article
+  title: "When Can an Auditor Certify Replay-Based Failure Attribution? Partial Identification and Own-History Replay for Stochastic Agents"
+  authors:
+    - family-names: "Cheng"
+      given-names: "Zaixin"
+      affiliation: "Department of Computer Science, Western University"
+  journal: "Journal of Machine Learning Research"
+  year: 2026
+  status: submitted
